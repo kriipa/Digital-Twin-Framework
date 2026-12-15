@@ -1,0 +1,389 @@
+        Digital Twin: Manufacturing
+         Excellence through Virtual
+             Factory Replication
+
+
+
+
+                       This paper introduces the concept of a
+                                    “Digital Twin” as a virtual
+                              representation of what has been
+                        produced. Compare a Digital Twin to
+                               its engineering design to better
+                        understand what was produced versus
+                       what was designed, tightening the loop
+                               between design and execution.
+
+
+
+
+A Whitepaper by Dr. Michael Grieves
+Introduction                                                     from an interesting and potentially useful
+                                                                 concept that aids in understanding the
+The concept of a virtual, digital equivalent                     relationship between a physical product
+to a physical product or the Digital Twin 1                      and its underlying information to a critical
+was introduced in 2003 at my University                          component of an enterprise-wide closed-
+of Michigan Executive Course on Product                          loop product lifecycle. These tasks will
+Lifecycle Management (PLM). At the time                          both reduce costs and foster innovation in
+this concept was introduced, digital                             the manufacture of quality products. 2
+representations of actual physical products
+were relatively new and immature. In                             Digital Twin Concept
+addition, the information being collected                        Model
+about the physical product as it was being
+produced was limited, manually collected,                        The Digital Twin concept model is shown
+and mostly paper-based.                                          in Figure 1. It contains three main parts: a)
+                                                                 physical products in Real Space, b) virtual
+In the decade that has followed, the
+                                                                 products in Virtual Space, and c) the
+information technology supporting both
+                                                                 connections of data and information that
+the development and maintenance of the
+                                                                 ties the virtual and real products together.
+virtual product and the design and
+manufacture of the physical product has                          In the decade since this model was
+exploded.                                                        introduced, there have been tremendous
+                                                                 increases in the amount, richness, and
+Virtual products are rich representations of
+                                                                 fidelity of information of both the physical
+products that are virtually
+                                                                 and virtual products.
+indistinguishable from their physical
+counterparts. The rise of Manufacturing                          On the virtual side, we have improved the
+Execution Systems on the factory floor has                       amount of information we have available.
+resulted in a wealth of data collected and                       We have added numerous behavioral
+maintained on the production and form of                         characteristics so that we can not only
+physical products. In addition, this                             visualize the product, but we can test it for
+collection has progressed from being                             performance capabilities.
+manually collected and paper based to
+being digital and being collected by a wide                      We have the ability to create lightweight
+variety of physical non-destructive sensing                      versions of the virtual model. This means
+technologies, including sensors and gauges,                      that we can select the geometry,
+Coordinate Measuring Machines, lasers,                           characteristics, and attributes that we
+vision systems, and white light scanning.                        require without carrying around
+                                                                 unnecessary details. This dramatically
+In light of these advances, it is timely to                      reduces the size of the models and allows
+explore how the Digital Twin can move                            for faster processing.
+1                                                                2
+    I introduced the term “Digital Twin” in Virtually Perfect:       While the focus of this paper is on the manufacturing phase,
+    Driving Innovative and Lean Products through Product             the use of the Digital Twin extends throughout the product’s
+    Lifecycle Management (pg. 133). I attributed it to John          life to provide value to its user and information on how it
+    Vickers of NASA whom I work with. We have subsequently           actually performed to its manufacturer. This larger use is
+    used this term in current projects.                              described in Virtually Perfect.
+
+
+Page 1 of 7                                                                           Digital Twin White Paper
+Copyright © Michael W. Grieves, LLC 2014
+These light-weight models allow today's        collect the data from the machines that
+simulation products to visualize and           perform operations on the physical part to
+simulate complex systems and systems of        understand exactly what operations, at
+systems, including their physical behaviors,   what speeds and forces, were applied. For
+in real-time and with acceptable compute       example, we can collect the torque
+costs.                                         readings of every bolt that attaches a fuel
+                                               pump to an engine in order to insure that
+These lightweight models also mean that        each engine/fuel pump attachment is
+the time and cost of communicating them        successfully performed.
+electronically is substantially less. They
+now can be shared not only with the            Extending Model
+organization but also throughout the
+supplier network. This enhances                Lifespans – A Matter of
+collaboration in both reducing time to         Unifying the Virtual and
+understand and enhancing both quality and
+depth of understanding of product              Real Worlds
+information and changes.
+                                               The amount and quality of information
+As importantly, we can simulate the            about the virtual and physical product
+manufacturing environment that creates         have progressed rapidly in the last decade.
+the product, including most operations,        The issue is that the two-way connection
+both automated and manual, that constitute     between real and virtual space has been
+the manufacturing process. These               lagging behind.
+operations include assembly, robotic
+welding, forming, milling, and other           Global manufacturers today either work
+manufacturing floor operations.                with the physical product or with the
+                                               virtual product. We have not developed
+                                               the connection between the two products
+                                               so that we can work with both of them
+                                               simultaneously.
+
+                                               The typical way we do this is to develop a
+                                               fully annotated 3-D model. We then
+                                               develop a manufacturing process that will
+                                               realize this model with a Bill of Process
+                                               (BOP) and Manufacturing Bill of
+                                               Materials (MBOM). The more
+                                               sophisticated and advanced manufacturers
+                                               then simulate the production process
+                                               digitally.
+On the physical side, we now collect more
+and more information about the                 However, at that stage, we then simply
+characteristics of the physical product. We    turn over the BOP and MBOM to
+can collect all types of physical              manufacturing and leave the virtual
+measurements from automated quality            models behind. In many cases currently,
+control stations, such as Coordinate           we even dramatically water down the
+Measuring Machines (CMMs). We can              usefulness of the model by producing 2-D
+                                               blueprints for the factory floor.
+
+Page 2 of 7                                                 Digital Twin White Paper
+Copyright © Michael W. Grieves, LLC 2014
+There are manufacturers who are bringing       the Unified Repository. This would enable
+3-D models to the factory floor by way of      two-way connection between the virtual
+terminals stationed in the work cells.         and physical product.
+However, even here there is not real
+integration and connection between the         On the virtual tool side, design and
+virtual model and the physical product         engineering would identify characteristics,
+taking shape on the factory floor. The         such as dimensions, tolerances, torque
+terminal model merely serves as a              requirements, hardness measurements, etc.,
+reference, and a human has to do perform       and place a unique tag in the virtual model
+the connection between the virtual and the     that would serve as a data placeholder for
+physical product on an ad hoc basis.           the actual physical product. Included in the
+                                               tag would be the as-designed characteristic
+As shown in Figure 2, linking the physical     parameter.
+product with the virtual product could take
+the form of the 3-D model not only             When the design was released for
+appearing on the screen but also               production, these tags would be collected
+incorporating actual dimensions from the       from the virtual product model and used to
+physical product. The information of the       create the UR. A lightweight model with
+physical product would overlay the virtual     the tags and their characteristics and
+product and highlight differences that         geometrical location would also be created.
+would need to be addressed.
+                                               On the physical side, these tags would be
+                                               incorporated into the MES in the Bill of
+                                               Process creation at the process step where
+                                               they will be captured. As the processes
+                                               were completed on the factory floor, the
+                                               MES would output the captured
+                                               characteristic to the UR.
+
+                                               The final step would be to incorporate this
+                                               back into the factory simulation. This
+                                               would turn the factory simulation into a
+This simultaneous view and comparison of       factory replication application. Instead of
+the physical and virtual product will reap     simulating what should be happening in
+major benefits, especially in the              the factory, the application would be
+manufacturing phase of the product.            replicating what actually was happening at
+                                               each step in the factory on each product.
+Digital Twin Fulfillment
+                                               The factory replication application would
+Requirements                                   be in constant communication with the UR,
+                                               picking up the latest data from actual
+In order to deliver the substantial benefits
+                                               production and displaying it in the virtual
+to be gained from this linkage between
+                                               factory.
+virtual and physical products, one solution
+is to have a Unified Repository (UR) that      Users could see in near real-time or even
+will link the two products together.           real time, what actually was occurring on
+                                               the factory floor and view the actual
+Both virtual development tools and
+physical collection tools would populate
+
+Page 3 of 7                                                 Digital Twin White Paper
+Copyright © Michael W. Grieves, LLC 2014
+product characteristics as they were going      translating it from visual information to
+through production cells.                       symbolic information and back to visually
+                                                conceptual information.
+There are a significant number of use
+cases that can be envisioned from having        With the digital twin to build a common
+such a capability.                              perspective, we can directly see both the
+                                                physical product information and the
+Digital Twin Model Use                          virtual product information,
+                                                simultaneously. Instead of looking at a
+Cases                                           report of factory performance and re-
+                                                conceptualizing how the product is
+The digital twin capability supports three      moving through the individual stations,
+of the most powerful tools in the human         looking at digital twin simulations allows
+knowledge tool kit. These three tools are:      us to see the progress of the physical
+conceptualization, comparison, and              product as it is moving and actually see
+collaboration. Taken together, these            information about the characteristics of the
+attributes form the foundation for the next     physical product.
+generation of problem solving and
+innovation.                                     Instead of looking at an array of numbers
+                                                on tolerance measurements, we can look at
+Conceptualization                               the products lined up in the virtual factory
+Unlike computers, humans do not process         and see the actual trend lines that indicate
+information, at least not in the sense of       a problem is developing.
+sequential step-by-step processing that
+                                                Because we have tagged the products with
+computers do. Instead, humans look at a
+                                                the designed characteristics, we can select
+situation and conceptualize the problem
+                                                those tags and see the designed parameters
+and the context of the problem.
+                                                and the actual parameters simultaneously.
+Humans take in all the data about the
+situation there interested in. They then        Comparison
+conceptualize the situation, seeing in their    The next tool that humans use in assessing
+mind's eye its various aspects. While they      situations is the idea of a comparison. We
+can do this looking at tables of numbers,       compare unconsciously and continuously
+reports, and other symbolic information,        our desired result and our actual result in
+their most powerful and highest bandwidth       order to determine a difference. We then
+input device is their visual sight.             decide how to eliminate that difference.
+                                                Comparison is one of most powerful
+What currently happens is that humans           intellectual tools that we possess.
+take visual information, reduce it to
+symbols of numbers and letters, and then        When we have the virtual product
+re-conceptualize it visually. In the process,   information and the physical product
+we lose a great deal of information, and        information completely separate, we still
+we introduce inefficiencies in time.            can do that comparison. However, it is
+                                                inefficient, as we have to look at the
+The capability of the digital twin lets us      physical product information, find the
+directly see the situation and eliminate the    corresponding virtual product information,
+inefficient and counterproductive mental        and then work out the differences.
+steps of decreasing the information and
+
+Page 4 of 7                                                  Digital Twin White Paper
+Copyright © Michael W. Grieves, LLC 2014
+With the digital twin model, we can view       Collaboration
+the ideal characteristic, the tolerance
+corridor around that ideal measurement,        The most powerful things that humans do
+and our actual trend line to determine for     is collaborate with each other in order to
+range of products whether we are where         bring more intelligence, more variability
+we want to be. Tolerance corridors are the     of perspectives, and better problem
+positive and negative deviations we can        solving and innovation to situations. The
+allow before we deem a result                  problem with conceptualization as it
+unacceptable.                                  occurs without the digital twin model is
+                                               that this conceptualization occurs only
+Depending on how we implemented this           within the individual. The digital twin
+capability, we could see the differences in    model allows a shared conceptualization
+terms of color, with colors progressing        that can be visualized in exactly the same
+from green, “there is no difference,” to       way by an unlimited amount of individuals
+yellow, “we are in our tolerance corridor,”    and by individuals who do not need to
+to red, “we are beyond the tolerance           share the same location.
+corridor.” We can then make
+instantaneous decisions about the              With the digital twin capability, we can
+differences.                                   look at any physical product at any stage
+                                               on the factory floor and overlay the virtual,
+We can do this with measurements, tensile      product on top of it. This capability of
+strength, torque readings, and pretty much     virtual products can be extended across
+any characteristic where we can define the     multiple factories. This means that
+desired characteristic in some sort of a       individuals across the world can not only
+measurement, either quantitative or even       looking at the performance of their own
+qualitative. We can enable this capability     factory, but they can be monitoring how
+for a single product or a range of products.   they are doing against factories in other
+Using the example from above as to trend       parts of the world. A problem that arises in
+lines, we could overlay the ideal trend on     one factory can be identified and
+the actual trend lines.                        controlled not only in that factory, but the
+                                               solution immediately transferred and
+Having this capability, also allows us to do   implemented in all other factories across
+the comparisons and adjust future              the globe.
+operations. For example, if we were seeing
+tolerances on the plus side of our ideal       In the past, factory managers had their
+measurement, we could change parameters        office overlooking the factory so that they
+in the operations of cells further down the    could get a feel for what was happening on
+line to adjust them to err on the side of      the factory floor. With the digital twin, not
+negative tolerances. Instead of                only the factory manager, but everyone
+degenerating into tolerance stacking, we       associated with factory production could
+could ensure tolerances were distributed       have that same virtual window to not only
+around a mean.                                 a single factory, but to all the factories
+                                               across the globe.
+The last tool we have is collaboration.
+                                               Instead of simply viewing a factory
+                                               simulation of what should take place in the
+                                               factory, factory replication means that we
+                                               can see what is actually taking place on
+
+Page 5 of 7                                                  Digital Twin White Paper
+Copyright © Michael W. Grieves, LLC 2014
+the factory floor as parts move through the   contained on the virtual product be
+various work cells and inspection stations.   synchronized. This will open up an entire
+                                              new set of use cases.
+However, as Figure 2 illustrates, it is
+exponentially better than simply seeing the   Specifically by merging the virtual product
+progression and completion of products.       information as to how the product is to be
+We can also see the key design                manufactured and the information about
+characteristics that we are most concerned    how the product is actually being
+about, the actual characteristics we have     manufactured, we can have an
+achieved, and the gap between the desired     instantaneous and simultaneous
+and actual.                                   perspective on how the manufactured
+                                              product is meeting its design specification
+The digital twin capability with its          goals.
+conceptualization, comparison, and
+collaboration capability frees us from the    By using this information, we can change
+physical realm where humans operate           digital factory simulation, which attempts
+relatively inefficiently. We can now move     to predict how the product is to be
+to virtual realm where physical location is   manufactured into a digital factory
+irrelevant, and humans from across the        replication, which shows how the product
+globe can have common visualization,          is actually being manufactured. We can
+engage in comparisons identifying the         then compare it against the design
+difference between what is and what           specifications. This can occur in real time
+should be, and collaborating together. This   or near real-time. This provides a window
+is extremely powerful and only occurs if      onto the factory floor for anyone at any
+we can match the physical product with        time from any place.
+the virtual product.
+                                              Focusing on the connection between the
+                                              physical product and the virtual product
+                                              enables us to conceptualize, compare, and
+                                              collaborate. We can conceptualize visually
+                                              the actual manufacturing processes. We
+                                              can compare the formation of the physical
+Conclusion                                    product to the virtual product in order to
+                                              ensure that what we are producing is what
+Over the last decade, there have been         we wanted to produce. Finally we can
+dramatic advances in the capabilities and     collaborate with others in our organization
+technologies of both the data collection of   and even throughout the supply chain to
+the physical product and the creation and     have up-to-the-minute knowledge of the
+representation of the virtual product, the    products that we are producing.
+Digital Twin. The issue is that while the
+data information of each of these areas has   Focusing on this connection between the
+increased dramatically, the connection        physical product and the virtual product
+between the two data sources has lagged       will improve productivity, uniformity of
+behind.                                       production, and ensure the highest quality
+                                              products.
+This white paper has proposed that the
+connection between the data about the
+physical product and the information
+
+
+Page 6 of 7                                                Digital Twin White Paper
+Copyright © Michael W. Grieves, LLC 2014
+About Dr. Michael Grieves                     including serving on the board of public
+Dr. Michael Grieves is a world-renowned       companies in both China and Japan.
+authority on Product Lifecycle
+Management (PLM). Dr. Grieves has             Dr. Grieves has a BSCE from Michigan
+written and lectured extensively on the       State University and an MBA from
+topic and is a frequent keynote speaker on    Oakland University. He received his
+PLM. Dr. Grieves’ works include the           doctorate from the Case Western Reserve
+seminal work on PLM, Product Lifecycle        University Weatherhead School of
+Management: Driving the Next Generation       Management.
+of Lean Thinking (McGraw-Hill, 2006)
+and Virtually Perfect: Driving Innovative
+and Lean Products through Product             About the Sponsor
+Lifecycle Management (SCP, 2010)              Dassault Systèmes, the 3DEXPERIENCE
+                                              Company, serves 190,000 customers
+Dr. Grieves consults with a number of         across 140 countries, providing virtual
+leading international manufacturers and       universes for sustainable innovation.
+governmental organizations such as            Dassault Systèmes’ DELMIA brand offers
+NASA.                                         products that connect the virtual and real
+                                              worlds of manufacturing. As part of
+Dr. Grieves is the Co-Director of the         DELMIA, the Apriso product portfolio –
+Center for Lifecycle and Innovation           including its suite of manufacturing
+Management (CLIM) at the Florida              operations management applications –
+Institute of Technology and is a Research     helps manufacturers transform their global
+Professor in the College of Business and      operations to achieve and sustain
+the College of Engineering.                   operational excellence. Learn more at
+                                              apriso.com, apriso.com/blog, or follow us
+Dr. Grieves is Chairman Emeritus of           at @Apriso.
+Oakland University’s School of Business
+Board of Visitors. He has taught in the
+United States, China, and Europe at the
+university senior undergraduate, and
+graduate school levels and has authored
+and taught executive education courses. Dr.
+Grieves is a Professor at CIMBA
+University, Asolo, Italy with an
+appointment at the University of Iowa.
+
+Dr. Grieves has over forty-five years
+experience in the computer and data
+communications industry. He has been a
+senior executive at both Fortune 1000
+companies and entrepreneurial
+organizations during his career. He
+founded and took public a national
+systems integration company and
+subsequently served as its audit and                                          Version 1411.2
+compensation committee chair. Dr.
+Grieves has substantial board experience,
+
+Page 7 of 7                                                Digital Twin White Paper
+Copyright © Michael W. Grieves, LLC 2014
+

@@ -1,0 +1,345 @@
+Defence Life Science Journal, Vol. 2, No. 1, January 2017, pp. 54-58, DOI : 10.14429/dlsj.2.11001
+ 2017, DESIDOC
+
+
+
+
+                  All Year Round Vegetable Cultivation in Trenches in Cold Arid
+                                   trans-Himalayan Ladakh
+                   Stanzin Angmo, Phunchok Angmo, Diskit Dolkar, Tsewang Norbu, Eli Paljor,
+                                    Bhuvnesh Kumar, and Tsering Stobdan*
+                               Defence Institute of High Altitude Research, Leh-Ladakh-194 101, India
+                                                     *
+                                                       E-mail: ts_mbb@yahoo.com
+
+                                                                  ABSTRACT
+
+                    Trench greenhouse is a low cost underground rectangular structure (30’×10’×3’; L×W×D) in north-south
+              orientation with stone wall on four sides. It is covered with polyethylene sheet at ground level during winter months.
+              The air temperature inside the trench was found to be 20.7±2.8 °C warmer during day and 7.0±1.2 °C at night
+              that support growing of leafy vegetables during winter (mid October to early March). Three cycles of crops were
+              grown in a year in the greenhouses as against single crop in open field condition in cold trans-Himalayan Ladakh
+              region. Spinach production was 64 kg -70 kg per trench during mid October to early March. Black plastic mulch
+              significantly increased spinach production during winter months. Vegetable seedlings (13,000 to 39,000 numbers per
+              trench) were raised during late March to early May, which is not possible in open field condition otherwise. A variety
+              of warm-season vegetables were harvested (6 kg - 210 kg per trench) from the trenches during summer months.
+              Keywords: Food security; Greenhouse; High altitude; Mulching; Solar energy; Trench
+
+
+
+1.    INTRODUCTION                                                          and the local populace of the remote mountain areas, especially
+      Trans-Himalayan Ladakh is a unique place in the world                 during winter months is a formidable challenge.
+where living organisms have to experience conspicuously                           Passive solar greenhouse has played a significant role not
+different environment as compared to their traditional niches.              only in production of leafy vegetables in sub-zero temperature
+The region is characterised by extreme temperature variations,              during winter months but also helped in extending the growing
+low precipitation mostly in the form of snow, high wind                     season in Ladakh. The first greenhouse (glasshouse) in Ladakh
+velocity, sparse plant density, thin atmosphere with high UV-               was established in 1964 at Defence Institute of High Altitude
+radiation and fragile ecosystem. The average altitude of human              Research (DIHAR), formerly Field Research Laboratory, for
+habitation in Ladakh is over 3,000 m amsl1 and the temperature              growing vegetable during winter months. But soon it was
+drop up to -30 ºC in winter. Long harsh winters reduce the                  realised that it is difficult to setup a traditional greenhouse in
+growing season of fresh vegetables to just three to four months             the mountain terrain due to logistics, high cost, and requirement
+per year. The region is sparsely populated where native human               of expertise for installation. To overcome these problems, a
+inhabitants have learnt to live with the adverse conditions.                low cost passive solar greenhouse, based on trench warfare,
+However, in past decades, a large number of military troops                 was then conceived in late 1960s at DIHAR. Vegetables were
+are being stationed in the region due to the geo strategic nature           grown in trenches covered with polyethylene sheets to save the
+of the location. High altitude and harsh climatic conditions                crops from being frozen during the winter months. The idea
+are the basic environmental challenges while meeting the                    worked well and the technology was refined over the years.
+nutritional requirements for maintaining highest level of                   Construction of trench greenhouse is easy, cheap and do not
+mental and physical fitness of the soldiers operating in such               require much of expertise. Growing vegetables in trenches is
+adverse conditions are the other critical challenges. Providing             now popular as ‘Trench Cultivation’ among the local farmers
+essential nutritional support to those operating in high altitude           and the army in Ladakh sector. Trench greenhouse is now
+are best taken from resources available locally as timely supply            widely recognised as the most economical and easy to establish
+of fresh vegetables from low land is not always possible due to             passive solar greenhouse for Ladakh region2-6. Incentives are
+logistics constrains. But a short agriculture season, sub fertile           also being given by the Government for promotion of trench
+soil, remoteness and the region remaining cut-off for over six              greenhouse in Ladakh due to its usefulness. The increased
+months in a year are other inherent constraints. Therefore,                 use of this greenhouse has not only improved dietary intake
+meeting the requirement of fresh vegetables for the soldiers                of vegetables during winter months but also provided an
+                                                                            economic opportunity for sale of early season vegetables by
+Received : 21 December 2016, Revised : 09 January 2017                      the farmers of the region.
+Accepted : 17 January 2017, Online published : 28 March 2017
+
+54
+                        angmo, et al.: Def. Life SCI. J., Vol. 2, No. 1, january 2017, DOI : 10.14429/dlsj.2.11001
+
+     Previous studies have recorded the performance evaluation
+of leafy vegetables in trench greenhouse during winter
+months2-4,7. But no studies were carried out for cultivation of
+vegetables throughout the year. Therefore, the objective of the
+present study was to investigate all year round performance
+evaluation of trench greenhouse for vegetable cultivation in
+trans-Himalayan Ladakh. Efforts were made to study the soil
+and the ambience temperature, and effect of black plastic
+mulching (BPM) on crop performance during winter months
+in the greenhouse.
+
+2. MATERIALS AND METHODS
+2.1 Study Site and Environmental Conditions
+      Field experiments on vegetable cultivation and nursery
+raising in underground trenches were conducted from 2014
+to 2016 at an experimental farm of Defence Institute of
+High Altitude Research in trans-Himalayan Ladakh, India                                  Figure 1. Trench greenhouse.
+(34°08.3’N; 77°34.3’E, elevation 3344 m). The ambient
+environmental conditions during the study period at three               greenhouses located on a rectangular flat plot during 2014 to
+different cropping seasons were as follow:                              2016. Leafy vegetables were grown during mid October to early
+      Mid October to early March: Mean maximum and                      March. Vegetable nurseries were raised in the trenches during
+minimum temperature was 6.5±2.8 ºC and -7.5±3.4 ºC,                     late March to early May, followed by summer crops during
+respectively. The mean maximum and minimum relative                     mid May to early October. Data were recorded on crop yield,
+humidity was 35.2±2.2 % and 28.0±2.3 %, respectively. The               number of seedlings, air and soil temperature. Air temperature
+light intensity at noon was 83883±32266 lux.                            was recorded with a minimum and maximum thermometer
+      Late March to early May: Mean maximum and minimum                 (GH Zeal Limited, London). Soil temperature was measured
+temperature was 13.4±2.2 ºC and -0.1±2.3 ºC, respectively. The          at 10 cm depth using a soil thermometer. The light intensity
+mean maximum and minimum relative humidity was 30.9±1.8                 was measured with a light meter (HD450, Extech Instruments).
+% and 24.5±1.5 %, respectively. The light intensity at noon             Chlorophyll was measured with Chlorophyll Meter SPAD-502
+was 122761±41915 lux.                                                   (Konica Minolta Sensing Inc., Japan).
+      Mid May early October: Mean maximum and minimum
+temperature was 20.4±2.3 ºC and 7.4±1.8 ºC, respectively. The           2.4 Growing Leafy Vegetable (mid October to early
+mean maximum and minimum relative humidity was 26.8±2.9                       March)
+% and 21.1±1.4 %, respectively. The light intensity at noon                   Spinach (var. Delta) was grown in trenches at 6’’×6’’
+was 120412±28187 lux.                                                   spacing either through direct seed sowing or through root
+                                                                        transplanting in mid October. Farm yard manure (FYM) (50
+2.2 Description of the Trench Greenhouse                                kg), urea (60 g) and DAP (30 g) were applied in each trench at
+     Trench greenhouse is a passive greenhouse for growing              the time of field preparation. Irrigation was done by flooding
+vegetables. It is an underground rectangular trench (30’ × 10’          at 40-50 days interval. Weeding was done once during the
+× 3’; Length × Width × Depth) in north-south orientation with           growing season. Two harvests were made, first in mid
+stone wall on four sides (Fig. 1). A furrow (1’ 6’’ width) is made      December and second in early March. To study the effect of
+inside the trench towards the east wall for irrigation. Six to          mulching on crop growth, BPM (30 micron) was laid manually
+eight plots are made in each trench. Five cylindrical galvanised        and transplant holes of 5 cm diameter were made at the time
+iron pipes (5 cm dia, 13’ long) are placed horizontally in east-        of field preparation. To study the effects of colour of additional
+west direction at 6 feet gap on top of the trench at ground level       layer of polyethylene sheet on top of the translucent sheet on
+to hold the cladding material. UV stabilised 120 GSM Rigidex            the trench during harsh winter, a translucent sheet (120 GSM)
+translucent polyethylene sheet (33’ × 13’, length × width) is           was put in place of the black sheet (120 GSM). Effects of
+covered on top of the trench during October to May. In harsh            directional position within a trench on soil temperature and
+winter, a black polyethylene sheet (120 GSM) is placed on top           plant growth was determined by taking measurements on
+of the translucent cladding material at night to retain heat inside     centre of beds each on south, centre and north directions of the
+the trench8. Stones are placed on edges of the polyethylene             north-south oriented trench greenhouse.
+to check blowing off the sheet by strong wind. The cladding
+material is partly open in May and October and fully removed            2.5 Raising Vegetable Nursery (late March to early
+during summer months (June to September) to control the                      May)
+excessive heat build up inside the trench.                                   Vegetable nurseries of different crops were raised in the
+                                                                        trench greenhouse. Seeds were sown in line at 6’’ to 8’’ gap.
+2.3 Experimental Design and Treatments                                  FYM (10 kg), urea (60 g) and DAP (30 g) were applied in each
+    Three cycles of crops were grown each year in 13 trench             trench at the time of field preparation. Irrigation was done by
+
+                                                                                                                                       55
+                       angmo, et al.: Def. Life SCI. J., Vol. 2, No. 1, january 2017, DOI : 10.14429/dlsj.2.11001
+
+flooding, and one manual weeding was done during the period.                  plants on centre and south side of the greenhouse. Slow growth
+Quantity of seed used and number of seedling raised in each                   on south side of the greenhouse may be due to the shadowing
+trenches were also determined.                                                effect of the trench walls. Shadow cause drop in temperature,
+                                                                              which adversely affect crop growth and yield. BPM increased
+2.6 Growing Summer Vegetable (mid May to early                                plant growth (Table 3) and yield (Table 4), which could be
+     October)                                                                 attributed to higher soil temperature due to the mulch. Root
+     A variety of warm-season crops were grown in trenches                    transplanting resulted in significantly higher spinach yield as
+during summer. FYM (20 kg), urea (60 g) and DAP (30 g)                        compared to direct seed sowing (Table 4).
+were applied in each trench at the time of field preparation.
+Second application of urea (60 g) was done at 45 days after                   3.1.3    Effect of Colour of Additional Layer of
+transplanting. Irrigation was done by flooding at 5-7 days                             Polyethylene Cover
+interval. Manual weeding was done 3-4 times during the                              Colour of additional layer of polyethylene sheet on top of
+cropping season.                                                              the translucent sheet on the greenhouse at night had a significant
+                                                                              effect during harsh winter. Additional layer of translucent sheet
+3. RESULTS AND DISCUSSION                                                     had a significant positive effect on soil temperature, plant
+3.1 Growing Leafy Vegetable in               Table 1.    Mean monthly ambient temperature in open and trench greenhouse and its
+    Winter                                               difference
+                                                Month                 Open                        Trench            Difference (Trench-Open)
+3.1.1 Air Temperature
+                                                            Max (°C)      Min (°C) Max (°C) Min (°C)       Max (°C)      Min (°C)
+     The air temperature of outdoor and
+trench greenhouse is presented in Table 1.   January       0.7±2.1       -13.3±2.9 18.3±5.1  -4.5±1.9     17.5±3.1     8.7±1.0
+The outdoor mean maximum and                 February      2.8±3.0       -9.5±3.5  24.3±6.5  -2.3±2.0     21.5±3.5     7.3±1.5
+minimum temperature was 6.5±2.8°C            March         7.9±3.3       -5.0±3.5  34.1±4.3  3.5±1.6      26.2±1.0     8.6±1.9
+and -7.5±3.4 °C, respectively during         April         12.4±2.0      -0.4±2.3  24.5±2.9  3.1±1.8      12.1±0.8     3.4±0.5
+mid October to early March. The
+                                             May           16.8±2.5      3.7±1.7   30.1±3.1  6.3±1.7      13.3±0.6     2.6±0.0
+corresponding temperature inside the
+trench greenhouse was 27.2±5.6 °C and        October       14.5±3.4      0.2±3.1   27.5±3.7  3.9±0.6      13.0±0.4     3.7±2.5
+-0.5±2.3 °C, respectively. Therefore, the    November 8.8±2.3            -6.6±2.8  26.9±4.7  0.9±4.0      18.1±2.5     7.5±1.2
+air temperature inside the trench was        December 2.6±3.4            -11.3±4.2 23.1±5.5  -3.0±2.4     20.5±2.1     8.3±1.9
+20.7±2.8 °C warmer during day and            Mean          8.3±2.7       -5.3±3.0  26.1±4.5  1.0±2.0      17.8±1.7     6.3±1.3
+7.0±1.2 °C at night. In comparison, the
+                                            Values represented as mean ± SD
+optimum temperature for spinach growth
+is 15-20 °C .
+           9
+                                           Table 2. Effect of directional position and black plastic mulch on soil temperature at 10
+                                                        cm depth in north-south oriented trench greenhouse
+3.1.1    Soil Temperature:                     Month         Time                     Bare soil                            Mulch
+      The soil temperature inside
+                                                                         South         Centre       North      South       Centre      North
+the trench greenhouse is presented
+in Table 2. The bed position in the          December      10 AM        2.1±1.4       2.7±1.0     4.0±1.3     3.1±1.4     4.0±1.2     4.6±1.5
+trench has significant effect on soil                      12 PM        3.7±1.2       4.4±1.4     5.8±1.4     4.1±1.4     5.6±1.3     5.9±1.2
+temperature. Beds located on north                         2 PM         5.3±1.4       5.8±1.6     8.1±1.4     5.6±1.3     7.2±1.2     8.2±1.2
+side of the north-south oriented                           4 PM         6.0±1.5       7.7±1.3     8.4±1.1     6.1±1.5     7.7±1.3     9.1±1.4
+greenhouse was warmer by 0.9 °C and          January       10 AM        1.0±0.7       1.6±0.9     2.3±1.0     1.6±0.5     2.3±1.0     2.3±1.0
+1.7 °C than that of centre and south
+                                                           12 PM        2.1±1.1       2.7±1.1     4.1±1.7     2.2±0.9     3.8±1.5     4.1±1.6
+located beds, respectively. Difference in
+soil temperature within a trench is due                    2 PM         3.8±1.8       4.9±1.8     6.1±1.9     3.8±1.4     5.6±2.1     6.4±2.3
+to shadowing effect and slow release                       4 PM         4.6±2.0       5.7±2.1     7.2±2.3     4.7±1.7     6.4±2.0     7.4±2.3
+of heat from the walls during night.         February      10 AM        4.0±1.8       4.5±1.9     5.5±1.3     4.1±1.7     4.9±1.5     5.5±1.6
+BPM increases the soil temperature by                      12 PM        5.6±1.8       6.3±1.8     7.0±1.7     5.6±1.8     6.8±1.8     7.3±2.0
+0.3 °C - 0.8 °C.
+                                                           2 PM         6.6±1.8       8.0±2.5     8.5±2.3     7.4±2.6     8.4±2.3     8.6±2.4
+3.1.3 Crop Growth and Yield                                4 PM         7.5±2.3       8.5±2.7     9.3±2.9     8.1±2.0     9.0±2.4     9.5±2.7
+     Growth and chlorophyll content          March         10 AM        7.3±2.2       8.0±2.6     8.5±2.9     7.8±2.5     9.0±2.6     9.0±2.6
+of spinach is presented in Table 3.                        12 PM        9.3±3.5       9.8±3.0     9.8±3.0     9.3±2.5     10.0±2.9    10.0±2.9
+The plant position in the trench has a                     2 PM         11.0±2.8      11.3±3.1    11.3±3.1    11.5±3.4    12.8±3.4    11.8±2.9
+significant effect on growth related
+                                                           4 PM         11.8±3.2      12.8±3.2    13.0±3.4    12.3±3.6    14.0±3.6    13.3±3.5
+parameters. Plants on north side of
+the north-south oriented greenhouse          Mean                       5.7±1.9       6.5±2.0     7.4±2.0     6.1±1.9     7.3±2.0     7.7±2.1
+showed significantly higher growth than     Values represented as mean ± SD
+
+
+56
+                                angmo, et al.: Def. Life SCI. J., Vol. 2, No. 1, january 2017, DOI : 10.14429/dlsj.2.11001
+
+Table 3.         Effect of plant position and black plastic mulching on growth and leaf chlorophyll              inside the trench greenhouse was
+                 content of spinach (var. Delta) in a north-south oriented trench greenhouse during              recorded 29.0±2.6 and 4.9±1.5
+                 winter (mid October to early March)                                                             °C, respectively. Therefore, the
+        Parameters      DAT*                    Bare soil                                  Mulch                 air temperature inside the trench
+                                    South          Centre      North         South         Centre     North      remained 15.6±0.4 °C warmer
+                                                                                                                 during day and 5.0±0.8 °C at night
+    Plant height        60        11.3±2.3      14.5±3.9    18.2±0.4       13.2±1.8       17.4±1.1   17.8±0.7
+    (cm)                                                                                                         from late March to early May. Sale
+                        90        14.9±3.6      17.9±4.1    25.5±4.1       15.7±0.7       21.3±1.4   24.8±1.6    of nursery remains the main source
+                        120       20.8±2.8      21.7±5.1    32.0±2.2       22.4±2.4       25.3±2.5   30.6±7.0    of income from trench greenhouse to
+    No. of leaves       60        4.0±0.0       4.7±0.6     5.0±0.6        4.0±0.6        4.3±0.6    4.7±1.0     a progressive farmer. From a single
+                                                                                                                 trench, 13000 to 39000 seedlings
+                        90        5.0±0.0       5.7±0.6     6.7±0.0        5.7±1.0        6.7±0.6    6.9±0.6
+                                                                                                                 were raised depending on the crop
+                        120       6.7±1.5       8.3±1.2     7.3±0.6        7.3±0.6        8.0±1.0    8.7±1.2     (Table 6). 			
+    Chlorophyll         60        51.8±8.1      51.3±3.9    53.1±3.8       51.9±0.6       53.3±5.0   49.4±3.9    			
+    content             90        50.2±7.5      62.8±4.8    59.5±6.1       57.5±5.3       60.7±7.6   58.4±4.1    3.3       Growing Summer
+    (SPAD)                                                                                                       Vegetable
+                        120       52.4±0.3      53.9±3.6    54.5±8.2       52.2±2.3       56.4±7.1   57.3±6.6
+                                                                                                                 A variety of vegetables were grown
+Values represented as mean ± SD; *DAT: days after transplanting                                                  in the trenches (Table 7). Warm-
+Table 4.         Effect of planting material and black plastic mulching                      season crops such as cucurbits, tomato, capsicum,
+                 on spinach (var. Delta) production (kg per trench)                          brinjal etc are preferred during summer months in
+                 during mid October to early March                                           the trenches. Growing crops such as capsicum and
+                  Planting material      Bare soil      Mulch                                brinjal in open field condition resulted in low crop
+                                                                                             productivity in Ladakh condition.
+                  Root transplanting     64±4           70±5
+                  Seed sowing            31±4           37±3
+                 Values represented as mean ± SD                                       Table 6.       Production of vegetable seedlings in trench greenhouse
+                                                                                                      during late March to early May
+Table 5.         Colour effect of additional layer of polyethylene cover
+                 at night during harsh winter on soil temperature,                                                       Seed rate per    No. of seedlings
+                                                                                          Crop                Variety
+                 plant growth and yield of spinach (var. Delta)                                                          trench (gram)    per trench
+                                                                                          Brinjal             Janak      90               14680±1562
+    Parameters                                  Colour of polyethylene
+                                                                                          Broccoli            Fiesta     100              15090±1290
+                                             Black             Translucent
+                                                                                          Cabbage             Megaton    110              16395±1395
+    1
+        Maximum air temperature (°C)         22.3±2.1          24±2.3
+                                                                                          Capsicum            BSS-89     130              14924±1670
+    1
+        Minimum air temperature (°C)         -3.7±0.4          -4.1±0.5
+                                                                                          Cauliflower         Amazing    100              14520±1321
+    1
+        Soil temperature (°C)                4.3±1.4           6.1±1.6
+                                                                                          Chilli              Garima     120              13000±1224
+    2
+        Plant height (cm)                    21.7±5.1          34.5±2.4
+                                                                                          Onion               Lucifer    180              38934±2540
+    2
+        Number of leaves                     8.3±1.2           8.4±0.9
+                                                                                          Red Cabbage         Primero    100              16680±1562
+    2
+        Chlorophyll content (SPAD)           53.9±3.6          60.2±1.8
+                                                                                          Tomato              Tolstoi    80               23632±1610
+    Spinach yield (kg/trench)                64±4              75±7
+                                                                                       Values represented as mean ± SD
+1
+ Average data of December and January; 2120 days after transplanting at centre
+of the greenhouse; Values represented as mean ± SD
+                                                                          Table 7.    Marketable yield of warm-season crop in trench greenhouse
+growth and overall crop yield as compared to that of                                  during mid May to early October
+the traditionally used black sheet (Table 5). Among                        Crop                     Variety              No. of plants   Marketable yield
+other factors, greenhouse with two layers of translucent                                                                 per trench      (kg) per trench
+sheet receives sunlight for extended period in a day.
+                                                                           Bottle gourd             Shramik              18              82.2±12.0
+Plants in trench with black sheet cover receive sunlight
+only when the additional layer is removed manually in                      Brinjal                  Janak                102             41.2±6.2
+the morning.                                                               Capsicum                 California Wonder    140             19.1±2.2
+                                                                           Chilli                   Saundarya            140             8.0±0.9
+3.2 Raising of Vegetable Nursery                                           Cucumber                 BSS-647              32              65.5±7.2
+     Seedlings of a variety of crops were raised in
+                                                                           Paprika                  KTPL                 134             6.0±0.8
+the trench greenhouse, which provide early crop
+                                                                           Pumpkin                  Local selection      18              210.6±40.5
+production in the region. The outdoor mean maximum
+and minimum temperature was recorded 13.4±2.2 and                          Summer squash            Australian Green     24              170.5±22.6
+-0.1±2.3 °C, respectively, which do not support seedling                   Tomato                   Tolstoi              140             160.4±22.9
+growth. However, the corresponding temperature                            Values represented as mean ± SD
+
+
+                                                                                                                                                             57
+                      angmo, et al.: Def. Life SCI. J., Vol. 2, No. 1, january 2017, DOI : 10.14429/dlsj.2.11001
+
+4.   CONCLUSION                                                       8.   Mishra, G.P.; Singh, N.; Kumar, H. & Singh, S.B.
+     Low cost trench greenhouse was found effective for                    Protected cultivation for food and nutritional security at
+production of vegetables all year round in cold mountain                   Ladakh. Def. Sci. J., 2010, 60, 219-25.
+region. The air temperature inside the trench was 20.7±2.8                 doi: 10.14429/dsj.60.343
+°C warmer during day and 7.0±1.2 °C at night that support             9.   Araki, Y.; Inoue, S. & Murakani, K. Effect of shading on
+growing of leafy vegetables in winter. Plastic mulching                    growth and quality of summer spinach. Acta Hort., 1999,
+significantly enhanced crop productivity during winter                     483, 105-10.
+months. Vegetable seedlings were raised during late March to               doi: 10.17660/ActaHortic.1999.483.10
+early May in trench greenhouse, which is not possible in open
+field conditions otherwise. A variety of warm-season crops            ACKNOWLEDGEMENTS
+were also successfully grown in the trenches during summer                 The study was supported by Defence Research and
+months. Change in quantity and quality of light transmitted           Development Organisation (DRDO), Ministry of Defence,
+by greenhouse cladding material is known to influence plant           Government of India. SA, PA and DD are grateful to DRDO
+growth and bioactive content. Therefore, further investigations       for providing Senior Research Fellowship.
+on growth and quality of crops grown under trench are
+needed.                                                               Contributors
+
+Conflict of Interest: None                                            Ms Stanzin Angmo is senior research fellow at DIHAR, Leh.
+                                                                      She is working on enhancing vegetable crop productivity in
+REFERENCES                                                            trans-Himalayan Ladakh.
+1. Stobdan, T.; Targais, K.; Lamo, D. & Srivastava, R.B.
+                                                                      Ms Phunchok Angmo is senior research fellow at DIHAR,
+   Judicious use of natural resources: a case study of                Leh. She is working on greenhouse technology for cold arid
+   traditional uses of Seabuckthorn (Hippophae rhamnoides             region.
+   L.) in trans-Himalayan Ladakh, India. Natl. Acad. Sci.
+   Lett., 2013, 36, 609-13.                                           Ms Diskit Dolkar is senior research fellow at DIHAR, Leh.
+   doi: 10.1007/s40009-013-0177-4                                     She is working on biofertilizer for cold arid region.
+2. Singh, B. & Dhaulakhandi, A.B. Application of solar
+   greenhouses for vegetable production in cold desert. In:           Mr Tsewang Norbu is Senior Technical Assistant in Plant
+   Energy Efficiency Policy and the Environment. Elsevier             Science Division at DIHAR, Leh. He received his B.Sc degree
+                                                                      from Jammu University.
+   Sciences Ltd, UK, 1998. pp 2311-4
+3. Singh, B. Studies on suitability of various structures for         Mr Eli Paljor is Technical Officer ‘D’ in Plant Science Division
+   winter vegetable production at sub zero temperatures.              at DIHAR, Leh. He has vast experience in greenhouse and
+   Acta Hort., 2000, 517, 309-14.                                     vegetable cultivation in Ladakh.
+   doi: 10.17660/ActaHortic.2000.517.38
+4. Shahi, N.C.; Ahamad, M.F.; Kumar, A. & Lohani, U.C.                Dr Bhuvnesh Kumar is Director, Defence Institute of High Altitude
+   Present status and future strategies for popularizing              Research. He obtained his graduate degree in Veterinary Sciences
+   greenhouses in Kashmir and Ladakh region of J & K state            (BVSc and AH), MVSc and PhD in Veterinary Medicine from
+   (India). Agric. Mech. Asia Afr. Lat. Am., 2011, 42, 54-60.         G.B. Pant University of Agriculture and Technology, Pantnagar
+                                                                      (Uttarakhand) in the year 1982, 1984 and 1999, respectively.
+5. Angchok, D. & Srivastava, R.B. Technology intervention
+                                                                      He has been a member of G-FAST from Life Science cluster,
+   and repercussion among high altitude community of                  Project Director of LIC Programme and Director, PM (LS).
+   Ladakh: a case study of trench greenhouse. Indian Res. J.          He has vast experience of working in mountainous regions
+   Exten. Educ., 2012, 1, 268-71.                                     covering western, central and north east Himalayas.
+6. Akbar, P.I.; Kanwar, M.S.; Mir, M.S. & Hussain, A.
+   Protected vegetable cultivation technology for cold                Dr Tsering Stobdan is Scientist ‘E’ and Head, Plant Science
+   arid agro-ecosystem of Ladakh. Int. J. Hortic., 2013, 3,           Division at DIHAR, Leh. He received his PhD in Molecular
+   109-13.                                                            Biology & Biotechnology from Indian Agricultural Research
+   doi: 10.5376/ijh.2013.03.0019                                      Institute, New Delhi. He has 5 patents including one in USA,
+                                                                      over 40 publications in reputed national and international
+7. Dwivedi, S.K.; Paljor, E. & Ahmed, Z. Designing and
+                                                                      journals, two monogram and 20 book chapters to his credit.
+   evaluation of a low cost under ground (trench) greenhouse          Two technologies developed by him have been successfully
+   structure for crop production in cold arid zone. J. Rural          transferred to Industries. He is the executive member of
+   Technol., 2006, 3, 34-6.                                           Seabuckthorn Association of India.
+
+
+
+
+58
+

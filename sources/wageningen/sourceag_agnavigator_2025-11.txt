@@ -1,0 +1,55 @@
+Source.ag secures $17.5M to scale applied AI for growers in CEAdefault-output-block.skip-mainNews and Analysis on Global Ag Innovation, Investment and Sustainability
+
+SearchmenuhomemenuhomeBusinessSectorsTechEnvironmentResourcesEventsClose menuQueryly searchHomeBusinessShow Business sub sectionsFunding, mergers &amp; acquisitionsStart-upsPolicy &amp; regulationInnovation &amp; trendsSustainabilityAccreditationsPartner FeatureSectorsShow Sectors sub sectionsPrecision agricultureRegenerative agricultureIndoor &amp; vertical farmingAnimal healthAgri-foodBlue foodTechShow Tech sub sectionsRobotics, automation &amp; equipmentCrop inputsGenomicsDigitisationAISupply chainBiologicalsEnvironmentShow Environment sub sectionsSoil healthBiodiversityWaterMethane reductionCarbonWaste reduction &amp; valorisationResourcesShow Resources sub sectionsAutomation, robotics, equipmentCrop inputs, herbicides, biologicals, pest controlDigital, AI, data, cloud solutionsSoil health, plant healthVenture capitalNot for profit, associationsAgricultural machineryPartnersEventsShow Events sub sectionsShows &amp; conferencesOnline eventsEditorial webinarsAwardsPartner WebinarsSource.ag secures $17.5M to scale applied AI for growers in CEABy Oliver Morrison04-Nov-2025 Last updated on 04-Nov-2025 at 12:03 GMT
+
+“We support growers in offering plant models, so that they can simulate decision making process to confidently make decisions before having the hands-on experience.” Source.ag founders Rien Kamman (CEO, left) and Ernst van Bruggen (CCO). (Source.ag)Backed by strategic investors including Enza Zaden and Harvest House, Netherlands-based Source.ag’s latest funding round highlights demand for AI tools that deliver measurable, daily value to greenhouse operatorsAmsterdam-based Source.ag has raised $17.5 million in Series B funding to accelerate the global rollout of its applied AI platform for Controlled Environment Agriculture (CEA). The round – led by agrifood impact investor Astanor Ventures with participation from seed breeder Enza Zaden and grower cooperative Harvest House – brings the company’s total funding to over $60 million since its founding in 2020.
+
+The investment underscores the appetite among investors and industry players for AI that delivers tangible, day-to-day value to growers, rather than abstract or experimental solutions.
+
+“Capital is flowing to applied AI that solves daily grower problems,” Source.ag CEO and co-founder Rien Kamman told AgTechNavigator. “The participation of Enza Zaden and Harvest House shows that established players want AI that integrates with seed genetics, crop strategy, and commercial planning. They are not looking to replace growers. They want systems that make expert decisions repeatable at scale.
+
+“Growers are the protagonists. Our role is to turn their hard-won expertise into reliable, data-driven outcomes across sites, seasons, and teams.”
+
+Codifying grower expertise into scalable softwareSource.ag’s AI platform acts as a digital co-pilot for greenhouse operators, helping them manage complexity, reduce reliance on scarce expert labour, and optimize yields. The software is already deployed in over 300 greenhouses across 18 countries, covering 2,500 hectares and contributing to the daily production of fresh produce for more than 40 million people.
+
+Kamman explained how the company is translating grower intuition into software:
+
+Visibility: Connecting to greenhouse data systems to surface high-insight KPIs rooted in plant science.Focus: Highlighting off-track metrics and turning raw data into actionable insights like expected harvests.Simulation: Enabling growers to test decisions in-silico using plant models that mimic biological behavior across seasons and geographies.“Those 3 steps are rooted in biology and data science: we build models which quantify plants’ behavior in the greenhouse based on the environmental conditions, building our own “green fingers”, which work across seasons and geographies. They become the engines of the products Source provides to growers.”
+
+From forecasting to full operational supportThe funding will support Source.ag’s expansion into new crops and deeper integration with grower systems. Upcoming product updates include:
+
+Expanding its yield forecasting engine to crops like peppers.Introducing data-driven plant metrics such as plant balance for new varieties.Enhancing integration with third-party data platforms, reducing the need for growers to juggle multiple IT systems.“We are integrating with more data platforms and providers such that growers don’t have to spend time between IT solutions anymore,” Kamman said. “Expect many more advancements soon.” 
+
+Investor confidenceFor investors, Source.ag represents a combination of scalable AI, proven impact, and alignment with sustainability goals.
+
+“Controlled Environment Agriculture is a necessary technology to achieve a more sustainable food chain,” said Hendrik Van Asbroeck, managing partner at Astanor. “Source.ag has transformed AI from a promising theory into an indispensable operational platform for the world’s largest fresh produce growers.”
+
+Enza Zaden CEO Jaap Mazereeuw added: “By collaborating with Source.ag, we integrate a crucial data layer into our seed breeding. Their AI strategies minimize risk and help growers unlock the full potential of our varieties.”
+
+AI as a grower’s strategic partnerLooking ahead, Kamman sees AI not as a replacement for human expertise, but as a force multiplier.
+
+Growers only get one shot per year to make decisions, he said. Source can simulate thousands of scenarios to “steer operations towards the most beneficial path”, allowing growers to focus on strategy, while the AI handles the complexity.
+
+“Growers get to spend more time in the greenhouse to create growing strategies, and less time implementing those solutions due to having to interact with many IT solutions and excel files.”
+
+Related TopicsFunding, mergers &amp; acquisitionsAIDigitisationIndoor &amp; vertical farmingDigital, AI, data, cloud solutionsRelated newsBack to the future: Indoor ag co. Little Leaf Farms finds success by returning to farming roots23-Oct-2025By Ryan DailyWhat is old is new in farming, as today’s high-tech greenhouses can help bring the grower and the consumer closer together
+
+What future for Indoor Ag? Join our FREE digital broadcast series to find out09-Oct-2025By Gary ScattergoodAmid a challenging investment landscape and fluctuating market forces, we are shining the spotlight on indoor ag to gauge its future prospects and opportunities for growth. 
+
+Green demand: MPW Technologies eyes global opportunities in burgeoning greenhouse sector01-Sep-2025By Amanda LimA Singapore agtech firm is targeting global greenhouse growth, capitalising on rising demand driven by sustainability and what it sees as advantages over vertical farming.
+
+Show MoreHeadlinesMore →Mosaic’s operating losses pop in Q3 2026 amid ongoing fertilizer supply chain strainFarmer optimism ticks up ahead of midterm elections as growers sour on tariffsThe 10 challenges slowing integrated pest management uptakeProductsMore →Powering bold solutions in agtechBy Rethink Events Ltd
+
+Asia-Pacific Agri-Food Summit - October 27-29By Rethink Events Ltd
+
+WebinarsMore →Latest on-demand webinar04 Nov 2026
+
+World Agri-Tech London Webinar: Event Intel UnwrappedOpens in new windowPartner featuresMore →The role of seaweed in ushering in a new era of animal wellnessPaid for by Acadian Sea Plants
+
+How 9 ag start-ups are rethinking crop protection, fertiliser and farm efficiencyIn paid partnership with Rethink Events Ltd
+
+Why resilient food systems in APAC require both infrastructure and innovation capital In paid partnership with Rethink Events Ltd
+
+Follow usOpens in new windowOpens in new windowOpens in new windowOpens in new windowAgNavigator.comAdvertise with usApply to reuse our contentOpens in new windowPress Releases - GuidelinesAbout usContact usWhy Register?ResourcesReport a technical problemWhitelist our newslettersHelp CentreRSS FeedArchives
+
+  

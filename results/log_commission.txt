@@ -1,0 +1,6 @@
+        physics_rmse  hybrid_rmse
+output                           
+rh_30          4.483        2.882
+rh_60          4.686        3.389
+t_30           1.031        0.443
+t_60           1.126        0.708

@@ -1,0 +1,423 @@
+Defence Science Journal, Vol. 61, No. 2, March 2010, pp. 219-225
+Ó 2010, DESIDOC
+
+
+REVIEW PAPER
+
+
+             Protected Cultivation for Food and Nutritional Security at Ladakh
+                         Gyan P. Mishra*, Narendra Singh, Hitesh Kumar, and Shashi Bala Singh
+                      Defence Institute of High Altitude Research, C/o 56 APO, Leh, Ladakh, J&K-901 205
+                                                 *E-mail: gyan.gene@gmail.com
+
+                                                                  ABSTRACT
+                    Ladakh, being cold, arid, high altitude region of India has a very harsh climate and a short agriculture
+              season. Due to extreme long winter, the agriculture season is short, which extends from May-September in
+              general, and in case of particular location, it depends upon altitude. Although the greenhouse technology is
+              more than 200 years old but with the advent of plastics during the World War-II, a new phase in the greenhouse
+              technology has emerged. The Defence Institute of High Altitude Research (DIHAR), one of the DRDO
+              laboratories, is providing adequate support and technological help to set various types of green houses, both
+              for the Army Units deployed in the far-flung areas and for the local farmers in the Ladakh. Till date, there
+              were 65 greenhouses being established by DIHAR in most of the Army Units deployed in the L sector with
+              the average vegetable production of around 2000 kg/greenhouse/year. At present, the much needed vegetables
+              are being grown throughout the year in these hostile climates under protective cultivation, which not only gives
+              them the fresh food but also the nutritional security of the troops deployed.
+              Keywords: Protective cultivation, high altitude cultivation, greenhouse technology, nutritional security, high altitude
+                        agriculture, high altitude agro-animal technologies
+
+1.   INTRODUCTION                                                            through air route which costs the freight charges around
+     DRDO is engaged in research for men behind the weapons                  131 Rs/kg. While during road-open period (June to October),
+since it is also needed to look into their needs. This mission               regular supply of fresh vegetables cannot be maintain,
+is led by DRDO Life Science Laboratories and Defence                         since transportation cost and losses are very high due to
+Institute of High Altitude Research (DIHAR) is one of                        long distances involved in the supply chain and perishable
+these, which has specialisation in high altitude agro-animal                 nature of vegetables.
+technologies. Of all the basic human needs, food is the                           In spite of multitude of constraints, this laboratory
+most essential, and providing food to the troops has posed                   has developed vegetable production technologies for boosting
+the greatest challenge because of their deployment on                        the local availability of fresh vegetables for troops through
+remote frontiers location and timing of operations. This                     local farmers. This has drastically reduced the government
+has been aptly summarised by Frederick as An army fights                    expenditure on transportation, both via road and air. This
+on its belly or by Nepoleon as An army marches on its                      has also generated employment for the rural tribal farmer
+stomach. All over the world, Armed Forces are supplied                      of the region since they are growing a number of high
+foods according to ration scales designed by nutritionist                    yielding vegetable varieties/hybrids in their farms. At present,
+to suit food habits of the troops, place of deployment,                      DIHAR has standardised the cultivation practices of 65
+climatic conditions, nature of duty, and economic availability               different types of vegetables for the high altitudes and
+of food.                                                                     by adopting the DIHAR technologies, local farmers are
+     Vegetables contributed major part in the human diet                     supplying fresh vegetables (29 types) covering tropical,
+for balanced nutrition. Vegetables are rich sources of minerals,             sub-tropical, and temperate oregion to the Army. Farmers
+protein, vitamins, and dietary fibres which can not be supplied              cooperative marketing societies are ensuring supply of
+by other food sources. The basic recommended quantity                        about 3,600 MT vegetables to Army and meeting about
+of vegetables for Indian soldier per head per day is 140 g                   56 per cent of total requirement of fresh vegetable in Ladakh
+potato, 60 g onion, and 170 g fresh vegetables. To maintain                  sector in 2007-2008. This has developed unique relation
+the regular supply of fresh vegetables to our troops at our                  between Army and the civilian population. This success
+frontiers like Siachen, Kargil, Battalic, Drass in Ladakh                    story is a unique example of partnership among scientists,
+sector of Jammu & Kashmir and along China/Tibet border                       Army, and farmers.
+is not an easy task. Since the region remains landlocked                          Indian cold arid region comes under the trans-Himalayan
+for over seven months in a year due to heavy snowfall                        zone and covers about 80,000 km 2 land mass. More than
+which closes the road passes from November to May every                      90 per cent cold desert of India is situated in Jammu &
+year. During road-close period, the vegetables reach Ladakh                  Kashmir state as Ladakh region. Due to extreme long winter,
+Received 02 November 2009
+
+                                       Celebrating Sixty Years of Publication                                                           219
+                                              DEF SCI J, VOL. 60, NO. 2, MARCH 2010
+
+the agricultural season is short, and which extends from            generally reflects back 43 per cent of the net solar radiation
+MaySeptember in general, and in case of particular location,       incident upon it allowing the transmittance of the
+it depends upon altitude (Table1) 1.                                photosynthetically active solar radiation in the range of
+                                                                    400  700 nm wavelength. However in the summer season,
+Table 1. Cropping season and duration at different altitude1
+                                                                    due to the above-stated phenomenon, ventilation and cooling
+      Altitude        Cropping season                Duration       is required to maintain the temperature inside the structure
+      (m amsl)                                       (in month)     well below 2 35 oC.
+      2400  2700     April  October                   7.0
+      2700  3000     May  Mid-October                 5.5         4.   PRESENT STATUS VIS-A-VIS GLOBAL AND
+      3000  3300     Mid-May  September               4.5              NATIONAL SCENARIOS
+      3300  3600     June  Mid-September              3.5              The greenhouse technology is more than 200 year old
+      3600  4000     Mid-June  August                 2.5         and Europeans were considered the pioneers in this field.
+                                                                    Later, with the advent of plastics during the World War
+      Wide variation in daily and seasonal climate makes            II a new phase in the greenhouse technology emerged. At
+it difficult to standardise package of practices for cultivation    present nearly 90 per cent of the new greenhouses are
+of vegetable crops in the region. Among the climatic factors,       being constructed by utilising ultra violet (UV) stabilised
+temperature is most important which has great impact on             polythene sheets as the glazing material. In India, the technology
+cropping pattern and production techniques. Since temperature       is still in its nascent stage. The area under greenhouse
+decreases with increasing altitude, therefore, cropping season      cultivation, as reported by the end of 20th century was
+and duration depend upon the altitude (Table 1). Although,          about 110 hectare in India. This figure is quite significant
+Army is deployed up to 6,600 m altitude in the region but           when compared with the total area under greenhouse in
+human settlement and agriculture is confined between                the world which was 275,000 hectare as reported for the
+2,400 m to 4,200 m altitudes. For enhanced production of            year 19992000. Thus, it can be safely stated that there
+vegetables to ensure the nutritional security in high altitude      exists a vast scope for expansion of greenhouse technology
+cold desert, a comprehensive research programme was carried         in India, especially for Ladakh.
+out at DIHAR on various aspects of vegetable production                  Application for the greenhouse technology for commercial
+during the last four decades 1.                                     purpose is however in its infancy in India. The greenhouses
+                                                                    which existed in 1960s were used for commercial purposes
+2.   PROTECTIVE CULTIVATION                                         but the impetus and the much required thrust came only
+     Protective cultivation practices can be defined as cropping    in the mid 1980's with the emergence of the industries
+techniques wherein the micro climate surrounding the plant          manufacturing UV-stabilised low-density polyethylene (LDPE)
+body is controlled partially/fully, as per the requirement          and the development of the indigenous technology for
+of the plant species grown, during their period of growth.          low-cost greenhouses. Today, there are more than 3000
+With the advancement in agriculture, various types of protective    small and medium sized greenhouses at Leh. At present,
+cultivation practices suitable for a specific type of agro-         the much needed vegetables are being grown throughout
+climatic zone have emerged. Among these protective cultivation      the year in these hostile climates. Production of brinjal,
+practices, greenhouse/polyhouse are extremely useful for            capsicum, tomato, and other cucurbits is taken in the summer
+round-the-year vegetable cultivation in the Ladakh region.          months on a large scale, whereas the green leafy vegetables
+                                                                    are being grown in the long frozen winter months when
+3.   PRINCIPLES OF GREENHOUSE CULTIVATION                           the average temperature reaches up to -40 oC. Underground
+     The term greenhouse means different things to different        greenhouses and soil trenches are also being used on a
+people. A greenhouse used to be a structure formed of               large scale in these remote areas2.
+glass, with a heating (or cooling) system that was used
+year-round, but especially in winter. A greenhouse is generally     5.   LADAKH AND THE COLD DESERT
+covered with a transparent material such as polythene or                 VEGETABLES
+glass, now a days normally polycarbonate sheets are used                 Ladakh, the land between the earth and the sky is
+because of their longevity (up to 12 year), durability, and         considered virtually unfit for vegetation. But long ago,
+transparency. The greenhouse covered with simple plastic            some plant species were able to establish themselves in
+sheet is termed as polyhouse. Depending upon the cladding           this difficult terrain after natural introduction. Majority of
+material and its transparency, major fraction of sunlight           such plants are perennial herbs and some of them were
+is absorbed by vegetable crops and other objects. These             suitable to use as vegetables (Table 2) 3. Before introduction
+objects in greenhouse in turn emit long wave thermal radiations     of some cultivated vegetable crops such as turnip, radish,
+for which cladding material has lower transparency. With            carrot, onion, potato and certain leafy vegetables in late
+the result, solar energy is trapped and it raises the temperature   1950s by the government officials (foreigner and Indian)
+inside the greenhouse. This is popularly known as greenhouse        and missionaries, the people of this region were dependent
+effect. This rise in temperature in greenhouse is responsible       on these wild plants species as vegetables and this practice
+for growing vegetable in cold climates. The greenhouse              can still be seen in far-flung villages.
+
+220                                  Celebrating Sixty Years of Publication
+                 MISHRA, et al.: PROTECTED CULTIVATION FOR FOOD AND NUTRITIONAL SECURITY AT LADAKH
+
+Table 2. Production potential of natural leafy vegetables of cold   long distance transportation. The region remains land-
+         desert Ladakh1                                             locked every year from NovemberMay due to heavy deposition
+Vegetables                Common name         Leaf yield/cutting    of snow on the road-passes. Air-lifting of the fresh vegetables
+                                                                    results in heavy expenditure, which will not be affordable
+                                              (kg/m2 )              by the people. Army also requires huge quantity of fresh
+Chenopodium botrys        Sagani                0.8                 vegetables to feed their troops deployed in this region and
+Fagopyrum esculentum      Buckwheat             0.7                 spends a substantial amount to import the vegetables from
+Lactuca dalichophylla     Khala                 1.4                 other parts of the country. Including army and floating
+Lepidium latifolium       Dittander             0.7                 population, vegetables are required for a population of
+Oxyria digya              Mountain Sorrel       0.7                 about 3.0 lakh in the region. If it is calculated based on
+Rumex patientia ssp       Shoma                 1.0                 the ration scale provided to the Army, then total of 37,200
+Urtica hyperborea         Zacchaut              0.9                 metric ton/year vegetables are required (Table 3). Out of
+                                                                    this quantity approximately 17,705 metric ton/year vegetables
+     After establishment of DIHAR (1962), systematic                are produced locally and remaining quantity is either imported
+experimentation was carried out and many new vegetables             from other places of the country or the people replace it
+were introduced and production techniques evolved and               by other food ingredient in absence of availability of vegetables1.
+demonstrated. After that, the farmers of this region started
+cultivation of various types of vegetables such as cabbage,         Table 3. Total requirement and local production of vegetables
+cauliflower, knol-khol etc. Up to the 1970s, vegetables were                 in Ladakh1
+mostly grown through direct seed sowing in the month
+of June every year and fresh vegetables were available                   Items name    Requirement                  Production
+only for 2 months (August and September of that year).                                (metric ton/year)           (metric ton/year)
+The availability period of vegetables cultivated in open                 Vegetables        17000                    8160(>30 types)
+fields during summer season has been enhanced from 2
+to 5 months (JuneOctober) by protected nursery-raising                  Potato            13000                    8450
+techniques and introduction of more number of suitable                   Onion             5400                     1080
+vegetables varieties/hybrids. After introduction of
+                                                                         Garlic            1800                     15
+cucurbitaceous, solanaceous, and exotic crops in the last
+decade, total number of introduced vegetables has been               Total                 37200                    17705
+increased and agro-techniques have been evolved for more
+than 65 types of vegetables 4. Techniques have also been
+standardised to produce more than 20 types of vegetables            8.   GREENHOUSE TECHNOLOGY AND COLD
+even during severe winter months (October  April) through               DESERT
+greenhouse technology 5.                                                 Greenhouse technology is the technique of growing
+                                                                    crops by providing favorable environment/growing conditions
+6.   VEGETABLES FOR NUTRITIONAL SECURITY                            to the plants. It is used to protect the crops from adverse
+     AND HEALTH OF MILITARY PERSONNEL                               climatic conditions and to provide optimum conditions of
+     Vegetables are potential source of vitamins, minerals,         soil, light, temperature, humidity carbon dioxide, etc for
+carbohydrates, proteins, and fibres. These are the essential        the best growth of the plants to achieve maximum yield
+ingredients of a balanced human diet to meet daily requirements.    coupled with quality. A greenhouse which is a covered by
+High nutrition value of leafy vegetables produced in trenches       structure (transparent cladding material) also protects the
+under cold desert condition of Leh was also reported by             plants from high wind velocity, excess evaporation, unusual
+Yadav 6, et al. Vegetables are usually higher in productivity       precipitation, and temperature extremes. The CO2 released
+than other crops. Solanaceous vegetable like tomato can             by the plants during nighttime is also trapped inside the
+be yielded over 200 ton/hectare in protected conditions             greenhouse which is subsequently taken up by the plants
+and more than 60 ton/hectare in open field conditions in            itself during daytime in the presence of light, and thus
+cold desert7. Likewise, cabbage has much higher yield potential     enhances photosynthesis. All the above factors contribute
+(120 ton/hectare) than cereal crops 4 while garlic can be           in 35 times higher yield of crops under greenhouse condition,
+used to cure cough and cold. Even serious diseases can              as compared to open-field conditions.
+also be prevented by particular vitamins/minerals-rich designer          Greenhouse cultivation practices for Ladakh have been
+product from the vegetables 8.                                      standardised by DIHAR for raising early nursery of vegetable
+                                                                    crops, cultivation of leafy vegetables during extreme winters
+7.  VEGETABLES REQUIREMENT IN COLD                                  ,and cultivation of tropical, subtropical, and temperate
+    DESERT                                                          vegetables during summer. Several army units in L sector
+    To fulfill the requirements, it is difficult to import the      are located in far-flung areas along LOC under extreme
+vegetables from other parts of the country to Ladakh mainly         hostile environment where availability of fresh vegetables
+due to their highly perishable nature and involvement of            is very scarce. At present, around 65 greenhouses have
+
+                                     Celebrating Sixty Years of Publication                                                       221
+                                              DEF SCI J, VOL. 60, NO. 2, MARCH 2010
+
+been installed by DIHAR at various Army units which are             crops. In this regard, DIHAR has standardised various
+managed by the troops under technical supervision of the            components of vegetable production under protected conditions
+Laboratory and produce is consumed by the units throughout          and developed solar-based appropriate and sustainable
+the year. This has not only improved the availability of            greenhouse technology for cold desert areas. The Laboratory
+fresh vegetables in forward army locations but also helps           has designed several greenhouses for year round cultivation
+in increasing their moral in hostile climatic conditions.           of crops.
+      Without using greenhouse effect, it is difficult to think
+about vegetable production during winters when temperature
+goes beyond -20 oC. Therefore, research work was targeted
+towards greenhouse technology for Ladakh after establishment
+of DIHAR and various greenhouses have been designed,
+evaluated, and demonstrated for different aspects of vegetable
+production. Under the study, nine types of greenhouses
+were evaluated and identified suitable for various aspects
+of vegetable production such as round-the-year vegetable
+production, protected nursery raising, seed production
+and particular vegetable/variety production at a particular
+time9. Design of polycarbonate and fibre-reinforce polyester
+(FRP) sheet-clad greenhouses are found most suitable for
+production of indeterminate hybrid of tomato, capsicum,             Figure 1. Cost of vegetable production in various greenhouses 1
+chilli, brinjal, gynacious hybrid of cucumber and zucchini          9. TYPES OF GREENHOUSES
+during summer months from 2,4003,600 m altitude and                9.1 Low-cost Greenhouse
+leafy vegetables, i.e., Swiss chard, beet leaf, kale, lettuce,            The low-cost polyhouse is a zero-energy chamber made
+etc. during winter. Above 3,600 m altitude, selection of the        up of polythene sheet of 200 m supported on wood sticks
+crops suitable to grow in the greenhouse is changed as              with ropes and nails. It is used for protecting the crop from
+cabbage, cauliflower, radish, turnip and short duration varieties   high wind and precipitation, mostly in the form of snowfall.
+like Pusa Sadabahar and Sindhu-1 of tomato 7. The polyench      Its size depends upon the purpose and availability of space.
+greenhouse made of locally available material except cladding       The structure depends on the sun for energy. The temperature
+material is found suitable to raise early nursery and round-        within polyhouse increases by 610 0C more than outside.
+the-year production of leafy vegetables 10. However, the            In UV-stabilised plastic film-covered, wood-framed polyhouse,
+trench greenhouse is most suitable to produce off-season            the day temperature is higher and night temperature is
+potato 11, vegetable nursery and certain leafy vegetables           lower than the outside. The solar radiation entering the
+during MarchMay 12. The early protected, nursery especially        polyhouse is 3040 per cent lower than that reaching the
+of cucurbitaceous crops, can be produced in seasonal                soil surface outside the polyhouse.
+greenhouse as they provide better scope for hardening of
+the seedlings before transplantation1 .                             9.1.1 Trench
+      Economics is also an important factor to utilise the                During the technology-generation stage, special attention
+greenhouse for different aspects of vegetable production.           was given to resource poor farmers of Ladakh, for which
+DIHAR has evaluated and recommended economically viable             the Laboratory has designed trench greenhouses which
+crop rotations and production techniques of the crops for           are made of locally available material except UV-stabilised
+different greenhouses. Tomato (indeterminate hybrid) during         transparent polythene. It is a low-cost greenhouse termed
+summer months (AprilOctober) and Swiss chard during                as an underground greenhouse preferably 30 x 10 x 3 cubic
+winter months (NovemberMarch) give highest return (1:1.8           feet of size. Trench is covered with transparent UV-stabilised
+benefit ratio) in FRP greenhouse, however, leafy vegetables         200 m thick polythene during daytime to harvest maximum
+like beet leaf, Swiss chard and kale during winter months           solar energy and extra cover of black polythene at nighttime
+(SeptemberMay) and radish during summer months (June              to check the heat loss (Fig. 2). It maintains average 78 0C
+August) found most viable crop rotation for polyench                difference in temperature during winter. The production
+(1:3.2 benefit ratio)7. The data presented in Figure 1 revealed     cost under trench is 5.25 Rs/kg and cost benefit ratio is
+that due to low construction cost and high production,              1:3.5. It reduces evapo-transpiration losses and maintains
+single and double wall polyench have low production cost            7 º C differences in temperature during winter. The production
+followed by trench 1.                                               cost under polyench is 5.25 Rs/kg and cost benefit ratio
+      Since vegetables are highly perishable but essential          is 1:3.2. Cost of production of spinach in different
+part of human diet, and army spends a substantial amount            greenhouses/m 2/year is presented in Table 4.
+on transportation (by air and road) of fresh vegetables up
+to the forward locations of their deployment. The harsh             9.2 Medium-cost Greenhouse
+environmental condition of Ladakh does not allow much                    With a slightly higher cost, a quonset-shaped polyhouse
+scope to diversify and increase yield potential of vegetable        (greenhouse) can be framed with GI pipe (Class B) of 15 mm
+
+222                                  Celebrating Sixty Years of Publication
+                  MISHRA, et al.: PROTECTED CULTIVATION FOR FOOD AND NUTRITIONAL SECURITY AT LADAKH
+
+
+
+
+Figure 2. Spinach cultivation in the trench during severe winter.            Figure 3. Double walled polyench (outside view).
+
+bore. This polyhouse will have a single-layer covering of
+UV-stabilised polythene of 800 gauge. The exhaust fans
+are used for ventilation. These are thermostatically-controlled.
+Cooling pad is used for humidifying the air entering the
+polyhouse. The polyhouse frame and glazing material have
+a life span of about 20 year and 2 year, respectively.
+
+9.1.2 Polyench
+     It is semi-underground double-walled greenhouse working
+on the principle of zero-energy chamber made from locally
+available unbaked bricks and wooden ballies. It enhances
+1112 oC temperature and 40 per cent humidity as compared
+to ambient daytime during extreme winters and provide
+favourable environment for vegetable cultivation, especially
+leafy vegetables and root crops. The cost benefit ratio is             Figure 4. Capsicum cultivation in double-walled polyench (inside
+1:4 (Figs 3 & 4).                                                                 view)
+
+9.3 High-cost Greenhouse                                               impossible to grow the vegetables during this period
+     It is constructed on the structure (frame) made of iron/          under open conditions. So, growing of vegetable crops
+aluminium structure, designed domed-shaped or cone-shaped              in a low-cost greenhouse during this period is very profitable.
+(as per choice). Temperature, humidity, and the light are              Control of disease and pest in greenhouse is also easy.
+automatically controlled as per requirement of the users.
+Floor and a part of walls are made of concrete. It is highly           9.3.1 FRP (Fibre-reinforce Polyester) Greenhouse
+durable, about 56 time costlier, required qualified operator,              This laboratory has evaluated, standardised and
+proper maintenance, care, and precautions while operating.             disseminated FRP greenhouse technology to both the army
+     The low- and medium-cost greenhouses have wide                    and the local farmers. FRP greenhouses of size 100 x 30
+scope in production of domestic as well as export-                     sq feet were installed at various locations of L sector
+oriented vegetables. Ladakh region recorded temperature                along with technical knowhow and inputs to ensure round
+upto -40 °C during sever-winters due to which it is                    the year availability of fresh vegetable. Also ensured 200
+
+                   Table 4. Cost of production of spinach in different greenhouses/m 2/year (in Indian Rs)
+      Structure    Total cost   Life span      Area           Cost     Prod. cost   Crop yield    Value of      Profit
+                     (Rs)         (Yr)      covered (m2)     (m2/yr)   (Rs/m2/yr)    (kg/m2)   produce @15/kg (Rs/m2/Yr)
+
+     Ladakhi        5240.00         3            50           34.94        35           5.4            81.0            46.0
+     polyhouse
+     Polyhouse     50000.00         2            70           125.00     125.00         2.7            40.5           -84.5
+     Trench         1960.00         6            24           13.59        14           6.3            94.5            80.5
+     Tunnel         6240.00         2          140.00         22.29        22           2.2            33.0            11.0
+
+                                     Celebrating Sixty Years of Publication                                                        223
+                                               DEF SCI J, VOL. 60, NO. 2, MARCH 2010
+
+per cent cropping intensity with nursery raising under              fenugreek, etc will be cultivated under greenhouses. The
+triple-layered greenhouse (Figure 5).                               high-priced vegetables such as asparagus, broccoli, leek,
+                                                                    tomato, cucumber and capsicum are most important crops
+                                                                    for production during winter season or off-season.
+
+                                                                    10.2 Protected Vegetable Nursery Raising
+                                                                          Nursery-raising is a highly technical aspect and has
+                                                                    great impact on planting time, availability period, yield,
+                                                                    and quality of the produce. Successful production of the
+                                                                    certain vegetables like solanaceous fruit crops and
+                                                                    cucurbitaceous crops in field conditions depend on early
+                                                                    preparation of seedlings. Therefore, to get the early produce
+                                                                    of the vegetables, practices have been standardised for
+                                                                    healthy and vigorous seedlings raising of more than 40
+                                                                    types of vegetable crops in different types of protected
+                                                                    conditions, like specific polycarbonate greenhouse, trench,
+                                                                    polyench and seasonal greenhouses 4. During the period
+                                                                    DIHAR has developed the capacity to raise more than 9.0
+                                                                    lakh seedlings of different vegetables annually in protected
+       Figure 5. Tomato crop in the FRP greenhouse.                 conditions. The nursery raised in the greenhouse is ready
+                                                                    for translation in first week of April (45 days early) for
+9.4 Other Plant Protection Structure                                protected vegetable cultivation and this helps to get the
+9.4.1 Plastic Low Tunnels                                           produce about 60 days early than in open condition, with
+     Plastic low tunnels are miniature form of greenhouses          increased yield up to 60 per cent depending upon the
+to protect the plants from precipitation, winds, low temperature,   crop 7.
+frost, and other vagaries of weather. The low tunnels are                 The cucurbits are warm season crops and are sown
+very simple structures requiring very limited skills to maintain,   in last week of May to June when night temperature is
+are easy to construct and offer multiple advantages. For            around 18  20 0C. But in greenhouses, their seedlings can
+construction of low tunnels, film of 200 m is sufficient            be raised during March and April in polythene bags. By
+(Fig. 6).                                                           planting these seedlings during end of May and first week
+                                                                    of June in the field, their yield could be taken in one and
+10. BENEFITS OF A GREENHOUSE                                        one-and-a-half month in advance than the normal method
+10.1 Vegetable Forcing for Domestic Consumption                     of direct sowing. Similarly, the seedlings of tomato, chilli,
+     and Export                                                     capsicum, brinjal, cucumber, cabbage, cauliflower and broccoli
+     During winters in Ladakh region, the temperature and           can be grown under plastic cover protecting them against
+solar radiations are sub-optimal for growing any vegetables.        frost and severe cold.
+Hence during extreme conditions of winter season (October                The environmental conditions, particularly increase
+February), leafy vegetables like Swiss chard, Spinach, coriander,   in temperature inside greenhouses, hastens the germination
+                                                                    and early growth of warm-season vegetable seedlings for
+                                                                    raising early crops in spring summer. Management of vegetable
+                                                                    nursery in protected structure is easier and early nursery
+                                                                    can be raised. Needless to emphasise, this practice eliminates
+                                                                    danger of destruction of nurseries by cold temperature
+                                                                    and also provides protection against biotic stresses.
+
+                                                                    11. FUTURE POTENTIALITIES
+                                                                         The greenhouse technology is still in its preliminary
+                                                                    stage in the country and concerted efforts are required
+                                                                    from all concerned agencies to bring it at par with the
+                                                                    global standards. Economically viable and technologically
+                                                                    feasible greenhouse technology suitable for the Indian
+                                                                    agro-climatic and geographical conditions is needed at the
+                                                                    earliest. Work should be channelised in finding suitable
+                                                                    and locally available construction material for low- and
+                                                                    medium-cost greenhouses. Utilisation of the solar energy
+Figure 6. Poly-tunnel greenhouse for garlic cultivation during      stored in the solar photovoltaic cell or else the heat rejected
+          extreme winter.                                           from the steam turbines of the thermal power plants for
+
+224                                  Celebrating Sixty Years of Publication
+                 MISHRA, et al.: PROTECTED CULTIVATION FOR FOOD AND NUTRITIONAL SECURITY AT LADAKH
+
+greenhouse heating and humidity control needs to be improved.          region. Field Research Laboratory, Leh-Ladakh, 2005.
+      As the area under greenhouse houses in India is likely       6.  Yadav, J.; Singh, N. & Kumar, N. Nutritional values
+to increase in the near future, the concerned industries               of off-season leafy vegetables grown in trench under
+should make earnest efforts to provide the much needed                 cold arid conditions of Leh. Agricultural Sci. Digest,
+support in the hardware and software fields. Government                1999, 19(2), 103-04.
+initiatives/efforts in popularizing the greenhouse technology      7. Pilot scale research cum demonstration unit for round
+among the farming community of the country are to be                   the unit vegetable cultivation in L Sector. Project
+strengthened. There is a need for the Government to encourage          Closure Report, SL-P1- 2001/FRL-99. 2004.
+the farmers by providing timely subsidy for taking up this         8. Biplab, K.N. & Bhattacharjee, L. Emerging issuses in
+new technology in a big way 2.                                         nutritional security. In National Conference on Food
+                                                                       Security and Vegetables: A Global Prespective. Dr.
+12. CONCLUSIONS                                                        Prem Nath Agricultural Science Foundation, 2004,
+      There is very good and sustainable demand for fresh              Banglore.
+vegetables around the cities and towns along with the              9. Singh, N.; Dwivedi, S.K. & Paljor, E. Protected vegetable
+army deployed in the L sector. The study on greenhouse               cultivation in Ladakh (Hindi). Field Research Laboratory,
+technology was carried out by DIHAR, keeping in mind                   1999. Leh- Ladakh, India.
+that the troops deployed in the L sector need fresh vegetables   10. Singh, N. & Ahmed, Z. Double walled polyench greenhouse.
+in their diets for better nutritions and health. At present,          Indian Horticulture, May-June, 2007, 8-9.
+the much needed vegetables are being grown throughout              11. Singh, N.; Rout, B.; Kumar, N. & Mohanty, J.N. Off
+the year in these hostile climates under protected cultivation.        season potato production in trench in cold arid conditions
+Production of brinjal, capsicum, tomato and other cucurbits            of Ladakh. J. of Indian Potato Asso., 2003, 30(1-2),
+is taken in the summer months on a large scale, whereas                95-92.
+the green leafy vegetables are being grown in the long             12. Singh, B. & Dhoulakhandi, A.B. Application of solar
+frozen winter months when the average temperature reaches              greenhouse for vegetable production in cold desert.
+up to -40 oC. Underground greenhouses and soil trenches                In Renewable energy: Energy efficiency policy and
+are also being used on a large scale in these remote areas.            the environment. Elsevier Science Ltd, UK. 1998. pp.
+Due to the various types of greenhouses, DIHAR is able                 2311-314.
+to grow 78 different types of vegetables, the largest in
+number in a single season during AprilSeptember 2007.             Contributors
+The vegetables ranged from tropical to subtropical and
+temperate types and included cole crops, root crops, bulb                               Dr Gyan P. Mishra obtained his PhD
+                                                                                        (Genetics) from Indian Agricultural
+crops, legumes, solanaceous crops, leafy ones, cucurbits
+                                                                                        Research Institute, New Delhi. Presently
+and spices. Under greenhouse conditions the yield is 3-5                                he is working as Scientist C in Vegetable
+times more than the open field conditions. To cater the                                 Science Division, Defence Institute of
+vegetable needs of the local population and army in the                                 High Altitude Research (DIHAR). His
+inaccessible areas like Ladakh greenhouse cultivation could                             area of specialisation is molecular breeding.
+be an answer.
+
+REFERENCES                                                                              Dr Narendra Singh has obtained PhD
+1. Singh, N.; Singh, R.; Kumar, H.; Bhoyar, M. & Singh,                                 in Horticulture. Presently, he is working
+                                                                                        as Scientist D in the Vegetable Science
+   S.B. Sustainable vegetable research for nutritional security
+                                                                                        Division, DIHAR. His area of specialisation
+   and socio-economic upliftment of tribals in Indian cold                              is high altitude vegetable cultivation
+   deserts. In Advances in Agriculture, Environment and                                 technology.
+   Health, edited by S.B. Singh, et al. SSPH Publication,
+   New Delhi, 2008.
+2. Diver, S. Organic greenhouse vegetable production
+   horticulture systems guide: NCAT Agriculture Specialists,                            Mr Hitesh Kumar is working as STA
+   ATTRA Publication No. IP078, 2000.                                                   B in the Vegetable Science Division,
+3. Chaurasia, O.P.; Singh, N. & Singh, B. Potential wild                                DIHAR. His area of specialisation is
+                                                                                        high altitude vegetable cultivation
+   leafy vegetable from Ladakh. Indian Horticulture, July
+                                                                                        technology. He is actively engaged in
+   September, 2000, 4-5.                                                                the R&D activities for high altitude vegetable
+4. Singh, N. & Singh, B. Ladakh mein sabji utpadan (Vegetable                           production technology of the institute.
+   production in Ladakh), Field Research Laboratory, Leh-
+   Ladakh, 2003.
+5. Singh, N. & Ahmed, Z. Solar greenhouse technology
+   for vegetable production in high altitude cold arid                                  Dr Shashi Bala Singh, see pp. 230.
+
+
+
+                                    Celebrating Sixty Years of Publication                                                       225
+

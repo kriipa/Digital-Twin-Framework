@@ -1,0 +1,632 @@
+         Annals of Arid Zone 65(2): 131-141, 2026
+
+                                            Mulching       and    Greenhouse     Structure
+                                            Significantly Impact Spinach Production during
+                                            Winter in Trans-Himalayan Ladakh, India
+                                            Dattatray S. Dhavale, Tsering Stobdan, O.P. Chaurasia and
+                                            Vishal B. Mhetre*
+                                            DRDO-Defence Institute of High Altitude Research, Leh Ladakh
+                                            194 101, India
+                                            Received: September 23, 2025   Accepted: April 2, 2026
+
+                                            Abstract: A winter greenhouse experiment was conducted
+                                            during 2024-2025 in the trans-Himalayan cold-arid region of
+                                            Leh, Ladakh, to evaluate the combined effects of protected
+                                            structure type and black polyethylene mulching on the
+                                            growth and yield of spinach (Spinacia oleracea L.). The study
+                                            compared four protected cultivation systems: a large Ladakh
+                                            passive solar greenhouse, a small Ladakh greenhouse, a
+                                            polycarbonate trench greenhouse, and a polyethylene trench
+                OPEN ACCESS
+                                            greenhouse, each under mulched and non-mulched conditions.
+                                            Spinach cv. Pusa Vilayati Palak was harvested through three
+                      Editor-in-Chief
+                                            successive cuttings taken at the marketable leaf stage, with
+                         Praveen Kumar
+                                            harvest intervals varying among protected structures due
+                       Editors (India)      to differences in microclimatic conditions, and key growth
+                          Anita Pandey
+                           Hema Yadav       and yield parameters were recorded. The large Ladakh
+                           Neena Singla     greenhouse combined with mulch consistently outperformed
+                            Ritu Mawar      other structures, producing the highest cumulative yield
+                         Sanjana Reddy
+                        Surendra Poonia     (223.4 g plant-¹; 9.9 kg m-²), representing a 53% increase
+                            R.K. Solanki    over the corresponding non-mulched treatment. Mulching
+                             P.S. Khapte    significantly enhanced plant growth, chlorophyll index, and
+             Editors (International)        regrowth capacity across structures, and advanced the first
+                       M. Faci, Algeria     harvest by 2-3 days. In the polycarbonate trench greenhouse,
+                M. Janmohammadi, Iran
+                                            mulch increased cumulative yield by up to 72%, enabling
+                                            three successive cuttings. In contrast, the polyethylene trench
+                    *Correspondence
+                                            greenhouse failed to support regrowth beyond the first
+                       Vishal B. Mhetre
+                                            cutting due to inadequate thermal insulation under peak
+                   vishal.mhetre@gov.in
+                                            winter conditions. Overall, mulching increased total spinach
+                              Citation
+                                            yield by 37.5-69.7%, depending on the greenhouse structure
+  Dhavale, D.S., Stobdan, T., Chaurasia,
+                                            and cutting stage from I to III. The results demonstrate
+  O.P. and Mhetre, V.B. 2026. Mulching      that structure-specific protected cultivation combined with
+  and greenhouse structure significantly    mulching is a highly effective strategy for enhancing winter
+impact spinach production during winter     spinach productivity in high-altitude, sub-zero environments.
+     in Trans-Himalayan Ladakh, India.
+    Annals of Arid Zone 65(2): 131-141      Key words: Ladakh Greenhouse, Trench Greenhouse, Passive solar
+                                            greenhouse, soil temperature, Spinacia oleracea
+         doi:10.56093/aaz.v65i2.172006
+https://epubs.icar.org.in/index.php/AAZ/       Low-cost passive solar greenhouses are commonly used in
+                      article/view/172006   high mountain regions, particularly at elevations above 3,000
+                                            m above mean sea level (msl), for growing vegetables during
+                                            the peak winter months (Stobdan, 2023). However, a significant
+https://epubs.icar.org.in/index.php/AAZ     limitation of these greenhouses is that the temperature inside
+132                                        DHAVALE et al.
+
+
+often drops to sub-zero degrees Celsius at          successive winter cuttings, thereby enabling
+night in December and January. This restricts       an integrated assessment of structure-mulch
+cultivation to freeze-tolerant leafy vegetables     interactions under extreme cold conditions.
+(Angmo et al., 2019a). Recently, improved           The findings will provide valuable scientific
+passive solar greenhouses have been developed       insights into the role of black polythene mulch
+in the trans-Himalayan Ladakh region, allowing      in spinach production within a greenhouse
+for year-round vegetable production without         setting. Furthermore, this research will
+the need for auxiliary heating or cooling. These    contribute to the development of optimized
+improved structures differ in size, design, and     cultivation practices for cold desert regions,
+cladding material, which in turn influence their    ensuring sustainable vegetable production and
+thermal performance and suitability for winter      improved resource efficiency.
+vegetable cultivation.
+                                                    Materials and Methods
+   To optimize the production of leafy
+vegetables in these greenhouses, additional         Experimental site and production
+strategies such as mulching are essential.          environments
+Mulching is an important agronomic practice            The experiment was conducted during the
+that involves covering the soil surface with        winter season of 2024-2025 at the experimental
+organic or synthetic materials to enhance           farm of the Defence Institute of High Altitude
+plant growth conditions. This technique             Research (DIHAR), Leh, Ladakh, at an elevation
+improves soil moisture retention, regulates         of 3,340 m msl (34˚08.2’N; 77˚34.3’E). Spinach
+soil temperature, suppresses weed growth,           was grown simultaneously in four distinct
+and increases nutrient availability. Among          passive solar greenhouses: the large Ladakh
+various types of mulch, black polythene mulch       Greenhouse (LGH-90), the Small Ladakh
+has proven particularly effective in modifying      Greenhouse (LGH-32), a Polytrench covered
+the soil microclimate, resulting in better plant    with a polycarbonate sheet (PT-polycarbonate),
+growth and higher yields (Choudhary et al.,         and a Polytrench covered with a polyethylene
+2022). Studies show that black polythene mulch      sheet (PT-polyethylene). These four greenhouses
+raises soil temperature and is beneficial for       are situated near each other. LGH-90 and LGH-
+increasing crop productivity in cold mountain       32 are passive solar greenhouses-oriented east-
+regions (Angmo et al., 2019b). Additionally, this   west, with cement-plastered stone walls on
+mulch effectively suppresses weed growth,           three sides (the east and west walls are 1.5
+reducing competition for nutrients and water,       feet thick, while the north wall is 2 feet thick).
+which ultimately enhances plant vigour and          The south-facing side is covered with a clear,
+productivity.                                       UV-stabilized 16-mm triple-layer polycarbonate
+   This study aimed to assess the combined          panel. The roofs are sloped to the north and
+effects of black polythene mulch and                covered with a PUF sheet on the north side
+greenhouse size on the growth and yield             of the greenhouse. The dimensions of LGH-90
+of spinach (Spinacia oleracea L.) during the        were 27.4 m × 8.2 m, while those of LGH-32
+winter months. Specifically, the experiment         were 9.8 m × 5.5 m. The Polytrench measures
+evaluated spinach performance under different       9.14 m in length, 3.05 m in width, and 0.91
+protected cultivation environments, including       m in depth, and is oriented north-south. It
+two passive solar Ladakh greenhouse variants        features an above-ground tunnel-shaped frame
+(large and small) and two trench-based              that supports the covering material. The PT-
+greenhouse structures differing in cladding         Polycarbonate greenhouse is covered with a
+material, under mulched and non-mulched             16-mm triple-layer polycarbonate sheet, while
+conditions. This study appears to be the first      the PT-Polyethylene greenhouse uses a clear
+                                                    polyethylene sheet as cladding material.
+systematic evaluation of mulching techniques
+and greenhouse size for winter vegetable                Continuous monitoring of both internal and
+production under high-mountain cold-region          external weather parameters was conducted
+conditions.    The    experimental   workflow       using automatic digital thermo-hygrometers
+involved comparing growth, yield, harvest           (model 445702, Extech Instruments) positioned
+frequency, and regrowth dynamics of spinach         at canopy height within each greenhouse. Light
+across structures and mulch treatments through      intensity was measured using a calibrated
+                          PROTECTED SPINACH CULTIVATION IN LADAKH                                 133
+
+
+digital lux meter (EXTECH Instruments                  All agronomic practices, such as irrigation
+Light Meter, Taiwan) at hourly intervals           and weeding, were consistently applied across
+from 06:00 to 18:00 h on the 20th day of each      all treatments and structures. Farmyard manure
+month (October, November, December, and            (FYM) was incorporated into the soil at a rate
+January) during the winter cropping period.        of 3 kg m-2 during bed preparation. Flood
+Observations were recorded under open-field        irrigation was provided weekly during the
+conditions and inside each protected structure.    initial establishment phase and subsequently
+The sensor was positioned at canopy height         every two weeks. A total of two weeding
+and measurements were taken under clear            operations were conducted throughout the
+sky conditions to minimize cloud-induced           experimental period. Additionally, no chemical
+variability. The selected observation dates were   pesticides or fertilizers were used in this study.
+considered representative of monthly radiation     The research included up to three successive
+availability during winter. Light intensity        harvests, conducted at regular intervals once
+data were used to compare diurnal radiation        the plants reached optimal marketable leaf size.
+patterns and relative light transmission among
+protected structures in relation to spinach        Determination of plant growth and yield traits
+growth and yield performance. Additionally,           At the time of harvesting, plant growth
+a soil thermometer (Omsons Labs, India)            parameters were recorded from five randomly
+was used to measure daily soil temperatures        selected plants plot-1. The key traits assessed
+within the production environments. Data           included plant height (measured from the
+on temperature, relative humidity, and soil        soil surface to the tip of the longest leaf),
+temperature were recorded at regular intervals,    stem girth (measured at the base of the stem
+as detailed in Table 1.                            using a vernier caliper), and the total number
+                                                   of leaves. These measurements followed
+Plant material and experimental design
+                                                   established procedures. The chlorophyll index
+   Seeds of the spinach variety ‘Pusa Vilayati     of the leaves was evaluated using the SPAD
+Palak’ sourced from the ICAR-Indian                measurement technique (Chlorophyll Meter
+Agricultural Research Institute, New Delhi were    SPAD-502 Plus, Konica Minolta, Japan) on fully
+sown during the first week of October 2024.        expanded upper leaves. Additionally, the fresh
+Healthy seedlings were grown in a passive          weight of the harvested leaves from each plant
+solar greenhouse before being transplanted into    was measured using a digital weighing scale
+four different types of protected structures on    during each harvesting session. The results
+October 19, 2024. Each structure included two      were expressed as both yield (g) plant-1 and
+treatment conditions: mulched beds covered         yield (kg) m-2. The duration from transplanting
+with black polyethylene mulch and non-             to each harvest date was also recorded. To
+mulched (bare soil) beds. The mulch was applied    minimize variability due to transpiration or
+to the flat beds just before transplanting, with   wilting, all measurements were taken during
+planting holes spaced 15 cm apart, resulting       the early morning hours.
+in a density of 44.4 plants m-2. Each treatment
+replicate consisted of a fixed plot area within       The data were compiled and analyzed using
+each protected structure. The plot size per        R software (version 4.2.2). A two-way analysis
+replicate varied according to greenhouse type:     of variance (ANOVA) was performed to assess
+2.925 m² in the large Ladakh greenhouse (LGH-      the main effects of structure type and mulching
+90), 1.575 m² in the small Ladakh greenhouse       on various growth and yield parameters.
+(LGH-32), and 2.205 m² in both polycarbonate       The statistical model included structure and
+and polyethylene trench greenhouses. Based         mulch as fixed effects, while replication was
+on plant spacing, each replicate consisted of      treated as a random effect. Mean comparisons
+130 plants in LGH-90, 70 plants in LGH-32,         were conducted using the Least Significant
+and 98 plants in trench greenhouses. Each          Difference (LSD) test, with a significance level
+treatment was replicated three times using         set at 5% (p ≤ 0.05). The results are presented
+a factorial randomized block design (FRBD),        as mean ± standard error, and treatment means
+incorporating two factors: structure type (four    were categorized using letter-based significance
+levels) and mulch treatment (two levels: mulch     notation to indicate differences both within and
+and non-mulch).                                    between the examined factors.
+134                                                   DHAVALE et al.
+
+
+Results and Discussion                                               Regulating temperature is crucial for
+                                                                  protected cultivation in high mountain regions
+Microclimatic modulations in protected                            that experience sub-zero night temperatures.
+structures                                                        Throughout all structures and months, the
+   During the winter spinach growing season                       internal maximum (Tmax) and minimum (Tmin)
+from October 2024 to January 2025, significant                    temperatures were consistently higher than
+variations were observed between internal and                     those recorded outside (Fig. 1). For example,
+external weather parameters across various                        in the LGH-90 structure during December,
+protected cultivation structures in Leh, Ladakh                   the average internal Tmax and Tmin were
+(Table 1; Fig.1).                                                 23.4±1.8°C and 1.8±1.8°C, respectively, while
+      (a) Monthly air temperature trends
+
+
+
+
+      (b) Monthly soil temperature trends
+
+
+
+
+   Fig. 1. Seasonal variation in air and soil temperature under open-field and different protected cultivation structures during
+                                winter spinach cultivation in the trans-Himalayan Ladakh region.
+Seasonal trends in (a) air temperature and (b) soil temperature recorded under open-field conditions and different protected
+cultivation structures during the winter cropping season (October-January) in Leh, Ladakh. Air temperature data represent
+monthly mean maximum (Tmax) and minimum (Tmin) values for the open field and greenhouse environments, while soil
+temperature data show mean root-zone temperatures under mulched (black polyethylene mulch) and non-mulched conditions
+inside protected structures. The protected structures include a large Ladakh greenhouse (LGH-90), a small Ladakh greenhouse
+(LGH-32), a polycarbonate trench greenhouse (PT-Polycarbonate), and a polyethylene trench greenhouse (PT-Polyethylene).
+                              PROTECTED SPINACH CULTIVATION IN LADAKH                                          135
+
+Table 1. Relative humidity data of open field and greenhouse during cropping seasons in the trans-Himalayan Ladakh
+         region
+Condition                    Month                               RHmax (%)                    RHmin (%)
+Open field                   October                              38.1±12.0                    18.4±7.2
+                             November                              31.6±1.5                    15.9±1.8
+                             December                              40.9±5.9                    23.2±4.5
+                             January                               43.5±3.1                    19.4±6.0
+LGH-90                       October                               56.8±1.8                    22.1±1.7
+                             November                              57.2±2.1                    20.0±1.3
+                             December                              56.9±2.0                    19.9±1.0
+                             January                               56.2±1.7                    19.6±1.4
+LGH-32                       October                               55.8±2.3                    20.7±1.7
+                             November                              55.5±2.3                    17.9±1.5
+                             December                              55.4±2.3                    17.6±1.2
+                             January                               54.7±2.1                    16.9±1.4
+PT-Polycarbonate             October                               50.6±2.2                    17.6±0.9
+                             November                              54.4±3.3                    24.3± 4.5
+                             December                              59.8±2.0                    30.7± 2.6
+                             January                               64.5±3.0                    34.9± 2.6
+PT-Polyethylene              October                               58.6±2.5                    27.6±3.2
+                             November                              52.9±2.4                    19.4±2.1
+                             December                              58.2±3.9                    29.6±3.9
+                             January                               61.7±1.4                    32.3±3.0
+*Values are expressed as Mean ± Standard Deviation (SD).
+RHmax and RHmin- Maximum and minimum monthly average relative humidity, respectively; LGH-90: Ladakh
+greenhouse (90’×27’×9’); LGH-32: Ladakh greenhouse (32’×18’×8’); PT Polycarbonate- Polycarbonate trench
+greenhouse (30’×18’×3’); PT-Polyethylene- Polyethylene trench greenhouse (30’×18’×3’)
+the external temperatures were 2.0±2.6°C and                  Relative humidity inside protected structures
+-12.8±2.2°C. The larger greenhouse remained                exhibited clear seasonal and structural variations
+warmer than the smaller one, which aligns                  during the winter cropping period (October 2024
+with earlier findings (Dolma et al., 2023).                to January 2025). Across all structures, mean
+Additionally, the Polytrench covered with                  monthly maximum RH increased progressively
+polyethylene was significantly colder than the             from October to January, while minimum RH
+                                                           showed a relatively narrower range, reflecting
+one covered with polycarbonate due to faster
+                                                           the buffering effect of protected environments
+radiative heat loss from polyethylene at night.
+                                                           compared to open-field conditions (Table 1). For
+    Soil temperature is a critical factor affecting        example, the polyethylene trench greenhouse
+root activity, nutrient uptake, and plant growth           consistently showed higher RH, especially
+in cold conditions. Throughout the year,                   during December and January (mean max RH
+mulched beds consistently recorded higher                  58.2-61.7%), which can be attributed to reduced
+soil temperatures compared to non-mulched                  ventilation and lower heat retention, leading to
+                                                           moisture accumulation. However, excessively
+beds across all structures (Fig. 1). The average
+                                                           high RH in this structure likely contributed
+temperature difference due to mulch ranged
+                                                           to reduced plant vigour and poor regrowth,
+from 1.0±0.2°C to 2.5±0.9°C, demonstrating the
+                                                           particularly during later cuttings. Moderate
+thermal benefits of black polyethylene mulch.              RH levels maintained in the large Ladakh
+Mulching helps reduce heat loss through                    greenhouse (LGH-90) appear agronomically
+radiation and enhances heat absorption during              favorable, as adequate humidity reduces
+the day, thereby extending root activity and               transpirational stress while minimizing disease
+nutrient uptake during cold spells (Kader et               risk, thereby supporting sustained leaf growth
+al., 2017).                                                and regrowth during successive cuttings.
+136                                                   DHAVALE et al.
+
+
+Similar beneficial effects of balanced RH under                   the polyethylene structure failed to support
+protected cultivation have been reported for                      multiple harvests due to sub-optimal thermal
+winter leafy vegetables (Drost et al., 2017;                      conditions, underscoring that light availability
+Sanders and Markhart, 2023).                                      alone was insufficient to sustain winter spinach
+                                                                  productivity under extreme cold conditions.
+   Light intensity followed a distinct diurnal and
+                                                                  Reduced light intensity during winter likely
+seasonal pattern, with peak values consistently
+                                                                  contributed to slower regrowth rates and
+recorded between 12:00 and 13:00 h, and sharp
+                                                                  lower yields during second and third cuttings,
+declines during early morning and late evening
+                                                                  as spinach growth is strongly dependent on
+hours (Fig. 2). Across all observation dates, the
+                                                                  photosynthetically active radiation for leaf
+open field received the highest light intensity,
+                                                                  expansion and biomass accumulation (Boese
+reaching 1012 lux in October, followed by a
+                                                                  and Huner, 1990). Similar seasonal declines
+gradual decline to 742 lux in January, reflecting
+                                                                  in light availability under protected cultivation
+reduced solar elevation and day length during
+                                                                  have been reported to limit winter vegetable
+winter. Among protected structures, LGH-90
+                                                                  productivity unless compensated by improved
+consistently transmitted higher light levels than
+                                                                  thermal regimes (Gupta and Chandra, 2002;
+other greenhouses, recording midday peaks
+                                                                  Angmo et al., 2019a).
+of 652 lux (October) and 447 lux (January).
+In contrast, LGH-32 exhibited the lowest light                       The integration of passive solar design
+transmission, particularly during December and                    and mulching created a synergistic effect
+January, where peak values declined to 393-379                    that maintained both internal air and soil
+lux, indicating increased structural shading and                  temperatures    within    the   physiological
+reduced solar penetration. The polycarbonate                      range (5-25°C) suitable for growing spinach
+trench greenhouse showed intermediate light                       throughout most of the winter. Similarly, the
+transmission, while the polyethylene trench                       relative humidity and light intensity were
+greenhouse displayed relatively higher diffuse                    also within the optimum range required for
+light, particularly during winter months.                         growth. This approach is expected to enhance
+However, despite higher transmitted light,                        enzymatic activity, chlorophyll production,
+
+
+
+
+  Fig. 2. Diurnal variation in light intensity inside different protected structures during winter months in the trans-Himalayan
+                                                             Ladakh region.
+Diurnal light intensity (lux) recorded at hourly intervals (06:00-18:00 h) on the 20th day of October, November, December, and
+January during the winter cropping season of 2024-25. Measurements were taken in the open field and inside four protected
+cultivation structures. Values represent instantaneous light intensity recorded using a digital lux meter.
+                           PROTECTED SPINACH CULTIVATION IN LADAKH                                  137
+
+
+and photosynthetic efficiency, all of which          establishment (Kader et al., 2017). Additionally,
+are significantly limited at temperatures below      the increased number of leaves and higher
+5°C (Boese and Huner, 1990; Drost et al., 2017).     chlorophyll index in mulched treatments
+These findings underscore the importance of          suggest a more robust photosynthetic
+thermal optimization through structural design       system, which supports greater early biomass
+and mulching to maximize winter crop yields          accumulation (Mon and Oue, 2023). Among
+in cold-arid regions.                                the different structures, the LGH-90 showed
+                                                     superior performance, likely due to its higher
+Growth and yield performance of spinach              internal thermal stability and more effective
+under protected structures and mulch                 light capture.
+treatments
+                                                        Cutting II: Mid-season phase: During the second
+   The growth and yield characteristics of           cutting, we observed a noticeable decline in
+spinach were significantly influenced by the         growth performance across all treatments. This
+type of protected structure used and the             decline was attributed to falling temperatures,
+application of black polyethylene mulch. Data        reduced light intensity, and cumulative cold
+revealed clear trends in plant height, stem girth,   stress (Table 2). However, the use of mulch
+number of leaves, chlorophyll index, and yield       continued to show a significant positive
+per plant and per square meter across the three      impact. Notably, no harvest was possible in
+cuttings (Table 2, Fig. 3). Notably, significant     the PT-Polyethylene treatment during this
+interactions between structure and mulch were        phase, indicating its thermal inadequacy in
+observed, with mulched treatments consistently       sustaining regrowth during peak winter. In
+outperforming their non-mulched counterparts         January, minimum temperatures inside the PT-
+in all structural environments.                      Polyethylene greenhouse reached -6.1°C, which
+   Cutting I: Early establishment phase: The first   likely caused root zone chilling and metabolic
+cutting displayed the most vigorous growth           suppression, preventing further vegetative
+across all treatments (Table 2). Spinach plants      development (Sanders and Markhart, 2023).
+in the LGH-90 structure with mulch recorded             Cutting III: Late-season phase: The third
+the highest measurements in several growth           cutting took place in peak winter conditions
+parameters: plant height (31.7±1.4 cm),              in Ladakh, characterized by sub-zero nighttime
+stem girth (12.4±0.7 mm), number of leaves           temperatures (Table 1) and reduced daily
+(72.4±3.4), chlorophyll index (41.4±4.2), and        solar radiation. These harsh environmental
+yield per plant (144.8±21.2 g). In contrast, the     factors resulted in significant decreases in
+corresponding non-mulched treatment in the           all growth and yield parameters across the
+same structure exhibited significantly lower         experimental structures (Table 2). Nonetheless,
+growth parameters, particularly in yield
+                                                     the residual benefits of mulching were still
+(83.2±11.2 g per plant), highlighting a 74%
+                                                     evident, particularly in the LGH-90 and PT-
+increase in yield due to the use of mulch.
+                                                     Polycarbonate greenhouses, where spinach
+   Similar trends were observed in other             plants exhibited sustained—albeit reduced—
+greenhouse structures as well. In the LGH-           regrowth capacity. Limited plant growth in the
+32, the application of mulch increased yield         absence of mulch may be linked to decreased
+from 65.6±4.9 g to 96.0±5.2 g plant-1. In the        cell elongation, possibly due to chilling
+PT-Polycarbonate greenhouse, yield improved          inhibition of auxin flow in the colder root zones
+from 45.6±4.0 g to 72.2±6.6 g. Even though the       during this phase (Sanders and Markhart,
+PT-Polyethylene greenhouse was thermally             2023). The results demonstrate that, although
+weaker, it still demonstrated a significant          the LGH-32 was less structurally efficient
+advantage from mulch, with yield rising from         than its larger counterpart, it still supported
+17.4±2.4 g to 25.0±2.7 g plant-1.                    three cuttings with satisfactory regrowth when
+                                                     combined with mulch. This approach provides
+   The improvement in all growth parameters
+                                                     a viable solution for resource-limited protected
+observed in mulched plots can be attributed
+                                                     cultivation systems in high-altitude regions.
+to better root-zone temperature, enhanced soil
+moisture retention, and increased metabolic             In summary, while overall productivity
+activity during the early stages of crop             decreased during the third harvest, mulch
+138                                                      DHAVALE et al.
+
+
+played a crucial role in providing residual                           considerably worse, primarily due to its
+support for plant physiological functions,                            inability to support second and third cuttings.
+especially in structures with moderate thermal                        Even during the first cutting, its productivity
+protection, such as PT-Polycarbonate. In high-                        was limited to 1.1 kg m-2 with mulch and only
+efficiency structures like LGH-90, mulch was                          0.8 kg m-2 without it, indicating clear structural
+more effective in maintaining pigment content                         limitations (Gupta and Chandra, 2002). Overall,
+and stem vigor than in contributing to the                            the use of mulch increased total yield by 37.5%
+final yield. This suggests that the combination                       to 69.7%, depending on the type of structure
+of structural insulation and mulch is most                            and cutting stage.
+beneficial during the early to mid-phases
+of winter, whereas structural performance                                 Days taken for cuttings: The number of days
+becomes the more significant factor in late                           taken to reach each harvest stage, which indicates
+winter.                                                               crop maturity and regrowth efficiency, varied
+                                                                      significantly based on the type of greenhouse
+   Yield per square meter: Yield m-2 serves                           structure and the application of mulch (Table
+as a direct indicator of structural efficiency                        2). Consistently, mulched treatments matured
+and cropping potential, reflecting trends                             earlier than their non-mulched counterparts
+observed at the plant level (Fig. 3). Among                           within each structure, highlighting the positive
+the structures evaluated, the LGH-90 with                             impact of mulching on enhancing thermal
+mulch achieved the highest total yield of 9.9
+                                                                      conditions and promoting root-zone activity
+kg m-2 over three cuttings. This was followed
+                                                                      during periods of cold stress.
+by the LGH-32, which yielded 7.2 kg m-2,
+and the PT-Polycarbonate, producing 5.6 kg                              In the first cutting, spinach grown in the
+m-2. In contrast, the non-mulched versions of                         LGH-90 greenhouse with mulch reached harvest
+these structures yielded 6.5, 4.9, and 3.3 kg m-2,                    maturity in just 28 days after transplanting
+respectively. The PT-polyethylene performed                           (DAT). In contrast, the non-mulched conditions
+
+
+
+
+  Fig. 3. Effect of black polyethylene mulch on spinach yield (kg m-²) under different protected cultivation structures during the
+                                         winter season in the trans-Himalayan Ladakh region.
+Bars represent mean±standard deviation (SD) for three successive cuttings (I, II, III) and cumulative total yield. Different uppercase
+letters indicate significant differences among protected structures, while different lowercase letters indicate significant differences
+between mulch treatments (mulch vs. non-mulch) within the same structure at p≤0.05, according to the Least Significant Difference
+(LSD) test. No yield was recorded in the polyethylene trench greenhouse beyond the first cutting due to a lack of regrowth.
+                                     PROTECTED SPINACH CULTIVATION IN LADAKH                                                                          139
+
+Table 2. Growth and yield parameters of spinach inside different protected structures during the winter season as
+         influenced by black plastic mulch
+Parameters      Cutting               LGH-90                          LGH-32                    PT polycarbonate                  PT polyethylene
+                              NM               M               NM                M              NM                M              NM             M
+                                                                             Growth Parameters
+Plant height    I          28.0±1.2Ab       31.7±1.4Aa      27.9±1.4Ab       30.4±0.7Aa      20.6±1.6Bb       24.7±2.1Ba       7.0±0.8Cb     9.2±1.6Ca
+(cm)            II         18.1±2.3  Ab
+                                            24.3±2.2  Aa
+                                                            17.0±1.3  Ab
+                                                                             23.4±1.5   Aa
+                                                                                             16.9±1.4   Bb
+                                                                                                              19.7±1.5   Ba
+                                                                                                                                   *             *
+                III       14.1±1.0ABa      10.0±1.4Abb      7.2±0.4Bb        17.0±1.3Ab      10.9±1.3Ab       13.8±2.0Aa           *             *
+Stem girth      I           8.8±0.8Bb       12.4±0.7Ba      9.8±1.1Ab        13.9±1.0Aa       7.0±0.4Cb       8.2±1.0Ca        5.1±0.5Db     6.0±0.5Da
+(mm)            II         6.51±0.4Ab       8.0±0.3Aa       6.2±0.5Bb         7.0±0.6Ba       6.3±0.7Bb       7.1± 0.6Ba           *             *
+                III        5.8±0.5  Ab
+                                            6.5±0.6 Aa
+                                                            6.0±0.3  Ab
+                                                                              6.5±0.6 Aa
+                                                                                              4.7±0.7 Bb
+                                                                                                               5.8±0.7 Ba
+                                                                                                                                   *             *
+No. of leaves   I          61.4±5.0Ab       72.4±3.4Aa      51.8±4.0Bb       62.0±4.7Ba      38.2±3.7Cb       50.6±2.1Ca       27.8±2.9Db    31.8±3.4Da
+                II         40.4±4.0Aa       40.4±4.0Aa      30.8±1.8Bb       35.0±2.7Ba      28.8±2.2Bb       36.2±2.3Ba           *             *
+                III        14.6±0.6Bb       18.6±1.5Ba      18.2±2.2Ab       21.4±3.9Aa       9.6±1.3Bb       19.6±1.3Ba           *             *
+Chlorophyll     I          35.3±4.0  Ab
+                                            41.4±4.2  Aa
+                                                            30.5±2.0   Bb
+                                                                             36.7±1.4   Ba
+                                                                                             31.1±2.2   Bb
+                                                                                                              36.4±3.5   Ba
+                                                                                                                               30.7±1.4 Bb
+                                                                                                                                             32.1±3.5Ba
+index           II         29.4±2.9   Bb
+                                           35.4± 2.3   Ba
+                                                            34.0±1.6  Ab
+                                                                             36.9±2.5   Aa
+                                                                                             32.0±2.3   ABb
+                                                                                                              34.3±3.0   Aba
+                                                                                                                                   *             *
+                III        26.3±3.0Bb       29.8±3.1Ba      30.5±1.3Ab       31.5±1.7Aa      29.3±2.5Ab       32.0±2.3Aa           *             *
+Yield/plant     I         83.2±11.2Ab      144.8±21.2Aa     65.6±4.9Bb       96.0±5.2Ba      45.6±4.0Cb       72.2±6.6Ca       17.4±2.4Db    25.0±2.7Da
+(g)             II         38.4±2.2Ab       52.6±3.5Aa      29.0±3.1Bb       65.6±4.9Bb      16.8±2.6Cb       39.2±2.8Ca           *             *
+                III        24.0±1.7  Ab
+                                            26.0±1.6  Aa
+                                                            15.2±1.8   Bb
+                                                                             24.0±3.3   Ba
+                                                                                             11.2±1.5   Cb
+                                                                                                              15.4±2.4Ca           *             *
+                Total      145.6±30.9      223.4±62.4       109.8±26.0       161.8±37.5      73.6±18.5        126.8±28.5         17.4          25.0
+                                                                            Days taken for cuttings
+Days taken      I              31              28              33                31              37               35              70            66
+(#DAT)          II             61              59              65                62              72               68               *             *
+                III            99              95              102               99             104              101               *             *
+Values are expressed as Mean ± Standard Deviation followed by significance letters. Values followed by different letters within
+a column indicate significant differences among treatments at p ≤ 0.05 according to the Least Significant Difference (LSD) test
+for each factor. The uppercase letters denote significant differences among Structures (p < 0.05) while the lowercase letters show
+significant differences among Treatments (p < 0.05).
+*No further harvests were possible after 1st cutting in the polyethylene trench greenhouse.
+GH - Type of greenhouse structure; M - mulch treatment, NM - Non-mulch treatment; LGH-90: Ladakh greenhouse (90’×27’×9’);
+size of plot- 1.95 m × 1.5 m (2.925 m2); LGH-32: Ladakh greenhouse (32’×18’×8’), size of plot- 1.5 m × 1.05 m (1.575 m2); PT
+Polycarbonate- Polycarbonate trench greenhouse (30’×18’×3’), size of plot- 2.1 m × 1.05 m (2.205 m2); PT Polyethylene - Polyethylene
+trench greenhouse (30’×18’×3’), size of plot- 2.1 m × 1.05 m (2.205 m2); #DAT - Days after transplanting; Plant spacing- 15 cm × 15
+cm; Total number of plants/m2: 44.4; Date of transplanting: 19.10.2024
+
+took 31 DAT days, indicating a 3-day                                         Practical feasibility and economic
+advancement due to mulching. This trend                                      considerations of protected spinach production
+was also observed in other greenhouses. The
+                                                                                Although the present study did not include
+PT-polyethylene structure demonstrated late
+                                                                             a formal economic analysis, the observed yield
+maturity, requiring 66 to 70 DAT days to reach
+                                                                             responses and harvest continuity provide
+the first cutting stage, regardless of whether
+                                                                             useful insights into the practical feasibility
+mulch was applied. Additionally, second and
+                                                                             of adopting different protected cultivation
+subsequent cuttings were not obtained in this
+                                                                             systems for winter spinach production in cold-
+structure. This delay can be attributed to its
+                                                                             arid regions. The large Ladakh greenhouse
+poor insulation, which was inadequate for
+                                                                             with polycarbonate cladding, particularly
+raising internal and soil temperatures necessary
+                                                                             when combined with black polyethylene
+for early vegetative growth.
+                                                                             mulch, recorded the highest cumulative yield
+   These results indicate that mulch not only                                (9.9 kg m-²), representing a 53% increase over
+accelerates initial maturity but also shortens the                           the non-mulched treatment and enabling
+regrowth cycle between cuttings by preserving                                three successive winter harvests under sub-
+soil warmth, particularly in less insulated                                  zero external conditions. Such yield stability
+structures (Kader et al., 2017; Lehtilä et al., 2023).                       during winter, when open-field cultivation
+140                                        DHAVALE et al.
+
+
+is not feasible, substantially enhances crop        when used with mulch. In contrast, the PT-
+availability and market value. Polycarbonate-       polyethylene greenhouse was thermally
+clad structures entail higher initial capital       inadequate, supporting only a single harvest and
+investment compared to polyethylene-covered         lacking regrowth potential, even with mulch.
+trench systems; however, their superior thermal     Additionally, mulching significantly raised root-
+insulation, durability, and longer service life     zone temperatures, promoted early vegetative
+make them more suitable for multi-season use        growth, and sustained physiological functions
+in high-altitude environments. The consistent       during the coldest months. It reduced the days
+regrowth and reduced crop failure risk              to the first harvest by 2-3 days and allowed for
+observed in these structures suggest that the       second and third cuttings. Key growth traits,
+higher upfront cost can be offset over time         such as plant height, stem girth, number of
+through increased productivity, extended            leaves, and chlorophyll index, were consistently
+harvest duration, and reduced replanting            higher in mulched plots, especially during the
+frequency. In contrast, polyethylene trench         second and third cuttings when environmental
+greenhouses, despite lower construction costs,      stress was more pronounced. Overall, the
+failed to support regrowth beyond the first         findings suggest that a synergistic approach
+cutting, limiting their economic viability for      combining climate-resilient greenhouse design
+multi-harvest leafy vegetable production            with surface mulching can substantially extend
+during peak winter. Mulching further improved       the winter growing season, boost productivity,
+system efficiency by increasing total yield by      and enhance crop sustainability in extreme
+37.5-69.7%, accelerating crop maturity by 2-3       environments. For high-altitude regions like
+days, and reducing weed pressure, thereby           Ladakh, where winter production is limited by
+lowering labor inputs associated with weeding       harsh climatic conditions, larger greenhouses
+and crop management. From a sustainability          with polycarbonate cladding offer a scalable
+perspective, the integration of energy-efficient    and energy-efficient solution, especially when
+passive solar structures with mulching              integrated with mulching practices.
+minimizes dependence on external energy
+sources and enhances resource-use efficiency,       Authorship Contribution
+aligning well with the constraints of cold desert      Dattatray S. Dhavale - Investigation, Data
+farming systems. Overall, the results indicate      curation; Tsering Stobdan - Conceptualization,
+that structure-specific selection combined          Methodology, Resources, Writing - Review and
+with low-cost agronomic interventions such          Editing, Supervision, Project administration;
+as mulching offers a technically feasible and       O.P. Chaurasia - Resources, Writing - Review
+practically sustainable strategy for enhancing      and Editing, Supervision; Vishal B. Mhetre
+winter vegetable production in high-altitude        - Formal analysis, Data Curation, Writing -
+regions.                                            Original Draft.
+Conclusions                                         Competing Interests
+   This study emphasizes the significant               The authors declare no competing interests.
+impact of greenhouse structure and black
+polyethylene mulching on enhancing winter           Acknowledgments
+spinach production in high mountain cold
+                                                       The study was supported by the Defence
+regions. Over three successive harvests,
+                                                    Research and Development Organisation
+the combination of structural microclimate
+                                                    (DRDO), Ministry of Defence, Government of
+buffering and soil thermal insulation provided
+                                                    India.
+by mulch consistently improved growth
+parameters, chlorophyll content, yield, and         References
+harvest frequency. Among the four greenhouse
+                                                    Angmo, S., Dolkar, D., Dolkar, P., Kumar, B. and
+structures evaluated, the LGH-90 proved to             Stobdan, T. 2019b. Growing watermelon in
+be the most effective, achieving the highest           high altitude trans-Himalayan Ladakh. National
+yield at 223.4 grams per plant (or 9.9 kg m-²)         Academy Science Letters 42: 379-382.
+and enabling the earliest and most frequent         Angmo, P., Dolma, T., Namgail, D., Tamchos, T.,
+harvests. The LGH-32 and PT-Polycarbonate              Norbu, T., Chaurasia, O.P. and Stobdan, T.
+structures also performed well, particularly           2019a. Passive solar greenhouse for round the
+                             PROTECTED SPINACH CULTIVATION IN LADAKH                                         141
+
+
+    year vegetable cultivation in trans-Himalayan            of energy for greenhouse environmental control.
+    Ladakh region, India. Defence Life Science Journal       Energy 27(8): 777-794.
+    4(2): 103-116.                                           doi:10.1016/S0360-5442(02)00030-0
+    doi:10.14429/dlsj.4.14208
+                                                         Kader, M.A., Senge, M., Mojid, M.A. and Ito, K.
+Boese, S.R. and Huner, N.P.A. 1990. Effect of growth        2017. Recent advances in mulching materials
+    temperature and temperature shifts on spinach           and methods for modifying soil environment.
+    leaf morphology and photosynthesis. Plant               Soil and Tillage Research 168: 155-166.
+    Physiology 94(4): 1830-1836.                            doi:10.1016/j.still.2017.01.001
+    doi:10.1104/pp.94.4.1830
+                                                         Lehtilä, A., Sairanen, A., Jaakkola, S., Kokkonen,
+Choudhary, M., Kumari, A. and Choudhary, S. 2022.            T., Kuoppala, K., Jokiniemi, T. and Mäkelä, P.
+   Effect of mulching on vegetable production: A             2023. Response of forage maize yield and quality
+   review. Agricultural Reviews 43(3): 296-303.              to mulch film and harvest time in Northern
+   doi:10.18805/ag.R-2231                                    Europe. Agricultural and Food Science 32(1): 22-35.
+                                                             doi:10.23986/afsci.125326
+Dolma, T., Kumar, R., Namgail, D., Chaurasia,
+   O.P. and Stobdan, T. 2023. Size of passive solar      Mon, M.M. and Oue, H. 2023. Effects of shredded
+   greenhouse determine growth and yield of                 paper mulch on Komatsuna spinach under three
+   cauliflower and cabbage during winter in high            soil moisture levels. Agronomy 13(10): 2502.
+   mountain Ladakh region, India. Defence Life              doi:10.3390/agronomy13102502
+   Science Journal 8: 137-142.
+                                                         Sanders, P.L. and Markhart, A.H. 2023. Root
+Drost, D., Ernst, T. and Black, B. 2017. Soil heating       system functions during chilling temperatures:
+   and secondary plant covers influence growth and          injury and acclimation. In: Crop Responses and
+   yield of winter high tunnel spinach. HortScience         Adaptations to Temperature Stress, pp. 77-108.
+   52(9): 1251-1258.                                        CRC Press,
+   doi:10.21273/HORTSCI12142-17                             doi:10.1201/9781003421221
+Gupta, M.J. and Chandra, P. 2002. Effect of              Stobdan, T. 2023. Agriculture in Ladakh: A Step towards
+   greenhouse design parameters on conservation              Sustainable Mountain Development. Beeja House,
+                                                             New Delhi, India.
+
+    About the Authors
+    Dattatray S. Dhavale is a Senior Technical Assistant at DRDO–Defence Institute of High Altitude
+    Research (DIHAR), Leh. He holds a BSc (Agriculture) from Mahatma Phule Krishi Vidyapeeth, Rahuri,
+    and is involved in research on temperate horticultural crops, contributing to data collection and
+    analysis.
+
+    Tsering Stobdan is Scientist ‘F’ at DIHAR, Leh. He obtained his PhD from the Indian Agricultural
+    Research Institute, New Delhi, and specializes in temperate horticulture and protected cultivation. He
+    conceived the study and guided experimental design and manuscript preparation.
+
+    O.P. Chaurasia is Scientist ‘G’ and Centre Head, DIHAR, Leh. He holds a PhD in Botany from Magadh
+    University and has extensively documented trans-Himalayan biodiversity. Mr. Vishal B. Mhetre is
+    Scientist ‘B’ at DIHAR, Leh, with an MSc (Horticulture) from IARI, New Delhi, and contributed to data
+    analysis and manuscript preparation.
+
+
+
+                                                                                           Printed in June 2026
+

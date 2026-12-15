@@ -1,0 +1,2022 @@
+p1: ===== PDF p1 =====
+p1: NJAS: Wageningen Journal of Life Sciences
+p1: 
+p1: ISSN: 1573-5214 (Print) 2212-1307 (Online) Journal homepage: www.tandfonline.com/journals/tjls20
+p1: 
+p1: A review of social science on digital agriculture,
+p1: smart farming and agriculture 4.0: New
+p1: contributions and a future research agenda
+p1: Laurens Klerkx, Emma Jakku & Pierre Labarthe
+p1: To cite this article: Laurens Klerkx, Emma Jakku & Pierre Labarthe (2019) A review of social
+p1: science on digital agriculture, smart farming and agriculture 4.0: New contributions and
+p1: a future research agenda, NJAS: Wageningen Journal of Life Sciences, 90-91:1, 1-16, DOI:
+p1: 10.1016/j.njas.2019.100315
+p1: To link to this article: https://doi.org/10.1016/j.njas.2019.100315
+p1: 
+p1: Published online: 25 Mar 2022.
+p1: 
+p1: Submit your article to this journal
+p1: 
+p1: Article views: 46150
+p1: 
+p1: View related articles
+p1: 
+p1: View Crossmark data
+p1: 
+p1: Citing articles: 572 View citing articles
+p1: 
+p1: Full Terms & Conditions of access and use can be found at
+p1: https://www.tandfonline.com/action/journalInformation?journalCode=tjls21
+p1: 
+p2: ===== PDF p2 =====
+p2: NJAS - Wageningen Journal of Life Sciences 90–91 (2019) 100315
+p2: 
+p2: Contents lists available at ScienceDirect
+p2: 
+p2: NJAS - Wageningen Journal of Life Sciences
+p2: journal homepage: www.elsevier.com/locate/njas
+p2: 
+p2: Review
+p2: 
+p2: A review of social science on digital agriculture, smart farming and
+p2: agriculture 4.0: New contributions and a future research agenda
+p2: 
+p2: T
+p2: 
+p2: Laurens Klerkxa,*, Emma Jakkub, Pierre Labarthec
+p2: a
+p2: 
+p2: Knowledge, Technology and Innovation Group, Wageningen University, The Netherlands
+p2: CSIRO Land and Water, Ecosciences Precinct Dutton Park, Queensland, Australia
+p2: c
+p2: INRA, UMR AGIR, Toulouse, France
+p2: b
+p2: 
+p2: ARTICLE INFO
+p2: 
+p2: ABSTRACT
+p2: 
+p2: Keywords:
+p2: Robotic farming
+p2: Precision agriculture
+p2: Digitalization
+p2: Digital social science
+p2: Data science
+p2: Responsible research and innovation
+p2: Agricultural knowledge and innovation systems
+p2: 
+p2: While there is a lot of literature from a natural or technical sciences perspective on different forms of digitalization in
+p2: agriculture (big data, internet of things, augmented reality, robotics, sensors, 3D printing, system integration, ubiquitous connectivity, artificial intelligence, digital twins, and blockchain among others), social science researchers have
+p2: recently started investigating different aspects of digital agriculture in relation to farm production systems, value chains
+p2: and food systems. This has led to a burgeoning but scattered social science body of literature. There is hence lack of
+p2: overview of how this field of study is developing, and what are established, emerging, and new themes and topics. This
+p2: is where this article aims to make a contribution, beyond introducing this special issue which presents seventeen
+p2: articles dealing with social, economic and institutional dynamics of precision farming, digital agriculture, smart farming
+p2: or agriculture 4.0. An exploratory literature review shows that five thematic clusters of extant social science literature
+p2: on digitalization in agriculture can be identified: 1) Adoption, uses and adaptation of digital technologies on farm; 2)
+p2: Effects of digitalization on farmer identity, farmer skills, and farm work; 3) Power, ownership, privacy and ethics in
+p2: digitalizing agricultural production systems and value chains; 4) Digitalization and agricultural knowledge and innovation systems (AKIS); and 5) Economics and management of digitalized agricultural production systems and value
+p2: chains. The main contributions of the special issue articles are mapped against these thematic clusters, revealing new
+p2: insights on the link between digital agriculture and farm diversity, new economic, business and institutional arrangements both on-farm, in the value chain and food system, and in the innovation system, and emerging ways to
+p2: ethically govern digital agriculture. Emerging lines of social science enquiry within these thematic clusters are identified and new lines are suggested to create a future research agenda on digital agriculture, smart farming and agriculture 4.0. Also, four potential new thematic social science clusters are also identified, which so far seem weakly
+p2: developed: 1) Digital agriculture socio-cyber-physical-ecological systems conceptualizations; 2) Digital agriculture
+p2: policy processes; 3) Digitally enabled agricultural transition pathways; and 4) Global geography of digital agriculture
+p2: development. This future research agenda provides ample scope for future interdisciplinary and transdisciplinary
+p2: science on precision farming, digital agriculture, smart farming and agriculture 4.0.
+p2: 
+p2: 1. Introduction
+p2: 1.1. Digitalization as a transformative force in agricultural production
+p2: systems, value chains and food systems
+p2: Digitalization, the socio-technical process of applying digital innovations, is an increasingly ubiquitous trend. Digitalization comprises
+p2: phenomena and technologies such as big data, internet of things (IoT),
+p2: augmented reality, robotics, sensors, 3D printing, system integration,
+p2: 
+p2: ubiquitous connectivity, artificial intelligence, machine learning, digital twins, and blockchain among others (Alm et al., 2016; Smith,
+p2: 2018; Tilson et al., 2010). Digitalization is expected to radically
+p2: transform everyday life (Yoo, 2010) and productive processes in agriculture and associated food, fibre and bioenergy supply chains and
+p2: systems (Poppe et al., 2013; Smith, 2018) and initial signs of transformation are already visible (Di Silvestre et al., 2018; Leviäkangas,
+p2: 2016; Rotz et al., 2019a).1 In the agricultural sector, several concepts
+p2: have emerged to express different forms of digitalization in agricultural
+p2: 
+p2: Corresponding author.
+p2: E-mail address: laurens.klerkx@wur.nl (L. Klerkx).
+p2: 1
+p2: At the same time, it should be recognised that digitalization in agriculture has been going for decades already, expressed for example through work on decision
+p2: support systems (Leeuwis, 1993, 1999. McCown, 2002) and also precision agriculture has a long trajectory already (Wolf and Buttel, 1996; Wolf and Wood, 1997).
+p2: ⁎
+p2: 
+p2: https://doi.org/10.1016/j.njas.2019.100315
+p2: Received 16 October 2019; Received in revised form 28 October 2019; Accepted 28 October 2019
+p2: Available online 19 November 2019
+p2: 1573-5214/ © 2019 The Authors. Published by Elsevier B.V. on behalf of Royal Netherlands Society for Agricultural Sciences. This is an open access article under
+p2: the CC BY license (http://creativecommons.org/licenses/BY/4.0/).
+p2: 
+p3: ===== PDF p3 =====
+p3: NJAS - Wageningen Journal of Life Sciences 90–91 (2019) 100315
+p3: 
+p3: L. Klerkx, et al.
+p3: 
+p3: production systems, value chains and more broadly food systems. These
+p3: include Smart Farming (Blok and Gremmen, 2018; Wolfert et al., 2017),
+p3: Precision Agriculture or Precision Farming (Wolf and Buttel, 1996;
+p3: Eastwood et al., 2017b), Decision Agriculture (Leonard et al., 2017),
+p3: Digital Agriculture (Keogh and Henry, 2016; Shepherd et al., 2018),
+p3: Agriculture 4.0 (Rose and Chilvers, 2018) or what is referred to in
+p3: French as Agriculture Numérique (i.e. Numerical Agriculture - BellonMaurel and Huyghe, 2016).2 Regardless of the exact term used, digitalization implies that management tasks on-farm and off-farm (in the
+p3: broader value chain and food system) focus on different sorts of data
+p3: (on location, weather, behaviour, phytosanitary status, consumption,
+p3: energy use, prices and economic information, etc.), using sensors, machines, drones, and satellites to monitor animals, soil, water, plants and
+p3: humans. The data obtained is used to interpret the past and predict the
+p3: future, to make more timely or accurate decisions, through constant
+p3: monitoring or specific big data science enquiries (Eastwood et al.,
+p3: 2017a; Janssen et al., 2017; Wolfert et al., 2017).
+p3: Digitalization in agriculture is thus expected to provide technical
+p3: optimization of agricultural production systems, value chains and food
+p3: systems. Furthermore, it has been argued that it may help address societal concerns around farming, including provenance and traceability
+p3: of food (Dawkins, 2017), animal welfare in livestock industries (Yeates,
+p3: 2017) and the environmental impact of different farming practices
+p3: (Balafoutis et al., 2017; Busse et al., 2015). Digitalization is also expected to enhance knowledge exchange and learning, using ubiquitous
+p3: data (Baumüller, 2017; Daum et al., 2018; Eichler Inwood and Dale,
+p3: 2019) and improve monitoring of crises and controversies in agricultural chains and sectors (Stevens et al., 2016). The uptake internationally of digital technologies in the past two decades has been most
+p3: prevalent in agricultural sectors such as cropping and viticulture
+p3: through precision farming technologies (Bramley, 2009), and to a lesser
+p3: extent in animal-based farming (Borchers and Bewley, 2015; Eastwood
+p3: et al., 2017a), and there are high expectations as regards its further
+p3: diffusion and transformative potential (Rose and Chilvers, 2018;
+p3: Shepherd et al., 2018).
+p3: The scientific literature on digital agriculture has primarily focused
+p3: on the technical aspects of applying these technologies for improving
+p3: agricultural practices and productivity (Rutten et al., 2013; Wathes
+p3: et al., 2008), as well as improving post-farmgate processes, such as
+p3: postharvest quality monitoring in logistic process and real-time traceability (Wolfert et al., 2017). By now, there is a large body of predominantly natural and design science oriented literature on (potential)
+p3: applications of digital technologies in agriculture. This is evidenced by
+p3: an increasing number of review articles on topics such as precision
+p3: farming, big data analysis, drones, artificial intelligence and robotics,
+p3: 3D printing, artificial intelligence, IoT, and the transformative potential
+p3: of these digital technologies for agricultural production systems, value
+p3: chains and food systems (de Amorim et al., 2019; Dick et al., 2019; El
+p3: Bilali and Allahyari, 2018a; Hunt and Daughtry, 2018; Kamilaris et al.,
+p3: 2017; Mogili and Deepak, 2018; Patrício and Rieder, 2018; Portanguen
+p3: et al., 2019; Shamshiri et al., 2018; Skvortsov et al., 2018; Smith, 2018;
+p3: Verdouw et al., 2013, 2016a,b; Voon et al., 2019; Weersink et al., 2018;
+p3: Zhang and Wei, 2017; Zhao et al., 2019).
+p3: 
+p3: innovation processes surrounding the digitalization of agriculture, but
+p3: also critically scrutinizing its impact on people, institutions, animals
+p3: and ecosystems. Whereas some of the early publications date from more
+p3: than two decades ago (Wolf et al., 2001; Wolf and Buttel, 1996; Wolf
+p3: and Wood, 1997), given the technological advances and the pervasiveness of digital technologies in all realms of society (Scholz et al.,
+p3: 2018), the last 5 years have seen an accelerated growth in social science
+p3: publications on digital agriculture (as will also become clear in section
+p3: 2). The topic of social, economic and institutional aspects of digital
+p3: agriculture has also received increasing dedicated attention at scientific
+p3: conferences, such as the 2018 International Farming Systems Association symposium, the 2019 European Society for Rural Sociology conference, and the upcoming 2020 International Rural Sociology Association conference, with numerous specific session, themes and
+p3: workshops. Large science and innovation programmes also focus on
+p3: digital agriculture and the social, economic and institutional aspects.
+p3: These include the European Horizon 2020 project ‘Internet of Farm &
+p3: Food’ (IoF2020), the Digiscape Future Science Platform from CSIRO in
+p3: Australia, the #DigitAg programme in France, the NZBIDA project from
+p3: AgResearch in New Zealand, the DESIRA, FAIRshare and Smart-AKIS
+p3: projects and thematic networks in Europe, the Canada Digital Agri-Food
+p3: programme and the Cornell Open Ag initiative in the United States.
+p3: There is also a growing interest in the topic of digital agriculture
+p3: within policy circles, including the socio-economic elements of digitalization, and this has resulted in several policymaker and practitioner
+p3: oriented publications. For instance, the Standing Committee on
+p3: Agricultural Research from the EU, through its Agricultural Knowledge
+p3: and Innovation Systems Strategic Workgroup, has a specific focus on
+p3: Smart Farming/Digital Agriculture (Poppe et al., 2013; EU SCAR AKIS,
+p3: 2019) and reviews commissioned by the EU have emerged on the topic
+p3: (Soma et al., 2019). The World Bank has published a sourcebook and a
+p3: future outlook (World Bank, 2019; World Bank, 2017), and the FAO has
+p3: recently published a status report (Trendov et al., 2019), all of them
+p3: presenting several experiences with and models of digital agriculture.
+p3: The Australian Farm Institute has organized three policy oriented
+p3: conferences on ‘Digital Disruption’ in recent years (2016–2018), while
+p3: the OECD also organized a conference in 2018 on the topic and published a policy-oriented publication (Jouanjean, 2019).
+p3: Considering the growing attention to digital agriculture in both
+p3: natural and social sciences, as well as policy discourse, the authors of
+p3: this introductory review article, as guest editors of this special issue,
+p3: thought it would be timely to bring together global experiences of social
+p3: and institutional responses to digital agriculture. The idea was that with
+p3: digital agriculture applications becoming more established, it was a
+p3: good moment to bring together a collection of conceptual and empirical
+p3: social science articles on this topic. Therefore, the special issue originally aimed to answer the following question as formulated in the call
+p3: for articlespublished in 2018: what reconfigurations of practices and institutions are emerging to embed and enact digital agriculture technologies
+p3: and counteract possible negative consequences? The call indeed yielded
+p3: some articles showing reconfigurations of practices and institutions,
+p3: showing for example new digital agriculture business models, new
+p3: advisory practices, as well as showing practical and institutional difficulties and challenges in dealing with digital agriculture. Additionally,
+p3: the call has also yielded conceptual reflections on ethics, digital social
+p3: system concepts, and digital innovation concepts (see section 3). Given
+p3: the recent surge of social science literature on digital agriculture noted
+p3: above, of which many articles were actually published during the development of this special issue, the contributions of the 17 articles in
+p3: this special issue do not fall into a vacuum but add to a rapidly growing
+p3: body of social science literature.
+p3: However, while there has been growing interest in digital agriculture from different social science disciplines (such as sociology,
+p3: geography, innovation studies and economics), as well as humanities
+p3: 
+p3: 1.2. The importance of interdisciplinary social science on digital agriculture:
+p3: aims of the special issue and this introductory review article
+p3: The body of social science literature on social, economic, and institutional approaches to investigating digital agriculture has also been
+p3: growing in recent years. It has for example looked at management aspects of the digitalization of agriculture, the social dimensions of the
+p3: 2
+p3: While being cognizant of the diversity of terms employed in the literature,
+p3: and also by the articles in the special issue, for the sake of clarity this article
+p3: henceforth mainly employs the term ‘digital agriculture’.
+p3: 
+p3: 2
+p3: 
+p4: ===== PDF p4 =====
+p4: NJAS - Wageningen Journal of Life Sciences 90–91 (2019) 100315
+p4: 
+p4: L. Klerkx, et al.
+p4: 
+p4: disciplines (such as ethics, law and philosophy)3, the extant social science literature on digital agriculture is rather scattered. Despite the
+p4: existence of some review articles on particular issues, such as the political economy of digital agriculture (Rotz et al., 2019a) and perspective articles on ethics (Carbonell, 2016), most review articles focus on
+p4: technical issues or aim to provide an overview of the state of the art
+p4: within a certain subfield (Aker, 2011; Banhazi et al., 2012; Protopop
+p4: and Shanoyan, 2016; Baumüller, 2017; Eichler Inwood and Dale, 2019;
+p4: Kamilaris et al., 2017; Mogili and Deepak, 2018; Patrício and Rieder,
+p4: 2018; Salemink et al., 2017; Verdouw et al., 2013; Wolfert et al., 2017;
+p4: Zhao et al., 2019).
+p4: This introductory review article therefore aims to provide an overview
+p4: and thematic clustering of different, yet related, disciplines of social science
+p4: literature on digital agriculture, show what the special issue articles add to
+p4: this body of work and provide an agenda for future research. The three
+p4: specific questions it seeks to answer are: 1) what are the main thematic
+p4: clusters of social science literature on digitalization in agriculture, based on
+p4: an explorative review; 2) what are the main insights from the articles in this
+p4: special issue and how do they connect to these thematic clusters and/or
+p4: open new lines of enquiry?; and 3) what are some possible future questions
+p4: still to be explored by social sciences in this field?
+p4: In answering these questions, this introductory review article and the
+p4: special issue as a whole demonstrate an interdisciplinary perspective at two
+p4: levels. The first level of interdisciplinarity is between social science disciplines. The special issue brings together contributions from sociology,
+p4: science and technology studies, economics, design thinking and policy
+p4: studies, showing the diversity and complementarity of angles on the topic of
+p4: digital agriculture. These angles highlight both the positive and negative
+p4: effects that digitalisation might have on a sustainable development of
+p4: agriculture, food systems and rural areas. It also stresses the need to support
+p4: the reflexivity of actors (farmers, advisors, policy makers, researchers)
+p4: contributing to the development of digital agriculture.
+p4: The critical social science perspective on digitalization and digital
+p4: agriculture taken in this special issue has important implications for a
+p4: second level of interdisciplinarity, between social sciences and natural,
+p4: technical or life sciences, which is a key aim of NJAS-Wageningen
+p4: Journal of Life Sciences. Outlining a future research agenda and new
+p4: questions for social sciences on digitalisation could help researchers
+p4: from other disciplines shed a new light on the direction and conditions
+p4: they take into account when developing, testing, implementing and
+p4: scaling new digital technologies. The article proceeds as follows. In
+p4: section 2 we outline five major current thematic clusters in the social
+p4: science literature, and in section 3 we map the special issue article
+p4: contributions against these thematic clusters. Then, in section 4 we
+p4: raise several emerging questions in the five existing thematic clusters,
+p4: but also present four potential thematic clusters with sets of new
+p4: questions. Section 5 presents some concluding remarks and a call for
+p4: both social and natural sciences to engage with this future research
+p4: agenda on social, economic, legal, organizational and ethical aspects of
+p4: digital agriculture through interdisciplinary and transdisciplinary approaches.
+p4: 
+p4: searching with keywords such as ‘digital agriculture’, ‘smart farming’ in
+p4: the comprehensive scientific database Scopus, with a focus on social
+p4: science or interdisciplinary journals focused on agriculture (such as the
+p4: Journal of Rural Studies, the Journal of Peasant Studies, Sociologia
+p4: Ruralis, Agricultural Systems, NJAS-Wageningen Journal of Life Sciences, Land Use Policy, and the Journal of Agricultural Education and
+p4: Extension). Furthermore, snowball methods were employed, such as
+p4: using references in articles found, or screening articles citing pioneer
+p4: work on digitalization. This led to over 100 social science articles on
+p4: digital agriculture, and allowed for the identification of five major
+p4: thematic clusters of social science literature related to digitalization in
+p4: agriculture, some established and others emerging. The different thematic clusters draw on different social science disciplines (such as sociology, geography, economics, communication science, management
+p4: science and innovation science) and humanities (philosophy, ethics),
+p4: hence supporting interdisciplinary debates rather than a juxtaposition
+p4: of disciplinary standpoints on digitalization. Table 1 provides an
+p4: overview of articles reviewed per thematic cluster, social science disciplines, the theoretical and methodological perspectives and what articles in the special issue pertain to the different thematic clusters
+p4: (detailed in section 3). Note that we focus here on agriculture, and not
+p4: on how digitalization affects rural areas, which is a broader topic going
+p4: beyond agriculture alone (see e.g. Roberts et al., 2017; Salemink et al.,
+p4: 2017).
+p4: 2.1. Adoption, uses and adaptation of digital technologies on farm
+p4: 
+p4: The overview of thematic clusters of social science literature presented in this section is based on an exploratory review4, achieved by
+p4: 
+p4: This first thematic cluster is well established, with one line of enquiry focused on different aspects of precision technology adoption on
+p4: farm5, examining both economic and behavioural aspects. This literature concentrates on individual adoption determinants (Barnes et al.,
+p4: 2019; Hansen, 2015; Jensen et al., 2012; Kernecker et al., 2019;
+p4: Leonard et al., 2017; Tey and Brindal, 2012), as well as extension and
+p4: communicative interventions to stimulate adoption (Kutter et al.,
+p4: 2011). Another line of enquiry examines precision agriculture use on
+p4: farm and how it affects farming practices (Fountas et al., 2005; Hansen,
+p4: 2015; Hay and Pearce, 2014) and post-adoption processes of adaptation
+p4: (Higgins et al., 2017; Schewe and Stuart, 2015), through concepts such
+p4: as ‘tinkering’ and ‘assemblages’. The latter topic has also been analysed
+p4: from a beyond-farm level perspective, looking at the broader networks
+p4: and innovation systems in which technology is shaped and where coevolution between the technology and broader social and institutional
+p4: environments takes place (Eastwood et al., 2017, 2012). This cluster
+p4: builds on a variety of methods, ranging from modelling approaches of
+p4: the costs and benefits of precision farming (Schimmelpfennig and Ebel,
+p4: 2016), quantitative or econometric approaches testing the effects of
+p4: different variables on adoption (such as farm size and specialisation,
+p4: farmers’ age, education, etc., see Annosi et al., 2019; Barnes et al.,
+p4: 2019; Lowenberg-DeBoer and Erickson, 2019), to more qualitative
+p4: work, highlighting the situation of both adopters and non-adopters, and
+p4: accounting for less measurable aspects, such as material contingencies
+p4: and cultural dimensions of knowledge (Higgins et al., 2017). It should
+p4: also be noted that while most research in industrial contexts focuses on
+p4: the adoption of precision farming technologies, research in Africa rather focuses on the adoption (or non-adoption) of market information
+p4: systems (Wyche and Steinfield, 2016). The literature on the African
+p4: context looks at agriculture specific decision support tools as well as the
+p4: 
+p4: 3
+p4: While we recognize that humanities comprise different disciplines than
+p4: those considered part of the social sciences, in the remainder of the paper we
+p4: will use the term social science as an umbrella term. So when we talk about
+p4: social science, we sometimes also refer to humanities in this article.
+p4: 4
+p4: This review was not a systematic review, as that would go beyond the scope
+p4: of this introductory article. Nonetheless the authors feel the search results were
+p4: quite comprehensive and allow for the clustering presented.
+p4: 
+p4: 5
+p4: While precision agriculture is a form of digital agriculture, and is also
+p4: connected with broader value chain structures (e.g. Carolan, 2018b), some
+p4: commentators argue that concepts such as Smart Farming and Agriculture 4.0
+p4: are ‘larger’ concepts, since as Smart Farming includes digitalization of supply
+p4: chains and food systems as a whole and Agriculture 4.0 may also comprise
+p4: other technologies such as gene editing (Wolfert et al., 2017; Rose and Chilvers,
+p4: 2018).
+p4: 
+p4: 2. Major current thematic clusters in the social science literature
+p4: on digitalization in agriculture
+p4: 
+p4: 3
+p4: 
+p5: ===== PDF p5 =====
+p5: NJAS - Wageningen Journal of Life Sciences 90–91 (2019) 100315
+p5: 
+p5: L. Klerkx, et al.
+p5: 
+p5: Table 1
+p5: Overview of thematic clusters in terms of social science disciplines, theoretical and methodological perspectives, and how they link to special issue articles.
+p5: Thematic cluster
+p5: 
+p5: Number of reviewed articles
+p5: in this thematic cluster
+p5: (some are present in several
+p5: clusters)
+p5: 
+p5: Principal social science disciplines
+p5: involved
+p5: 
+p5: Examples of theoretical and
+p5: methodological perspectives used in
+p5: this thematic cluster
+p5: 
+p5: Articles in the special
+p5: issue pertaining to this
+p5: thematic cluster
+p5: 
+p5: Adoption, uses and adaptation of digital
+p5: technologies on farm
+p5: 
+p5: 16
+p5: 
+p5: Economics, sociology, innovation
+p5: studies, science and technology
+p5: studies
+p5: 
+p5: Janc et al., 2019
+p5: Knierim et al, 2019
+p5: 
+p5: Effects of digitalization on farmer
+p5: identity, farmer skills, and farm
+p5: work
+p5: 
+p5: 16
+p5: 
+p5: Sociology, social geography,
+p5: anthropology
+p5: 
+p5: Power, ownership, privacy and ethics in
+p5: digitalizing agricultural production
+p5: systems and value chains
+p5: 
+p5: 28
+p5: 
+p5: Sociology, political science,
+p5: philosophy and ethics, science and
+p5: technology studies
+p5: 
+p5: Adoption and diffusion theory
+p5: Behavioral psychology
+p5: Practice theory
+p5: Assemblage theory
+p5: Cost and benefit modelling
+p5: Econometrics
+p5: Evolutionary economics
+p5: Innovation systems
+p5: Political economy
+p5: Practice and identity theory
+p5: Studies of discourse, power, politics
+p5: and social transformation (e.g.
+p5: Foucault, Bourdieu, Durkheim,
+p5: Giddens)
+p5: Actor-network theory
+p5: Assemblage theory
+p5: Gender studies
+p5: Ethnography
+p5: Farming styles
+p5: Cultural scripts
+p5: Political economy
+p5: Institutional economics
+p5: Animal ethics
+p5: Human ethics
+p5: Responsible Research and Innovation
+p5: Activity theory
+p5: 
+p5: Digitalization and agricultural
+p5: knowledge and innovation systems
+p5: 
+p5: 27
+p5: 
+p5: Innovation studies, science and
+p5: technology studies,
+p5: communication science,
+p5: economics
+p5: 
+p5: Knowledge and Innovation systems
+p5: Social media analysis
+p5: Learning theories
+p5: Evolutionary economics
+p5: Socio-technical transitions
+p5: 
+p5: Economics and management of
+p5: digitalized agricultural production
+p5: systems and value chains
+p5: 
+p5: 21
+p5: 
+p5: Economics, management science,
+p5: sociology
+p5: 
+p5: Value chain theories
+p5: Business model theories
+p5: Risk analysis
+p5: Institutional economics
+p5: Service economics
+p5: 
+p5: role of generic technologies, such as cell phones, in access to information on input and commodities prices (Baumüller, 2017).
+p5: 
+p5: Vik et al., 2019
+p5: Lioutas et al., 2019
+p5: 
+p5: Van der Burg et al.,
+p5: 2019
+p5: Lioutas et al., 2019
+p5: Jakku et al., 2019
+p5: Bronson, 2019
+p5: Wiseman et al., 2019
+p5: Regan, 2019
+p5: Fielke et al., 2019
+p5: Ingram and Gaskell,
+p5: 2019
+p5: Relf-Eckstein et al.,
+p5: 2019
+p5: Rijswijk et al., 2019
+p5: Eastwood et al., 2019
+p5: Ayre et al., 2019
+p5: Phillips et al., 2019
+p5: Rojo Gimeno et al., 2019
+p5: 
+p5: such as agro-ecology is a matter of debate (Plumecocq et al., 2018; Van
+p5: Hulst et al., 2020), as it has been argued that agro-ecology would
+p5: specifically require hands-on farming as opposed to digitally-mediated
+p5: farming.
+p5: Questions have also been raised about the effect of digitalization on
+p5: farmers’ autonomy, including concerns about farmers becoming ‘data
+p5: labourers’ (Rotz et al., 2019b). Digitalization has also been found to
+p5: affect gendered identities on farms (Bear and Holloway, 2015; Hay and
+p5: Pearce, 2014). Furthermore, technology aimed at automating tasks and
+p5: increasing efficiency may deskill or displace farmers and farm workers
+p5: and exclude or discriminate against those not digitally literate. This
+p5: may have negative effects on demand for rural labour and hence affect
+p5: marginalized groups such as migrants, in a context of growing separation between labour and capital in agriculture (Carolan, 2019; Rotz
+p5: et al., 2019b; Smith, 2018). However, other authors argue that digital
+p5: technologies may also be merged into existing practices to create
+p5: combinations of ‘digital’ and ‘analogue’ skills (Burton and Riley, 2018),
+p5: or give rise to a new sort of ‘responsible professionalism’ (Blok, 2018).
+p5: 
+p5: 2.2. Effects of digitalization on farmer identity, farmer skills, and farm
+p5: work
+p5: This thematic cluster, which is also well established, focuses on how
+p5: digital technologies impact on the method of farming, demanding different knowledge, skills and labour management among farmers. One
+p5: strand of enquiry is rooted in systems design and focuses on the practical issues of human-robot interaction in farming, such as ergonomics
+p5: and health and safety, as a review article by Vasconez et al. (2019)
+p5: shows. Another strand of research within the field of rural sociology
+p5: looks at broader socio-cultural implications, drawing on a range of
+p5: theorists (e.g. Foucault, Latour, Durkheim, Giddens) and perspectives,
+p5: such as political economy and assemblage theory. Digitalization can
+p5: have major impacts on the cultural fabric of rural areas and farmer
+p5: identities as it affects what it means to be a farmer (Burton et al., 2012;
+p5: Carolan, 2017b). Digitalization may change the culture of farming from
+p5: ‘hands-on’ and experience driven management to a data-driven approach (Butler and Holloway, 2016; Carolan, 2017b, 2019a; Eastwood
+p5: et al., 2012) and may ‘discipline’ farmers’ work routines in certain ways
+p5: (Carolan, 2019), conditioned by ‘algorithmic rationality’ (Miles, 2019).
+p5: As a consequence, the compatibility of digitalization with approaches
+p5: 
+p5: 2.3. Power, ownership, privacy and ethics in digitalizing agricultural
+p5: production systems and value chains
+p5: This established cluster of work applies critical social science perspectives on digitalization in agriculture, focusing on the political
+p5: 4
+p5: 
+p6: ===== PDF p6 =====
+p6: NJAS - Wageningen Journal of Life Sciences 90–91 (2019) 100315
+p6: 
+p6: L. Klerkx, et al.
+p6: 
+p6: economies and political ecologies of digital agriculture. Key issues in
+p6: this thematic cluster include issues of power, data ownership, inclusion
+p6: and exclusion, privacy, and how to deal with these issues ethically. One
+p6: strand of enquiry uses the lens of corporate structures in relation to
+p6: production systems and supply chains, often with political economy or
+p6: science and technology studies perspectives. This literature examines
+p6: how digitalization changes or reproduces the rules, institutions and
+p6: balances of power governing these systems, how that affects different
+p6: actors and what responses or resistances emerge and how ethical issues
+p6: such as those around privacy and data ownership emerge and are addressed (Sykuta, 2016; Bronson, 2018; Carbonell, 2016; Carolan,
+p6: 2017a, 2018a,b,c, 2019; Eastwood et al., 2017a; Fleming et al., 2018;
+p6: Fraser, 2019a, b; Freidberg, 2019; Rose and Chilvers, 2018; Rotz et al.,
+p6: 2019a; Schuster, 2017; Miles, 2019). This research includes critiques of
+p6: the lack of policy interventions tackling the digital divides produced by
+p6: rapid, unregulated technological change and the power imbalances that
+p6: could constrain the integration of societal issues (Bronson and
+p6: Knezevic, 2019). Other research identifies how risks such as cyber-attacks may destabilize precision agricultural systems and digitalized
+p6: food systems (Barreto and Amaral, 2018; Trendov et al., 2019; West,
+p6: 2018).
+p6: Besides digital agriculture having implications for humans, animals
+p6: are also affected by digital agriculture. This happens for example in
+p6: dairy farming, where this is operationalized through approaches such as
+p6: robotic milking systems (Driessen and Heutinck, 2015) and use of
+p6: technologies to replace animal husbandry tasks (Butler and Holloway,
+p6: 2016). Robotic milking adoption has been shown to involve a varied
+p6: range of factors, and therefore equally varied outcomes for animals,
+p6: people, and the environment (Schewe and Stuart, 2015). This has given
+p6: rise to philosophical and ethical perspectives, in which ethical challenges affecting animal autonomy and human-animal relationships of
+p6: farms have been analysed (Bear and Holloway, 2019; Driessen and
+p6: Heutinck, 2015; Bos and Munnichs, 2016).
+p6: 
+p6: Baumüller, 2016; Burton and Riley, 2018; Chowdhury and Hambly
+p6: Odame, 2013; Jespersen et al., 2014; Kaushik et al., 2018; Kelly et al.,
+p6: 2017; Munthali et al., 2018). Other studies have also looked at how user
+p6: generated data, through social media analysis and citizen science approaches, feeds into real-time decision making and informs policy decisions (Cieslik et al., 2018; Leeuwis et al., 2018; Stevens et al., 2016).
+p6: At the micro-level of knowledge systems, using theories of learning and
+p6: user centred-design, other research looks at the continuous processes of
+p6: how digital decision support systems are better attuned to users
+p6: (O’Donoghue et al., 2016; Antle et al., 2017; Rose et al., 2018; Driessen
+p6: and Heutinck, 2015; Rose et al., 2016; Lindblom et al., 2017) and how
+p6: advisors interact with farmers to connect ‘digital knowledge systems’ to
+p6: ‘farmers knowledge systems’ (Tsouvalis et al., 2000; Lundström and
+p6: Lindblom, 2018; Bechtet, 2019).
+p6: 2.5. Economics and management of digitalized agricultural production
+p6: systems and value chains
+p6: While there is some generic (i.e. non-agriculture specific) literature
+p6: looking at economic and business model aspects of digital technologies
+p6: and big data (see e.g. Koch and Windsperger, 2017; Teece, 2018; Teece
+p6: and Linden, 2017), in agriculture the body of work with this focus
+p6: seems to be more modest. There is some research reflecting on costs and
+p6: benefits of unmanned aircraft systems, for example (Hunt and
+p6: Daughtry, 2018), or of other precision farming technologies
+p6: (Schimmelpfennig and Ebel, 2016). Related to the literature on precision technology adoption, one strand of enquiry in this emerging thematic cluster looks at investment decisions (Rutten et al., 2018). Some
+p6: research has tried to assess the effect of precision farming technologies
+p6: on productivity in the agricultural sector. Lio and Liu (2006) for instance show a positive effect of these technologies, but also potential
+p6: divergences and inequalities across countries. Some pieces reflect, beyond the farm level, on the (potential) economic impacts of digitalized
+p6: supply chains (Jouanjean, 2019; Smith, 2018), and big data services
+p6: and analysis (Boehlje, 2016; Sykuta, 2016).
+p6: Another important stream of research deals with the economic impact of digital technologies on markets, mostly using theoretical and
+p6: methodological approaches embedded in micro-economics, modelling
+p6: and econometrics of the relation between demand, supply and patterns
+p6: of use of information. In the context of developing countries, many
+p6: studies have assessed the impacts of market information systems to
+p6: compensate for asymmetries of information and enhance access to
+p6: markets (David-Benz et al., 2017; Aker, 2011; Islam and Grönlund,
+p6: 2010; Agyekumhene et al., 2018). In the context of industrialised
+p6: agriculture, there are discussions about actors developing information
+p6: systems to support farmers in risk management, be they climatic or
+p6: financial risks (Fraisse et al., 2006). The business models associated
+p6: with these services are often related to new forms of insurance for
+p6: farmers, such as index-based climate insurance systems. Nevertheless,
+p6: empirical research about business models of digital agriculture remains
+p6: rare, and typologies are often limited to new direct marketing solutions
+p6: between farmers and consumers (Andreopoulou et al., 2008). Connected to the issue of power, as mentioned in section 2.3, some studies
+p6: taking a political or institutional economy or value chain perspective,
+p6: highlight potential downsides of vertically integrated systems and new
+p6: business models. In such models, multinational corporations offer large
+p6: ‘digital package deals’ to farmers (Bronson, 2018; Bronson and
+p6: Knezevic, 2016; Carolan, 2017b, 2018b). These package deals tend to
+p6: maintain balances of power to the benefit of models of agriculture
+p6: based on the intensive use of chemical input, as hypothesised by Wolf
+p6: and Buttel (1996) already in the 1990s. However, innovative business
+p6: models may provide new opportunities for reshaping value chains. For
+p6: example, the idea of the ‘circular economy’ aims to find ways for traditional streams of ‘waste’ to be converted into diverse value-added
+p6: products through on-farm processing (Galliano et al., 2017;
+p6: 
+p6: 2.4. Digitalization and agricultural knowledge and innovation systems
+p6: Digitalization has also been observed to be a driving force of the
+p6: evolution of agricultural knowledge and innovation systems (AKIS). In
+p6: this thematic cluster, which has emerged recently but is increasingly
+p6: becoming established, different lines of enquiry can be discerned with
+p6: either a macro, meso or micro perspective on knowledge and innovation systems. From a macro perspective, some research that uses innovation systems perspectives looks at how innovation support structures enable digitalization, but also change themselves under the
+p6: influence of digitalization, e.g. by incorporating big data analysis
+p6: (Kamilaris et al., 2017). Some research also looks at how AKIS for digital agriculture are shaped through a diversity of existing and new
+p6: actors in these systems: high-tech firms (e.g. drones or satellite manufacturers, etc.), service industries, and multinationals producing
+p6: farming equipment, such as self-driving tractors and automated milking
+p6: machines (Eastwood et al., 2017b). Given the ethical concerns raised in
+p6: cluster 3 (section 2.3), there is an emerging literature that explores how
+p6: innovation systems can apply principles of Responsible Research and
+p6: Innovation (RRI) (Owen et al., 2012) to the digitalization of agricultural
+p6: production systems, value chains and food systems (Bronson, 2018;
+p6: Eastwood et al., 2017a; Jirotka et al., 2017; Rose and Chilvers, 2018).
+p6: This literature also explores the role that transdisciplinary science can
+p6: play in supporting integrative solutions that look at a combination of
+p6: technological, ethical, social, economic and business challenges
+p6: (Shepherd et al., 2018). At a meso perspective, some research, drawing
+p6: on theories of learning and communication, looks at how networks of
+p6: learning are formed to enable digital agriculture innovation (Eastwood
+p6: et al., 2012; Kelly et al., 2017; Van Der Vorst et al., 2015). For example,
+p6: some studies examine how digital platforms and social media enable
+p6: local and global information sharing and peer learning (Aker, 2011;
+p6: 5
+p6: 
+p7: ===== PDF p7 =====
+p7: NJAS - Wageningen Journal of Life Sciences 90–91 (2019) 100315
+p7: 
+p7: L. Klerkx, et al.
+p7: 
+p7: Geissdoerfer et al., 2017), or start-ups launching platform technologies
+p7: aimed at preventing food waste at the consumer end of (urban) food
+p7: systems (Miles and Smith, 2015).
+p7: 
+p7: effectively supported by empirical evidence, due to a lack of information, training, and access to advice on precision farming.
+p7: 3.2. Contributions to the thematic cluster on effects of digitalization on
+p7: farmer identity, farmer skills, and farm work
+p7: 
+p7: 3. Contributions of the articles in this special issue
+p7: The seventeen articles in this special issue advance our understanding of the thematic research clusters presented in the previous
+p7: section. The articles explore social responses to smart farming across
+p7: different empirical and geographical contexts, ranging from Canada
+p7: and the United States (Bronson, 2019; Phillips et al., 2019; RelfEckstein et al., 2019), to Australia and New Zealand (Ayre et al., 2019;
+p7: Eastwood et al., 2019; Fielke et al., 2019; Jakku et al., 2019; Rijswijk
+p7: et al., 2019; Wiseman et al., 2019) and Europe (Janc et al., 2019;
+p7: Knierim et al., 2019; Regan, 2019; Vik et al., 2019). Some articles are
+p7: not bound to a certain geographical location but present conceptual
+p7: reflections on issues such as ethics (van der Burg et al., 2019), digital
+p7: knowledge and activity systems (Ingram and Gaskell, 2019; Lioutas
+p7: et al., 2019) or the value of digital information (Rojo Gimeno et al.,
+p7: 2019). A variety of theoretical frameworks are presented, including
+p7: activity theory, innovation opportunity space, the multi-level perspective on socio-technical transitions, the responsible research and innovation framework, as well as the perspective of agricultural knowledge and innovation systems, affordances, and the ontological
+p7: framework of syntactic, semantic and pragmatic capacities.
+p7: 
+p7: Two articles in this special issue make contributions to the thematic
+p7: cluster on the effects of digitalization on farmer identity, farmer skills
+p7: and farm work. In their article on the use and expansion of automatic
+p7: milking systems (AMS) in dairy farming in Norway, Vik et al.(2019)
+p7: explore how this form of smart farming technology is changing the
+p7: nature of farm work, farmer skills and farmer identity in this context.
+p7: Their analysis uncovers the broader networks and systems in which this
+p7: technology is shaped and the social aspects and political implications of
+p7: its development, and hence the performative aspects of robots. They
+p7: find that the primary motives for investing in milking robots relate to
+p7: quality of life, including a more flexible workday, reduced physical
+p7: work, as well as a desire to achieve what is regarded as the future
+p7: standard of dairy farming. The domestic political framework has not
+p7: pushed the observed structural developments, rather policy has adapted
+p7: to them. Vik et al. (2019) conclude that structural developments resulting from the introduction of robotic milking in Norwegian agriculture are a series of unplanned consequences of farm level strategies,
+p7: political adaptations, technological characteristics, and milking robot
+p7: capacities. This conclusion is echoed by the work of Lioutas et al.
+p7: (2019), who take an activity theory approach and see the farm as a
+p7: cyber-physical-social system. Based on an analysis of pertinent literature, Lioutas et al. (2019) examine how big data may affect farmers,
+p7: both as users and co-producers of big data, and how it may guide their
+p7: decision making, as well as how this affects and is affected by the wider
+p7: community and institutional setting that farmers operate within.
+p7: 
+p7: 3.1. Contributions to the thematic cluster adoption, uses and adaptation of
+p7: digital technologies
+p7: Despite many promises and cases studies about the development of
+p7: digital technologies in agriculture, there are still many uncertainties
+p7: about their actual use by farmers. Two articles of this special issue
+p7: contribute to filling this knowledge gap, using quantitative methodologies. The article by Janc et al.(2019) on internet use among Polish
+p7: farmers gives insights into some of the basic elements needed to enable
+p7: farmers to digitalize their practices. Janc et al. (2019) find that there is
+p7: still a large ‘digital divide’ in terms of access and capabilities to use the
+p7: internet. Underlying reasons that Janc et al. (2019) found include the
+p7: way in which the social fabric of Polish agriculture may have a disabling role, whereby digital technology is seen as individualistic and
+p7: seen to erode the previous feelings and institutions associated with
+p7: common knowledge acquisition, based on local ties of blood and
+p7: neighbourliness. The authors conclude that Polish farming still finds
+p7: itself at the preliminary phase of entry into smart agriculture, a situation which may also be found elsewhere and presents a challenge in the
+p7: development of a new and locally embedded digital knowledge. Hence,
+p7: beyond giving insights on technology adoption, this article also hints at
+p7: changes in farmer identity, as discussed in section 2.1 and the development of digital agricultural knowledge and innovation systems, as
+p7: discussed in section 2.4.
+p7: The article by Knierim et al.(2019) provides a better understanding
+p7: of the various profiles of farmers using digital technologies in diverse
+p7: European contexts. Based on interviews with farmers and experts in
+p7: Germany and insights from six other countries (the UK, the
+p7: Netherlands, France, Spain, Greece, and Serbia), they enrich previous
+p7: findings (Barnes et al., 2019) about the effects of farms’ socio-economic
+p7: characteristics and orientation in terms of production systems on the
+p7: adoption of precision farming technologies. An original contribution of
+p7: the article is that it assesses the perceptions of actors regarding the
+p7: impacts of such technologies on societal issues, including environmental protection. Their multi-actor approach reveals contrasting expectations. While positive expectations are widely expressed by experts
+p7: and stakeholders from the AKIS, German farmers have more reservations about the performance of precision farming in moderating farms’
+p7: externalities on the environment. This result is interpreted as a realistic
+p7: assessment of technological pros and cons, which is however not
+p7: 
+p7: 3.3. Contributions to the thematic cluster on power, ownership, privacy and
+p7: ethics in digitalizing agricultural production systems and value chains
+p7: A strength of this special issue is that it gathers together a unique set
+p7: of studies in various sectors and supply chains to illustrate how digital
+p7: technologies impact on power relationships and highlight a range of
+p7: data ownership and privacy issues related to digital technologies. Five
+p7: articles explore this issue in various contexts, across Europe, North
+p7: America and Australia. Altogether, these articles extend to new technologies the debate opened 20 years ago by Wolf and Buttel (1996),
+p7: which has resurged in recent years (see section 2.3): does digitalization
+p7: of agriculture transform supply chains or does it reinforce the position
+p7: of dominant actors and industries? Firstly, van der Burg et al. (2019)
+p7: review the literature on ethical challenges associated with smart
+p7: farming and identify three key themes: (i) data ownership and access;
+p7: (ii) distribution of power; and (iii) impacts on human life and society.
+p7: However, despite increasing attention in research, policy and practice
+p7: for ethics of smart farming/digital agriculture, they conclude that there
+p7: seems to be different yet implicit ideas regarding the purpose and
+p7: function of digital farms in society, which are not made explicit in research and societal debates.
+p7: The article by Lioutas et al. (2019), besides looking at farm level
+p7: effects (see section 3.2), also reflects on how power dynamics and institutional factors shape the use of big data, including issues surrounding data ownership and privacy and power imbalances in access
+p7: to the value derived from the use of big data. Similar issues are explored
+p7: by Jakku et al. (2019) through their case study of perceptions of big
+p7: data applications in the Australian grains industry, which combines a
+p7: multi-level perspective on transitions with social practice theory. Their
+p7: analysis demonstrates how concerns about transparency, data ownership and access and the distribution of risks and benefits are driving
+p7: social responses to smart farming.
+p7: The article by Bronson (2019) sheds light on the norms and values
+p7: embedded in digital agriculture concept, tool and artefact design and
+p7: 6
+p7: 
+p8: ===== PDF p8 =====
+p8: NJAS - Wageningen Journal of Life Sciences 90–91 (2019) 100315
+p8: 
+p8: L. Klerkx, et al.
+p8: 
+p8: how this relates to the distribution of roles and balances of power in
+p8: various North American supply chains. Bronson argues that decisions
+p8: made by scientists and designers can impact on the directions innovation take and thus influence the resultant agri-food systems. She found
+p8: that social actors working in private and public contexts to shape these
+p8: innovations hold a narrow set of values that characterise a ‘good
+p8: farmer’, ‘good farming’ and ‘good technology’ in such a way that their
+p8: data practices privilege large scale and commodity crop farmers. This
+p8: reinforces existing power structures and (im)balances. The article
+p8: concludes by suggesting, similar to Van der Burg et al. (2019), a responsible research and innovation approach. The principles of responsible research and innovation proposed by Bronson (2019) includes engaging engineers and designers, paying particular attention to
+p8: social innovations in an emerging socio-technical system, which has
+p8: had a rather technological innovation focus. Such an approach also
+p8: identifies the need for necessary legal measures to regulate control over
+p8: data and distribution of power connected to streamlined and standardized interoperable data systems.
+p8: The article by Wiseman et al. (2019) reveals a lack of transparency
+p8: and clarity around issues such as data ownership, portability, privacy,
+p8: trust and liability in the commercial relationships governing digital
+p8: agriculture. They find that these are contributing to farmers’ reluctance
+p8: to engage in the widespread sharing of their farm data. At the heart of
+p8: farmers’ concerns is the lack of trust between the farmers as data
+p8: contributors, and those third parties who collect, aggregate and share
+p8: their data. Wiseman et al. (2019) find that farmers currently feel that
+p8: they bear too much of the risk and vulnerability and argue that broader
+p8: legal and regulatory issues must not be ignored. Current complex data
+p8: licences presented to farmers are on a ‘take it or leave it’ basis. However, Wiseman et al. (2019) argue that it is essential to ensure that the
+p8: terms and conditions of data licences are understandable and transparent, in terms of who has access to the data, who derives the benefits
+p8: of data sharing as well as how privacy concerns are addressed.
+p8: The article by Regan (2019) identifies a range of risks perceived by
+p8: agricultural sector stakeholders in Ireland. These include consumer
+p8: rejection of technologies, inequitable distribution of risks and benefits
+p8: within the farming community, adverse socio-economic impacts of increased farmer-technology interactions, and ethical threats presented
+p8: by the collection and sharing of farmers’ data. Her research demonstrates how ambiguity can surround the discussion. Based on this assessment, Regan (2019) calls for a reflexive and transdisciplinary perspective to anticipate, with key governance actors, the risks of ‘Smart
+p8: Farming’ in Ireland, through a responsible innovation approach. This
+p8: call for responsible innovation approaches is also echoed by other articles within the special issue (e.g. Bronson, 2019; van der Burg et al.,
+p8: 2019), which in turn has implications for how programmes within the
+p8: meso level of AKIS (see section 2.4) organize digital agriculture innovation.
+p8: 
+p8: argue that the future development of digital technologies will reshape
+p8: production, values and understanding in agriculture. Thus, there is a
+p8: need to have spaces for reflection on how digitalization will affect innovation systems, for example on the acceptability of human-machine
+p8: interaction as machines begin to think, learn and make decisions from
+p8: their own data-driven experiences through unsupervised machine
+p8: learning. In this, the concept of DAIS can also serve as a boundary
+p8: object (Tisenkopfs et al., 2015).
+p8: The article by Ingram and Gaskell (2019) examines the organisation
+p8: of digital knowledge systems and the process of digital co-design, and
+p8: reflects on how languages and ontologies matter in terms of accessibility and use of search engines. The article asks the question: ‘How
+p8: effective is the process of co-constructing an ontology with experts,
+p8: practitioners and other stakeholders in enabling the search for useful
+p8: and meaningful knowledge?’ Their analysis shows how involving users
+p8: in the design of the user-centred ontology moves the search engine from
+p8: an information processing synaptic capacity to a semantic capacity
+p8: (beyond current web semantic abilities), where common meaning
+p8: concerning specific agricultural domains can be represented and
+p8: shared. It proposes that the remaining interpretative differences can be
+p8: overcome by building pragmatic capacity and managing knowledge at a
+p8: pragmatic boundary through further multiple iterations with users.
+p8: Relf-Eckstein et al. (2019) apply the Innovation Opportunity Space
+p8: framework to map in detail the innovation pathway taken by an agricultural equipment innovation within the Canadian broadacre farming
+p8: system. Their case study details the development of an autonomous
+p8: farm equipment innovation named DOT™ by an agriculture equipment
+p8: manufacturing firm based in Saskatchewan, Canada. The article explores three main questions: (i) How are smart farming innovations
+p8: enabled or limited by public policy and governance; (ii) How might
+p8: smart farming address problems at the farm level, while also reducing
+p8: environmental impacts of crop production; and (iii) What are the potential risks associated with smart farming innovations? Their case
+p8: study reveals some of the many opportunities and challenges that are
+p8: involved in the smart farming innovation space. For instance, opportunities and benefits include reducing farm input costs (equipment,
+p8: fuel, labour) and potential improvements to farmer health, welfare and
+p8: safety and improved soil health. Numerous challenges remain though,
+p8: including limited regulatory frameworks, both in relation to autonomous vehicles as well as the ownership, security and third-party use of
+p8: agricultural data and control of the product life cycle of agriculture
+p8: equipment. They conclude by observing the need for a reflexive, systems-level approach to the future of smart farming.
+p8: Taking a meso-level perspective, Rijswijk et al. (2019) look at how
+p8: agricultural knowledge providers (e.g. research organizations and advisors) in New Zealand perceive and respond to digital agriculture and
+p8: digitalization as a whole. Using the concept of organizational identity,
+p8: Rijswijk et al. (2019) find digitalization actions in response to digital
+p8: agriculture were often ad-hoc, starting with adapting capabilities,
+p8: practices and services as their clients and partners require (i.e. focused
+p8: on tangible organizational identity). This contrasts with a more strategic approach, which would involve fundamentally changing organizational values (intangible identity), allowing for more flexibility of
+p8: roles and processes and changing business models in order to deal with
+p8: uncertainty. Hence, Rijswijk et al. (2019) conclude that knowledge
+p8: providers in New Zealand are at early stages of what has been dubbed
+p8: ‘digi-grasping’ (Dufva and Dufva, 2019). Echoing earlier findings (e.g.
+p8: Shepherd et al., 2018), they recommend that AKIS should better support the development of a digitalization strategy for agricultural
+p8: knowledge providers. This improved approach would involve anticipating possible futures and reflecting on the consequences of these for
+p8: value propositions, business models and organisational identities of
+p8: agricultural knowledge providers. This again resonates with calls for
+p8: the application of responsible innovation principles, through developing the reflexivity of AKIS actors about the consequences of digitalization of innovation processes.
+p8: 
+p8: 3.4. Contributions to the thematic cluster on digitalization and agricultural
+p8: knowledge and innovation systems
+p8: Another major contribution of this special issue is that it provides a
+p8: better conceptual understanding of the digitalization of agricultural
+p8: knowledge and innovation systems, in terms of epistemological, ontological and organisational changes and challenges. Here we introduce
+p8: the six articles in this thematic cluster, following the distinction between macro, meso, and micro levels in AKIS as outlined in section 2.4.
+p8: At a macro level, Fielke et al. (2019) propose the concept of Digital
+p8: Agricultural Innovation Systems (DAIS) to explicitly consider the element of digital innovation within innovation systems. They discuss how
+p8: this may alter the way innovation is supported by offering new affordances for organizing innovation, both as a generative force and goal of
+p8: innovation, and as a transformative force (Nambisan et al., 2019). They
+p8: position the concept to support the reflexivity of actors who are developing digital technologies for farmers through R&D activities. They
+p8: 7
+p8: 
+p9: ===== PDF p9 =====
+p9: NJAS - Wageningen Journal of Life Sciences 90–91 (2019) 100315
+p9: 
+p9: L. Klerkx, et al.
+p9: 
+p9: Looking both at meso-level and micro-level interactions in AKIS,
+p9: Ayre et al. (2019) and Eastwood et al. (2019) address more specifically
+p9: the consequences of digitalization for one key actor of Agricultural
+p9: Knowledge and Innovation Systems: agricultural advisory services.
+p9: Following the metaphor introduced to agricultural advisory services by
+p9: Labarthe (Labarthe, 2009; Prager et al., 2016), Both Ayre et al. (2019)
+p9: and Eastwood et al. (2019) show how digital technologies can impact
+p9: on both the front-office activities (new interfaces between farmers and
+p9: advisors) and the back-office activities (use of ICTs in R&D). Eastwood
+p9: et al. (2019) find that, in relation to front-office activities, advisory
+p9: capabilities evolve to include skills related to determining the value
+p9: propositions of new technologies. This results in new skills for farmers
+p9: and advisors in terms of linking data to better decision-making on farm.
+p9: In other words, the advisor becomes a sense-maker of digital data. Backoffice advisory roles may also change, moving from information gathering and implementation of field experiments to remote data computation and interpretation.
+p9: The article by Ayre et al. (2019) demonstrates that creating and
+p9: adapting to these new advisory roles is not easy. Digital innovation
+p9: presents challenges for both farmers and advisors, due to the new relationships, skills, arrangements, techniques and devices required to
+p9: realise value for farm production and profitability from digital tools and
+p9: services. Ayre et al. (2019) analyse how a co-design process supported
+p9: farm advisers to adapt their routine advisory practices and identify the
+p9: value proposition of digital farming tools and services for their and
+p9: their clients’ businesses. This co-design process supported an adaptation
+p9: of advisory services in both their front-office and back-office dimensions. This process involves finding ways to harness and mobilise diverse skills, knowledge, materials and representations for translating
+p9: digital data, digital infrastructure and digital capacities into better decisions for farm management. Ayre et al. (2019) use the term ‘digiware’
+p9: to capture these unique practices of digital innovation. For instance,
+p9: ‘digiware’ includes demonstrating digital data quality and digital data
+p9: compatibility as well as managing outputs of digital data manipulation
+p9: and analysis such as yield maps. ‘Digiware’ also involves: implementing
+p9: interpretative frameworks and digital data infrastructures to combine
+p9: disparate digital datasets (i.e. spatial and temporal) for integrated
+p9: analyses; negotiating new written agreements to enshrine digital data
+p9: ownership, controlling and distributing benefits from the use of digital
+p9: data; and, capturing and curating satellite and aerial (digital) imagery
+p9: and formats (i.e. Global Positioning Systems) of farm attributes such as
+p9: weeds and soil.
+p9: 
+p9: acquiring more precise information may enhance the value of information in their specific circumstances.
+p9: Phillips et al. (2019) contribute to the literature on what digital
+p9: agriculture means in terms of multinational agribusiness firms and
+p9: value chain management, by exploring the range of business models
+p9: that are emerging in Western Canadian agriculture. Using a typology
+p9: that contrasts top-down vs. bottom-up innovation and closed vs. open
+p9: platforms, they identify four potential business models: (i) the corporate model; (ii) strategic networks; (iii) primordial systems; and (iv)
+p9: perfect competition or the hacking universe. They find that the first topdown, corporate model is not widespread, despite being adopted by
+p9: multinationals such as John Deere, with vertical coordination and an
+p9: integrated business model. Also, they did not find what they call ‘networked activity’ in Canada – open standards systems. They did however
+p9: find substantial evidence of local investment, development, adaptation
+p9: and adoption of bottom-up efforts, both through entrepreneurial startup companies and through platform technologies (in the style of Uber
+p9: and AirBnB), which for example connect buyers and sellers of produce
+p9: then transact independently of the service. Based on their identification
+p9: of these business models, they also point at issues requiring policy attention, such as ownership and control of data, but also identify risks
+p9: such as cyberattacks, which may especially affect business models
+p9: based on concentrated structures.
+p9: 4. Future outlook: emerging and new research themes and
+p9: questions
+p9: In this section we propose a series of topics for future research that
+p9: emerge across the five thematic clusters identified in section 2 (with
+p9: often multiple cross-relationships). We also offer a wider reflection and
+p9: present four potential (new) thematic areas of work, which form an
+p9: agenda for future social science research on socio-economic and ethical
+p9: aspects of digitalization in agriculture. For each thematic cluster, we
+p9: suggest possible research questions to provide inspiration and guide
+p9: future studies on these topics, but we realize there may be several other
+p9: questions.
+p9: 4.1. A research agenda to advance the identified thematic clusters
+p9: 4.1.1. Emerging topics and questions in the thematic cluster of adoption,
+p9: uses and adaptation of digital technologies
+p9: The special issue articles in the thematic cluster of adoption, uses
+p9: and adaptation of digital technologies (Janc et al., 2019; Knierim et al.,
+p9: 2019) urge us to look deeper into the role of the diversity of farm types,
+p9: farming styles, and producer characteristics, in terms of adoption and
+p9: adaptation of digital agriculture technologies. This is also related to the
+p9: thematic cluster on power, ownership, privacy and ethics in digitalizing
+p9: agricultural production systems and value chains and would be needed
+p9: to better assess distribution effects. Also building on earlier studies
+p9: (Eastwood et al., 2017b; Higgins et al., 2017; Schewe and Stuart, 2015),
+p9: an area that could be further explored would deal with adaptation and
+p9: learning dynamics after adoption. Furthermore, it could study what coevolutionary processes are triggered between digital agricultural technologies and the context they are embedded in (the farm, the supply
+p9: chain, the knowledge system, the policy environment, for example). In
+p9: relation to the thematic cluster of digitalizing agricultural knowledge
+p9: and innovation systems, this could also assess what type of service
+p9: providers assist in what phase and what their contribution is (following
+p9: Eastwood et al., 2017b). Possible sets of future research questions include:
+p9: 
+p9: 3.5. Contributions to the thematic cluster on economics and management of
+p9: digitalized agricultural production systems and value chains
+p9: There are two articles in the thematic cluster on the economics and
+p9: management of digitalised agricultural production systems and value
+p9: chains. The article by Rojo Gimeno et al. (2019) deals with the assessment of the value of information for precision livestock farming and
+p9: thus shares some common themes with the articles by Ayre et al. (2019)
+p9: and Eastwood et al. (2019) presented above. Rojo Gimeno et al. (2019)
+p9: provide a framework to critically address a key question: does more
+p9: precise information derived from using digital technologies result in
+p9: improved economic value? The framework proposed in this study
+p9: identifies the different steps that occur from data collection until a
+p9: decision is taken and effective action yields outcomes with impact on
+p9: various criteria. The framework outlines the factors that influence these
+p9: different steps. The originality of the article is that it shows how the
+p9: value of information can be assessed using economic measures but also
+p9: expressed in terms of environmental performance, animal welfare and
+p9: health, and social well-being of the decision maker. This study also
+p9: highlights that there is no standard value of information: it remains
+p9: highly farm specific. As a result, advisory services might still have a key
+p9: role to play. New business models could emerge, where advisors’ main
+p9: contribution would be to help farmers to interpret whether and how
+p9: 
+p9: - Who are the beneficiaries and losers following the adoption of digital agriculture technologies in agriculture, and why? How are the
+p9: benefits and risks distributed among different actors in the agricultural sector?
+p9: - What are the effects of farming scale on the uptake and application
+p9: 8
+p9: 
+p10: ===== PDF p10 =====
+p10: NJAS - Wageningen Journal of Life Sciences 90–91 (2019) 100315
+p10: 
+p10: L. Klerkx, et al.
+p10: 
+p10: of digital agriculture technologies? Reciprocally, is digitalization
+p10: one of the drivers of farm enlargement and capital concentration in
+p10: agriculture, allowing for further standardisation and remote monitoring of farm practices? What are the relationships with broader
+p10: value chains and food systems?
+p10: - How does digital agriculture affect the process of farm innovation,
+p10: in terms of the feedback it provides, and the learning and experimentation processes it triggers? What are the implications for
+p10: farmers’ learning and experiential knowledge production following
+p10: wide scale adoption of digital agriculture technologies?
+p10: - How do human and animal systems respond to digital agriculture
+p10: artefacts such a sensors and drones and how do they co-evolve?
+p10: 
+p10: human and non-human actors on farms?
+p10: - How is farm work affected by digitalization in terms of farmer skills,
+p10: in terms of quality and joy? What deskilling and reskilling processes
+p10: are triggered? What is the balance between reliance on digital
+p10: knowledge, and on experiential knowledge and intuition? What is
+p10: the extent of trust of farmers in information generated by machines?
+p10: - What are the implications of digitalization for farm succession, how
+p10: does it affect choices of coming generations of farmers and succession parameters such as investment and future perspectives?
+p10: - How does digitalization affect male and female farmers in different
+p10: ways? How does it affect gender relationships on farms and in rural
+p10: communities?
+p10: 
+p10: To explore these questions, well-known theories and models for
+p10: assessing individual adoption behaviour, such as diffusion and adoption
+p10: theory (Rogers, 1995) or behavioural models (Mills et al., 2017), could
+p10: be used. Adoption and adaptation processes could also be explored with
+p10: approaches looking at the broader ‘assemblages’ of both human and
+p10: non-human actors involved in farm performance and change (Higgins
+p10: et al., 2017) as well as the support networks and social capital affecting
+p10: adoption and adaptation of digital technologies (Cofré-Bravo et al.,
+p10: 2019; Oreszczyn et al., 2010).
+p10: 
+p10: Topics such as farmer identity and farm work are often investigated
+p10: by qualitative methods, consisting of interviews and participant observation. The new realities of digital agriculture and the abundance of
+p10: data they afford enable web and mobile analytics, visualization of large
+p10: data sets, machine learning, sentiment analysis and opinion mining,
+p10: computer-assisted content analysis, natural language processing, automated data aggregation and mining, and large social media networks
+p10: (Mills, 2018). These new data sources and methods could offer possibilities for doing new sorts of ethnographies or technographies (Jansen
+p10: and Vellema, 2011), such as ‘netnography’ (Kozinets, 2010). However,
+p10: such analysis is obviously subject to accessibility and personal data
+p10: issues, and similar ethical concerns related to power, privacy and data
+p10: ownership as those noted by works described under section 2.3, and
+p10: would require dedicated research ethics (Glenna et al., 2019).
+p10: 
+p10: 4.1.2. Emerging topics and questions in the thematic cluster of farmer
+p10: identity, farmer skills, and farm work
+p10: Considering the thematic cluster on the effects of digitalization on
+p10: farmer identity, farmer skills, and farm work, the articles in this special
+p10: issue by Vik et al. (2019) and Lioutas et al. (2019) raise several questions for future empirical analysis. Their articles investigate how big
+p10: data may not only facilitate the transformation of the farm, but also
+p10: mediate within communities of farmers, between farmers and communities, and between communities and farms, and prompt the development of new rules, which in turn may lead to a reorientation of the
+p10: division of labour in the agri-food system. Hence, digital agriculture
+p10: could be more deeply analysed as one component of the major structural changes facing the distribution of labour and capital in agriculture. This relates to structural changes both within farms (increase in
+p10: farm size, in the share of employees in farm labour, etc.), and between
+p10: farms (joint corporate farming, etc.), or between farms and other actors
+p10: of the supply chain, which could build on and advance earlier critical
+p10: analysis mentioned in section 2.2 (e.g. Carolan, 2017b, 2019; Rotz
+p10: et al., 2019a). In line with questions on how diversity impacts digital
+p10: agriculture technology adoption, Lioutas et al. (2019) suggest this may
+p10: play out differently for different types of farms (i.e. horticulture, arable
+p10: farms, dairy farms) as they may have different activity systems, and this
+p10: would require further research. Other relevant questions in this thematic cluster may include:
+p10: 
+p10: 4.1.3. Emerging topics and questions in the thematic cluster of power,
+p10: ownership, privacy and ethics in agricultural production systems and value
+p10: chains
+p10: The articles from the special issue connected to the thematic cluster
+p10: of power, ownership, privacy and ethics in agricultural production
+p10: systems and value chains clearly point out the need for reflection on
+p10: power, values and ethics. For example, on the basis of their extensive
+p10: review, Van der Burg et al. (2019) raise four important areas of future
+p10: research: 1) investigating the societal role of farms, thus broadening the
+p10: imagination of stakeholders about the possible other goals that smart
+p10: farming could serve, and enhancing their reflection about their relative
+p10: value; 2) reflection on the epistemological choices that are made in the
+p10: selection of data, the ways in which meaningful connections are made
+p10: between them and how they are interpreted (echoing suggestions by
+p10: Bronson, 2019); 3) understanding the preconditions for trust between
+p10: stakeholders who have a role in smart farming and who engage in a
+p10: relationship together when they become members in a data sharing
+p10: network (an issue also raised by Jakku et al., 2019; Wiseman et al.,
+p10: 2019); and 4) scrutiny of codes of conduct, as it is unclear how current
+p10: regulation could satisfactorily combine the private and societal goals
+p10: that smart farming is intended to serve. Regan (2019) adds to this the
+p10: importance of looking at issues such as perceived uncertainty and risk.
+p10: Most of the authors in this thematic cluster point to the need for responsible research and innovation. Based on the insights from articles
+p10: in this special issue, as well as a wider reflection by the authors of this
+p10: article, future research could explore topics such as the role of values in
+p10: digital agriculture design, the organisation and governance of data and
+p10: the application of responsible innovation principles. For instance, examples of specific questions could include:
+p10: 
+p10: - What is the performativity of the concepts of Smart Farming, Digital
+p10: Agriculture and Agriculture 4.0, for example in terms of implied
+p10: dichotomies of ‘Smart Farming’ versus ‘Dumb Farming’, ‘Digital
+p10: Agriculture’ versus ‘Analogue Agriculture’, and ‘Farmer 4.0’ versus
+p10: ‘Farmer 3.0’?
+p10: - How do interactions between digital farmer worlds and analogue
+p10: farmer worlds lead to development of new farmer identities and
+p10: farming style types, e.g. ‘youtubers’, ‘cyborg farmers’, ‘geek
+p10: farmers’, ‘joystick farmers’ or ‘drone farmers’?
+p10: - What is the influence of social media on farmer identity? How do
+p10: farmers perform identity work through social media? How does
+p10: social media affect their autonomy, in view of public scrutiny and
+p10: policy and supply chain surveillance? How does it change farmers’
+p10: communities and the role of leaders within these communities?
+p10: - What is the effect of interactions between digital technologies,
+p10: plants and animals on farm work? How do plants and animals become ‘digital agents’ and how do they prompt human responses?
+p10: What are the affordances of digital technologies towards several
+p10: 
+p10: - How do the values of different stakeholders in the digital agriculture
+p10: design processes differ?
+p10: - What are the broader societal or public interests that digital agriculture should fulfil, and what are potential trade-offs with private
+p10: interests? The issue of digitalization may be integrated into the
+p10: current debates over the effects of new institutional arrangements,
+p10: such as the Public-Private-Partnerships (PPP), on the integration of
+p10: societal issues and empowerment or further privatisation of public
+p10: 9
+p10: 
+p11: ===== PDF p11 =====
+p11: NJAS - Wageningen Journal of Life Sciences 90–91 (2019) 100315
+p11: 
+p11: L. Klerkx, et al.
+p11: 
+p11: goods (Wettenhall, 2003; Sclar, 2015).
+p11: - What sort of governance responses emerge, for example in relation
+p11: to surveillance through digital technologies?
+p11: - What are the forms of resistance within or against digitalization?
+p11: Furthering earlier work by Carolan (2018c), how do novel grassroots and corporate organisational responses emerge around Big
+p11: Data and the Internet of Things, such as Right to Repair, Farm Hack
+p11: and Data Cooperatives, and how do they function? How localised or
+p11: global are such grassroots and corporate organisational arrangements and how do they influence decision making in value chains?
+p11: - How do different policy or governance models either hinder or enable the development of trust between actors? How do digital
+p11: technologies increase or decrease power and information asymmetries?
+p11: - How can principles of responsible innovation help different actors
+p11: deal with the ‘unknowns’ and ‘unseens’ related to digital agriculture? What are the uncertainties and risks perceived by different
+p11: actors? How are these contemplated in actual RRI processes? What
+p11: are considered the ‘digital game changers’ (following Brunori et al.,
+p11: 2019)?
+p11: 
+p11: for experimenting and assessing the potential of new technologies
+p11: for farmers? Can virtual models or digital twins, and Big Data replace field experimentation?
+p11: - How does digitalization affect the sector specificity of AKIS? How is
+p11: it transformed by and integrated in the development of more generic
+p11: technologies, ranging from social media through to block chains?
+p11: - In relation to new modes of governance, including interactive digital
+p11: innovation, what new forms of digital learning and innovation
+p11: spaces emerge (e.g. public-private partnerships through Digital
+p11: Innovation Hubs, Digital Living Labs, Data Cooperatives, Hacker
+p11: Spaces and open source innovation, rural FabLabs and
+p11: Makerspaces)? What goals do they have, what methodologies do
+p11: they use, and what is their effect on innovation processes? How do
+p11: citizen science-based and social network-based exchanges of data
+p11: and information shape farm innovation?
+p11: - In relation to digital agriculture adoption and adaptation, how are
+p11: new roles, functions, and identities of agricultural researchers and
+p11: advisors shaped? What roles do they take in (big) data gathering,
+p11: aggregation, curation, sensemaking, and application? How are
+p11: processes of analogue and digital unlearning/deskilling – learning/
+p11: reskilling managed by advisory services? What new advisory and
+p11: research organizational structures and business models emerge as a
+p11: result and how does this affect advisor and research capabilities and
+p11: training? What autonomous innovation forces do machines exercise?
+p11: 
+p11: In terms of research approaches and theories, following the earlier
+p11: work by scholars in the fields of rural sociology and science and technology studies, discussed in section 2.3, there is ample scope here for
+p11: political economy and political ecology approaches, as well as practice
+p11: theory and social movement theory, to unravel the ‘digital food regimes’ (as per the term introduced by Burch and Lawrence, 2009;
+p11: McMichael, 2005). Feminist and post-structuralist Foucauldian theory
+p11: and Latourian actor-network theory can also contribute to identifying
+p11: power relations. Critical discourse studies could also help with unravelling the values and tacit assumptions of different stakeholders and
+p11: how these are negotiated in interaction. The emerging field of digital
+p11: sociology (Lupton, 2014) brings together a variety of analytical lenses
+p11: from contemporary social and cultural theory, which can help investigate the kinds of assemblages that are configured through digital
+p11: technology use and encourage reflection on the implications and consequences of such use, including social dynamics relating to the increasing pervasiveness of digital surveillance in everyday life.
+p11: 
+p11: In order to empirically research digital AKIS, existing frameworks
+p11: such as functional-structural innovation systems analysis could be used
+p11: to map digital AKIS within countries, but also across borders (Turner
+p11: et al., 2016; Wieczorek and Hekkert, 2012). Certain technologies have
+p11: now been developed for long enough to trace back their technological
+p11: innovation systems and provide historical insights on how they impacted agricultural R&D (in line with Eastwood et al., 2017b). Methods
+p11: for researching online activity could also be used to map information
+p11: exchange and learning dynamics, as well as other data science methods
+p11: mentioned already above. Following Nambisan et al. (2019), this could
+p11: enable a different sort of social science capable of better grasping the
+p11: potentially different innovation dynamics afforded by digital agriculture.
+p11: 
+p11: 4.1.4. Emerging topics and questions in the thematic cluster of digital
+p11: knowledge and innovation systems
+p11: Regarding the thematic cluster of digital knowledge and innovation
+p11: systems, several articles in the special issue (Ayre et al., 2019; Fielke
+p11: et al., 2019 and Rijswijk et al., 2019) introduce new and perhaps tentative concepts to better understand digitalizing AKIS, such as ‘digiware’ (Ayre et al., 2019), ‘Digital Agricultural Innovation Systems’
+p11: (Fielke et al., 2019) and ‘digi-grasping’ (Dufva and Dufva, 2019;
+p11: Rijswijk et al., 2019. Further developing these concepts will be a major
+p11: task for future conceptual and empirical work. Future work should look
+p11: at both macro, meso and micro levels in AKIS, and questions may include:
+p11: 
+p11: 4.1.5. Emerging topics and questions in the thematic cluster of economics
+p11: and management of digitalized agricultural production systems and value
+p11: chains
+p11: In terms of the last thematic cluster identified, economics and
+p11: management of digitalized agricultural production systems and value
+p11: chains, the article in this special issue by Phillips et al. (2019) has made
+p11: evident that we need more systematic mapping of emerging business
+p11: models, to help see how local or global these are, and identify what
+p11: advantages and risks come with each model. Furthermore, following
+p11: the review by Rojo Gimeno et al. (2019), we need new sets of questions
+p11: to assess:
+p11: 
+p11: - In view of ideas coined around ‘agriculture 4.0’, which encompasses
+p11: several other technologies in connection with digital technologies
+p11: (e.g. nanotechnologies, gene editing, ‘omics’, synthetic foods), and
+p11: what that implies for organizing cross-sectoral innovation (Pigford
+p11: et al., 2018; Rose and Chilvers, 2018), how do traditional and nontraditional players (e.g. silicon valley style tech companies) in the
+p11: agri-food sectors collaborate? What is the role of new AKIS players
+p11: (e.g. tech firms) on local and global innovation dynamics? What
+p11: does this mean for the inclusion of different sorts of knowledges in
+p11: agri-food innovation?
+p11: - What models of future agricultural production (e.g. agro-ecology,
+p11: sustainable intensification, circular agriculture, vertical agriculture)
+p11: are supported by digital AKIS and what models are not? How does
+p11: digitalization change the functioning of agricultural R&D, its routine
+p11: 
+p11: - What are some of the emerging models for value-adding and brokering of data and what opportunities do these create for different
+p11: actors?
+p11: - What are the effects on distribution or labour and capital in agriculture, both within farms (e.g. increase in farm size, in the share of
+p11: employees in farm labour, etc.), between farms (joint corporate
+p11: farming, etc.) or between farms and other actors of the supply
+p11: chain?
+p11: - How does digitalization affect interactions between value chain
+p11: players (e.g. input suppliers, intermediaries, traders, retailers) in
+p11: terms of contracts, trust and transaction costs, through for instance
+p11: implementation of platform technologies, Internet of Things and
+p11: Artifical Intelligence?
+p11: 10
+p11: 
+p12: ===== PDF p12 =====
+p12: NJAS - Wageningen Journal of Life Sciences 90–91 (2019) 100315
+p12: 
+p12: L. Klerkx, et al.
+p12: 
+p12: Economics and management sciences can make many analytical
+p12: contributions to policy, farm management, supply chain, consumer
+p12: demand and sustainability issues (Coble et al., 2018), using the variety
+p12: of methods they employ. Approaches from economics and marketing of
+p12: innovation (Desmarchelier et al., 2013) and production organisation
+p12: specific to services (and more precisely to Knowledge Intensive Business
+p12: Services - Lusch et al., 2007) might usefully be applied to agriculture (as
+p12: done earlier by Klerkx and Proctor, 2013)). This could involve applying
+p12: the case studies approach to new business models, to understand how
+p12: actors create value out of agricultural data. Another useful avenue of
+p12: enquiry would be to develop more quantitative approaches in this
+p12: context, which have proven their value in other sectors, such as statistical analysis of systematic surveys on firm innovation (Cainelli et al.,
+p12: 2004).
+p12: 
+p12: ethical consequences of hybrid entities combining digital farming
+p12: technologies and natural ecosystem elements, crossing the ontological binarism of naturalness and artificiality?
+p12: 4.2.2. Digitally enabled agricultural transition pathways
+p12: While digital technologies have become pervasive, their role in
+p12: transitions towards sustainability remain understudied. Digital agricultural technologies have often been suggested as potentially contributing to realizing more sustainable practices (El Bilali and Allahyari,
+p12: 2018a), but have hardly been studied as part of transition dynamics.
+p12: Following Köhler et al. (2019), we think that digitalization as a transformative force needs much more attention. Also, so far, the literature
+p12: does not often focus on how digital agriculture links to diverse future
+p12: models of agriculture, which tend to co-exist (Gaitán-Cremaschi et al.,
+p12: 2019; Pigford et al., 2018; Plumecocq et al., 2018). Most authors doing
+p12: critical analysis see digital agriculture as reinforcing neoliberal industrialized agricultural production systems and food systems (e.g.
+p12: Bronson and Knezevic, 2016, 2019; Carolan, 2017b, 2018a,c, 2019a).
+p12: However, some authors consider it a possible way to enhance agroecological models (Bellon-Maurel and Huyghe, 2017; Dumont et al.,
+p12: 2018; Leveau et al., 2019; Van Hulst et al., 2020). Empirical questions
+p12: include:
+p12: 
+p12: 4.2. A research agenda in potential future clusters of research
+p12: We have outlined, following the established and emerging thematic
+p12: clusters of research, several questions for future research. However,
+p12: there seems to be areas that are underdeveloped and could form new
+p12: thematic clusters of social science research on digitalization in agriculture.
+p12: 4.2.1. Digital agriculture social systems conceptualizations: towards cyberphysical-socio-ecological systems?
+p12: Whereas some authors reflect on the need for inclusion of social
+p12: systems in conceptualizations of digital agriculture, such as cyber
+p12: physical systems (Wolfert et al., 2017), or the ‘socio-cyber-physical
+p12: systems’ that Lioutas et al. (2019) refer to in their article for the special
+p12: issue, this seems an underdeveloped area. As digital agriculture enables
+p12: multiple new material, spatial and temporal flows, this area could
+p12: benefit from conceptual reflection and empirical studies. It could draw
+p12: on bodies of work looking at socio-technical systems (Bijker, 1995), or
+p12: as mentioned earlier use assemblage theory, as Carolan and Higgins and
+p12: colleagues have already applied or suggested (Carolan, 2017a; Higgins
+p12: et al., 2017), or activity systems theory (Lioutas et al., 2019). Other
+p12: related concepts that could be useful include ‘socio-technological-ecological systems’ (McPhearson et al., 2016), or connecting digital
+p12: transformation with ideas on ‘innovation ecosystems’ (Pigford et al.,
+p12: 2018) or ‘nature based innovation systems’ (Van der Jagt et al., 2019).
+p12: Another relevant concept could be ‘telecoupling’ between geographically distant but nonetheless connected human and ecological
+p12: worlds (Hull and Liu, 2018; Liu et al., 2013), or what has been called a
+p12: ‘sociology of flows’ (Oosterveer, 2015). Empirical but also philosophical
+p12: questions could include:
+p12: 
+p12: - What are the roles of digital technology as a change agent? How
+p12: does it enable actors in the agri-food sector to foster change? How
+p12: does it support alternative ‘sustainable niches’, how does it disturb
+p12: or reinforce incumbent ‘food regimes’?
+p12: - How do digital technologies relate to different paradigms in agriculture that coexist or compete, such as organic farming, agroecology, bio-economy, regenerative agriculture, urban agriculture,
+p12: vertical agriculture?
+p12: 4.2.3. Digital agricultural policy making
+p12: Some research has been done with the intention to inform agricultural policies (Jouanjean, 2019; Soma et al., 2019; World Bank,
+p12: 2017; World Bank, 2019; EU SCAR AKIS, 2019), and is the focus of
+p12: many reflections and recommendations in earlier work (Lele and
+p12: Goswami, 2017; Bronson, 2018; Bronson and Knezevic, 2019;
+p12: Carbonell, 2016;). However, there are still limited accounts of policy
+p12: and law-making processes, for example in relation to data ownership
+p12: regulations, with some exceptions (Sanderson et al., 2018; Trendov
+p12: et al., 2019). This is an area that could receive more attention, for example from the disciplines of political science and law. Here empirical
+p12: questions could include:
+p12: - How does digital agriculture feed data into real-time policy making?
+p12: What distributive effects does such data and algorithm-informed
+p12: agricultural policy have?
+p12: - How is the notion of segmentation of target audiences of policies
+p12: affected by digitalization (small vs. big farms, young farmers,
+p12: gender issues, etc.)? How do policy makers respond to counteract
+p12: negative impacts of digital agriculture, such as concentration of
+p12: power and risk of cyber-attacks on the food system?
+p12: - How do agricultural public policy makers and politicians operate in
+p12: political arenas with large information technology companies and
+p12: agri-tech firms? How does digital agriculture relate to the financialization and corporatization of agriculture, and what policy
+p12: responses can be witnessed to counteract potential negative effects?
+p12: - What policy discourses around digital agriculture emerge, and how
+p12: are they used in food policy and innovation policy debates?
+p12: - How is the nature of policy instruments itself framed or restricted by
+p12: technologies? For instance, is there a risk that farmers’ subsidies are
+p12: restricted to support practices that can be monitored using remote
+p12: methods (satellites images, censors, etc.), to the detriment of more
+p12: systemic practices?
+p12: 
+p12: - What kinds of new socio-cyber-physical connections are made
+p12: through digital agriculture and smart value chains and food systems,
+p12: and what kind of feedback mechanisms do they engender? How do
+p12: new modes of information exchange between farmers and their
+p12: environment influence structural change, for example, in terms of
+p12: how fields are set up and agricultural landscapes are shaped?
+p12: - How do digital agricultural systems create new links between humans and the farming environment, and how does this feed back
+p12: into human systems (motorial, cognitive). For example, what is the
+p12: effect of new spatial dimensions provided by drones and augmented
+p12: reality, new tactile and motorial dimensions provided by automation/robots, and what cognitive dimensions are triggered by artificial intelligence?
+p12: - How do digital twins foster learning and experimentation with new
+p12: sorts of human- technology-natural environment interactions?
+p12: - What are the limits of digital technologies in terms of human values
+p12: and willingness to integrated with machines, following concepts
+p12: such as the ‘quantified self’ and ‘digitally enhanced humans’? Also,
+p12: following Holy-Luczaj and Blok (2019), what are the moral and
+p12: 11
+p12: 
+p13: ===== PDF p13 =====
+p13: NJAS - Wageningen Journal of Life Sciences 90–91 (2019) 100315
+p13: 
+p13: L. Klerkx, et al.
+p13: 
+p13: 4.2.4. The global geography of digital agriculture development: social
+p13: dynamics related to digital agriculture in developing and emerging countries
+p13: Digital agriculture is also heavily promoted in the global south, and
+p13: multiple studies have documented experiences and lessons so far, in
+p13: relation to market information systems and advisory provisioning
+p13: through mobile phone apps for example, as well as agricultural citizen
+p13: science (Aker, 2011; Barreto and Amaral, 2018; Baumüller, 2016, 2017;
+p13: Lele and Goswami, 2017; Cieslik et al., 2018; Ezeomah and Duncombe,
+p13: 2019; Munthali et al., 2018; World Bank, 2017; Trendov et al., 2019;
+p13: Jouanjean, 2019). However, critical social science studies seem to be
+p13: empirically biased towards the Global North (North America, Europe)
+p13: and developed countries in the Global South (Australia, New Zealand).
+p13: It has therefore been suggested that a critical approach towards the
+p13: pervasive application of digital technologies in developing and emerging country agriculture is much needed (Cieslik et al., 2018; Mann,
+p13: 2018; Sulaiman V. et al., 2012). This is because digital agricultural
+p13: technology is not context neutral (Eastwood et al., 2017b), but needs to
+p13: be unpacked, situated, reconfigured, and supported by a local, contextsensitive support infrastructure (Glover et al., 2019, 2017; Marin et al.,
+p13: 2015). As agriculture is a sector where both the organisation of production, the innovation dynamics and policy have been often developed
+p13: within national trajectories, but also have global dimensions through
+p13: interconnected value chains, it is critical to assess the development of
+p13: digital agriculture around the globe through the lenses provided by the
+p13: different thematic clusters (established, emerging, and potential). This
+p13: could help answering questions such as:
+p13: 
+p13: systems conceptualizations; 2) digital agriculture policy processes; 3)
+p13: digitally enabled agricultural transition pathways; and 4) global geography of digital agriculture development.
+p13: While we have shown the diversity of social science perspectives
+p13: employed so far, and their complementarity, we believe there is more
+p13: scope for interdisciplinary as well as transdisciplinary work.
+p13: Interdisciplinarity as well as transdisciplinarity can help enrich our
+p13: understanding of the specific institutional contexts and stakeholder
+p13: dynamics in which digital innovations are developed and what they
+p13: might impact (Taebi et al., 2014). There is also scope for methodological innovation, moving from an analogue social science to digital
+p13: social science or social data science, because as Roth et al (2019) argue
+p13: quite strongly, computer illiterate social scientists produce analogue
+p13: theories of digital societies.
+p13: The diversity of new questions presented in this article shows that
+p13: there are many possible lines of enquiry across and between different
+p13: social science and natural and technical science disciplines. As digital
+p13: agriculture increasingly moves beyond prototype and hype stages, there
+p13: will be ample opportunity to empirically address these questions and
+p13: identify many others. In doing so, social science research in conjunction
+p13: with natural or technical sciences can help to guide the development of
+p13: digital agriculture in ways that consider and respond to social dynamics, thus trying to enhance the benefits and mitigate the potential
+p13: negative consequences of these emerging technologies.
+p13: Conflict of interest
+p13: 
+p13: - How do digital agricultural technologies travel and how are they
+p13: translated to different contexts? What is the role of national digital
+p13: agriculture technological innovation systems in relation to global
+p13: digital agriculture technological innovation systems in processes of
+p13: technology generation and diffusion, and adoption and adaptation?
+p13: - What is the role of global technology providers, local technology
+p13: firms and public-private partnerships? What types of frugal digital
+p13: innovations emerge? What is the role of upcoming nations, such as
+p13: China, India, Brazil and Chile, in terms of digital agricultural technology, and how does this influence digital agriculture technology
+p13: markets?
+p13: - What is the role of donor discourse in digitalization of agriculture?
+p13: How does this discourse include or exclude local values towards
+p13: agriculture?
+p13: - How do ethical values regarding digital agriculture (e.g. data ownership, privacy, farmer and animal autonomy) come to expression in
+p13: different contexts? How is digital agriculture regulated in different
+p13: contexts?
+p13: 
+p13: The authors state they have no conflict of interest.
+p13: Acknowledgements
+p13: We thank Editor-in-Chief Sietze Vellema for his support in realizing
+p13: this special issue, and all the reviewers of the special issue articles. We
+p13: also thank the reviewers for their comments which helped improve this
+p13: introductory review article. The reflection leading to the research
+p13: agenda has benefited from productive interactions and stimulating
+p13: discussions with colleagues from the AgResearch NZBIDA programme,
+p13: the DigiMetis network of Wageningen University and Research,
+p13: Working Group 1 at the 2019 conference of the European Society for
+p13: Rural Sociology, and the #DigitAg programme. We gratefully acknowledge the support of the Knowledge, Technology and Innovation
+p13: Group of Wageningen University, the CSIRO Digiscape Future Science
+p13: Platform, and INRA UMR AGIR for enabling the authors to act as guest
+p13: editors for this special issue and the open access publication of this
+p13: article.
+p13: 
+p13: 5. Conclusion
+p13: 
+p13: References
+p13: 
+p13: This review and introductory article to the special issue has provided an overview of thematic clusters of social science research on
+p13: digital agriculture, thereby showing this is a burgeoning field that
+p13: provides important insights for the policy and practice of digital agriculture. Being an exploratory review, while summarizing earlier strands
+p13: of work, this article has not systemically analysed, compared, and
+p13: synthesized the evidence in the different thematic clusters of social
+p13: science on digital agriculture. This calls for future studies taking a
+p13: systematic review approach.
+p13: The studies in this special issue add to the five thematic clusters, by
+p13: showing recent responses in terms of policies, practices, and institutional arrangements to embed digital agriculture in different sectors
+p13: and countries, such as new AKIS arrangements and changing organizational identities, and new business models and policy responses.
+p13: Beyond summarizing the findings from the studies in the special issue,
+p13: this article has drawn out an agenda for future research by suggesting
+p13: new questions in the five thematic clusters identified. Furthermore, we
+p13: have articulated four new thematic fields: 1) digital agriculture social
+p13: 
+p13: Alm, E., Colliander, N., Lind, F., Stohne, V., Sundström, O., Wilms, M., Smits, M., 2016.
+p13: Digitizing the Netherlands: How the Netherlands Can Drive and Benefit From an
+p13: Accelerated Digitized Economy in Europe. Boston Consulting Group.
+p13: Agyekumhene, C., de Vries, J.R., van Paassen, A., Macnaghten, P., Schut, M., Bregt, A.,
+p13: 2018. Digital platforms for smallholder credit access: the mediation of trust for cooperation in maize value chain financing. Njas - Wageningen J. Life Sci. 86–87,
+p13: 77–88. https://doi.org/10.1016/j.njas.2018.06.001.
+p13: Aker, J.C., 2011. Dial “A” for agriculture: a review of information and communication
+p13: technologies for agricultural extension in developing countries. Agric. Econ. 42,
+p13: 631–647.
+p13: Andreopoulou, Z., Tsekouropoulos, G., Koutroumanidis, T., Vlachopoulou, M., Manos, B.,
+p13: 2008. Typology for e-business activities in the agricultural sector. Int. J. Bus. Inf. Syst.
+p13: 3, 231. https://doi.org/10.1504/IJBIS.2008.01728.
+p13: Annosi, M.C., Brunetta, F., Monti, A., Nat, F., 2019. Is the trend your friend? An analysis
+p13: of technology 4.0 investment decisions in agricultural SMEs. Comput. Ind. 109,
+p13: 59–71.
+p13: Antle, J.M., Jones, J.W., Rosenzweig, C.E., 2017. Next generation agricultural system
+p13: data, models and knowledge products: introduction. Agric. Syst. 155, 186–190.
+p13: Ayre, M., Mc Collum, V., Waters, W., Samson, P., Curro, A., Nettle, R., Paschen, J.-A.,
+p13: King, B., Reichelt, N., 2019. Supporting and practising digital innovation with advisers in smart farming. Njas - Wageningen J. Life Sci. https://doi.org/10.1016/j.
+p13: njas.2019.05.001.
+p13: Balafoutis, A., Beck, B., Fountas, S., Vangeyte, J., Van Der Wal, T., Soto, I., Gómez-
+p13: 
+p13: 12
+p13: 
+p14: ===== PDF p14 =====
+p14: NJAS - Wageningen Journal of Life Sciences 90–91 (2019) 100315
+p14: 
+p14: L. Klerkx, et al.
+p14: Barbero, M., Barnes, A., Eory, V., 2017. Precision agriculture technologies positively
+p14: contributing to ghg emissions mitigation, farm productivity and economics.
+p14: Sustainability (Switzerland) 9 (8), 1339.
+p14: Banhazi, T.M., Lehr, H., Black, J.L., Crabtree, H., Schofield, P., Tscharke, M., Berckmans,
+p14: D., 2012. Precision Livestock Farming: an international review of scientific and
+p14: commercial aspects. Int. J. Agric. Biol. Eng. 5.
+p14: Barnes, A., De Soto, I., Eory, V., Beck, B., Balafoutis, A., Sánchez, B., Vangeyte, J.,
+p14: Fountas, S., van der Wal, T., Gómez-Barbero, M., 2019. Influencing factors and incentives on the intention to adopt precision agricultural technologies within arable
+p14: farming systems. Environ. Sci. Policy 93, 66–74.
+p14: Barreto, L., Amaral, A., 2018. Smart Farming: Cyber Security Challenges C3-9th
+p14: International Conference on Intelligent Systems 2018: Theory, Research and
+p14: Innovation in Applications, IS 2018 - Proceedings. pp. 870–876.
+p14: Baumüller, H., 2016. Agricultural service delivery through Mobile phones: local innovation and technological opportunities in Kenya. In: Gatzweiler, W.F., von Braun,
+p14: J. (Eds.), Technological and Institutional Innovations for Marginalized Smallholders
+p14: in Agricultural Development. Springer International Publishing, Cham, pp. 143–162.
+p14: Baumüller, H., 2017. The little we know: an exploratory literature review on the utility of
+p14: mobile phone‐enabled services for smallholder farmers. J. Int. Dev. 30, 134–154.
+p14: Bear, C., Holloway, L., 2015. Country life: agricultural technologies and the emergence of
+p14: new rural subjectivities. Geogr. Compass 9, 303–315.
+p14: Bear, C., Holloway, L., 2019. Beyond resistance: geographies of divergent more-thanhuman conduct in robotic milking. Geoforum 104, 212–221.
+p14: Bechtet, N., 2019. The role of extension services in the adoption of innovation by farmers.
+p14: In: The Case of Precision Farming Tools for Fertilization, Noemie Bechtet. Presented
+p14: at the 24th European Seminar on Extension Education, 18–21 June 2019, Acireale,
+p14: Sicily, Italy.
+p14: Bellon-Maurel, V., Huyghe, C., 2016. L’innovation technologique dans l’agriculture.
+p14: Goconomie 80, 159–180.
+p14: Bellon-Maurel, V., Huyghe, C., 2017. Putting agricultural equipment and digital technologies at the cutting edge of agroecology. OCL - Oilseeds and fats, Crops and
+p14: Lipids 24.
+p14: Bijker, W.E., 1995. Of Bicycles, Bakelites, and Bulbs : Toward a Theory of Sociotechnical
+p14: Change. MIT Press, Cambridge.
+p14: Blok, V., 2018. Technocratic Management Versus Ethical Leadership Redefining
+p14: Responsible Professionalism in the Agri-Food Sector in the Anthropocene. J. Agric.
+p14: Environ. Ethics 31, 583–591.
+p14: Blok, V., Gremmen, B., 2018. Agricultural technologies as living machines: toward a
+p14: biomimetic conceptualization of smart farming technologies. Ethics Policy Environ.
+p14: 21, 246–263.
+p14: Boehlje, M., 2016. How might big data impact industry structure and enhance margins?
+p14: Int. Food Agribusiness Manage. Rev. 19 (A), 13–16.
+p14: Borchers, M.R., Bewley, J.M., 2015. An assessment of producer precision dairy farming
+p14: technology use, prepurchase considerations, and usefulness. J. Dairy Sci. 98,
+p14: 4198–4205.
+p14: Bos, J., Munnichs, G., 2016. Digitization of Animals - Exploration of Precision Livestock
+p14: Farming. Rathenau Institute, Hague.
+p14: Bramley, R., 2009. Lessons from nearly 20 years of Precision Agriculture research, development, and adoption as a guide to its appropriate application. Crop Pasture Sci.
+p14: 60, 197–217.
+p14: Bronson, K., 2018. Smart farming: including rights holders for responsible agricultural
+p14: innovation. Technol. Innov. Manag. Rev. 8 (2), 7–14.
+p14: Bronson, K., 2019. Looking through a responsible innovation lens at uneven engagements
+p14: with digital farming. Njas - Wageningen J. Life Sci. https://doi.org/10.1016/j.njas.
+p14: 2019.03.001.
+p14: Bronson, K., Knezevic, I., 2016. Big Data in food and agriculture. Big Data Soc. 3,
+p14: 2053951716648174.
+p14: Bronson, K., Knezevic, I., 2019. The digital divide and how it matters for Canadian food
+p14: system equity. Can. J. Commun. 44, 63–68.
+p14: Brunori, G., Klerkx, L., Townsend, L., Dessein, J., Del Mar Delgado, M., Kotarakos, C.,
+p14: Nieto, E., Scotti, I., 2019. Favilli. Promoting Adaptive Capacity in the Digitisation
+p14: Process of Rural Areas: the DESIRA Methodology. in: Book of Abstracts, p. 6, XXVIII
+p14: European Society for Rural Sociology Congress “Rural Futures in a Complex World”
+p14: Trondheim, Norway June 25–28.
+p14: Burch, D., Lawrence, G., 2009. Towards a third food regime: behind the transformation.
+p14: Agric. Human Values 26, 267–279.
+p14: Burton, R.J.F., Peoples, S., Cooper, M.H., 2012. Building ‘cowshed cultures’: a cultural
+p14: perspective on the promotion of stockmanship and animal welfare on dairy farms. J.
+p14: Rural Stud. 28, 174–187.
+p14: Burton, R.J.F., Riley, M., 2018. Traditional Ecological Knowledge from the internet? The
+p14: case of hay meadows in Europe. Land Use Policy 70, 334–346.
+p14: Busse, M., Schwerdtner, W., Siebert, R., Doernberg, A., Kuntosch, A., König, B.,
+p14: Bokelmann, W., 2015. Analysis of animal monitoring technologies in Germany from
+p14: an innovation system perspective. Agric. Syst. 138, 55–65.
+p14: Butler, D., Holloway, L., 2016. Technology and restructuring the social field of dairy
+p14: farming: hybrid capitals, ‘Stockmanship’ and automatic milking systems. Sociol.
+p14: Ruralis 56, 513–530.
+p14: Cainelli, G., Evangelista, R., Savona, M., 2004. The impact of innovation on economic
+p14: performance in services. Serv. Ind. J. 24 (1), 116–130.
+p14: Carbonell, I.M., 2016. The ethics of big data in big agriculture. Internet Policy Review 5,
+p14: 1–13.
+p14: Carolan, M., 2017a. Agro-digital governance and life itself: food politics at the intersection of code and affect. Sociol. Ruralis 57, 816–835.
+p14: Carolan, M., 2017b. Publicising food: big data, precision agriculture, and Co-experimental
+p14: techniques of addition. Sociol. Ruralis 57, 135–154.
+p14: Carolan, M., 2018a. Big data and food retail: nudging out citizens by creating dependent
+p14: 
+p14: consumers. Geoforum 90, 142–150.
+p14: Carolan, M., 2018b. The Politics of Big Data: Corporate Agri-food Governance Meets
+p14: “weak” Resistance, Agri-environmental Governance As an Assemblage: Multiplicity,
+p14: Power, and Transformation. pp. 195–212.
+p14: Carolan, M., 2018c. ‘Smart’ farming techniques as political ontology: access, sovereignty
+p14: and the performance of neoliberal and not-so-Neoliberal worlds. Sociol. Ruralis 58,
+p14: 745–764.
+p14: Carolan, M., 2019. Automated agrifood futures: robotics, labor and the distributive politics of digital agriculture. J. Peasant Stud. https://doi.org/10.1080/03066150.2019.
+p14: 1584189.
+p14: Chowdhury, A., Hambly Odame, H., 2013. Social media for enhancing innovation in agrifood and rural development: current dynamics in Ontario, Canada. The Journal of
+p14: Rural Communiy Development 8, 97–119.
+p14: Cieslik, K.J., Leeuwis, C., Dewulf, A.R.P.J., Lie, R., Werners, S.E., van Wessel, M., Feindt,
+p14: P., Struik, P.C., 2018. Addressing socio-ecological development challenges in the
+p14: digital age: exploring the potential of Environmental Virtual Observatories for
+p14: Connective Action (EVOCA). Njas - Wageningen J. Life Sci. 86–87, 2–11.
+p14: Coble, K.H., Mishra, A.K., Ferrell, S., Griffin, T., 2018. Big data in agriculture: a challenge
+p14: for the future. Appl. Econ. Perspect. Policy 40, 79–96.
+p14: Cofré-Bravo, G., Klerkx, L., Engler, A., 2019. Combinations of bonding, bridging, and
+p14: linking social capital for farm innovation: how farmers configure different support
+p14: networks. J. Rural Stud. 69, 53–64.
+p14: Daum, T., Buchwald, H., Gerlicher, A., Birner, R., 2018. Smartphone apps as a new
+p14: method to collect data on smallholder farming systems in the digital age: a case study
+p14: from Zambia. Comput. Electron. Agric. 153, 144.
+p14: David-Benz, H., Andriandralambo, N., Rahelizatovo, N., 2017. Disseminating Price
+p14: Information Through Mobile Phone: Are Malagasy Farmers Ready for It? Presented at
+p14: the Conference Proceedings of 2017 EFITA WCCA Congress: European Conference
+p14: Dedicated to the Future Use of ICT in the Agri-food Sector, Bioresource and Biomass
+p14: Sector. Montpellier, France.-150. .
+p14: Dawkins, M.S., 2017. Animal welfare and efficient farming: Is conflict inevitable? Anim.
+p14: Prod. Sci. 57 (2), 201–208. https://doi.org/10.1071/AN15383.
+p14: de Amorim, W.S., Borchardt Deggau, A., do Livramento Gonçalves, G., da Silva Neiva, S.,
+p14: Prasath, A.R., Salgueirinho Osório de Andrade Guerra, J.B., 2019. Urban challenges
+p14: and opportunities to promote sustainable food security through smart cities and the
+p14: 4th industrial revolution. Land Use Policy 87, 104065.
+p14: Desmarchelier, B., Djellal, F., Gallouj, F., 2013. Knowledge intensive business services
+p14: and long term growth. Struct. Chang. Econ. Dyn. 25, 188–205.
+p14: Di Silvestre, M.L., Favuzza, S., Riva Sanseverino, E., Zizzo, G., 2018. How
+p14: Decarbonization, Digitalization and Decentralization are changing key power infrastructures. Renewable Sustainable Energy Rev. 93, 483–498.
+p14: Dick, A., Bhandari, B., Prakash, S., 2019. 3D printing of meat. Meat Sci. 153, 35–44.
+p14: Driessen, C., Heutinck, L., 2015. Cows desiring to be milked? Milking robots and the coevolution of ethics and technology on Dutch dairy farms. Agric. Human Values 32,
+p14: 3–20.
+p14: Dufva, T., Dufva, M., 2019. Grasping the future of the digital society. Futures 107, 17–28.
+p14: Dumont, B., Groot, J.C.J., Tichit, M., 2018. Review: Make ruminants green again - how
+p14: can sustainable intensification and agroecology converge for a better future? Animal
+p14: 12, S210–S219.
+p14: Eastwood, C.R., Chapman, D.F., Paine, M.S., 2012. Networks of practice for co-construction of agricultural decision support systems: case studies of precision dairy
+p14: farms in Australia. Agric. Syst. 108, 10–18.
+p14: Eastwood, C., Klerkx, L., Ayre, M., et al., 2017a. Managing socio-ethical challenges in the
+p14: development of smart farming: from a fragmented to a comprehensive approach for
+p14: responsible research and innovation. J. Agric. Environ. Ethics. https://doi.org/10.
+p14: 1007/s10806-017-9704-5.
+p14: Eastwood, C., Klerkx, L., Nettle, R., 2017b. Dynamics and distribution of public and
+p14: private research and extension roles for technological innovation and diffusion: case
+p14: studies of the implementation and adaptation of precision farming technologies. J.
+p14: Rural Stud. 49, 1–12.
+p14: Eastwood, C., Ayre, M., Nettle, R., Dela Rue, B., 2019. Making sense in the cloud: farm
+p14: advisory services in a smart farming future. Njas - Wageningen J. Life Sci. https://doi.
+p14: org/10.1016/j.njas.2019.04.004.
+p14: Eichler Inwood, S.E., Dale, V.H., 2019. State of apps targeting management for sustainability of agricultural landscapes. A review. Agron. Sustain. Dev. 39, 8.
+p14: El Bilali, H., Allahyari, M.S., 2018a. Transition towards sustainability in agriculture and
+p14: food systems: role of information and communication technologies. Inf. Process.
+p14: Agric. 5, 456–464.
+p14: Ezeomah, B., Duncombe, R., 2019. The Role of Digital Platforms in Disrupting
+p14: Agricultural Value Chains in Developing Countries, IFIP Advances in Information and
+p14: Communication Technology. pp. 231–247.
+p14: EU SCAR AKIS, 2019. Preparing for Future AKIS in Europe. Brussels, European
+p14: Commission.
+p14: Fielke, S.J., Garrard, R., Jakku, E., Fleming, A., Wiseman, L., Taylor, B.M., 2019.
+p14: Conceptualising the DAIS: implications of the ‘Digitalisation of Agricultural
+p14: Innovation Systems’ on technology and policy at multiple levels. Njas - Wageningen
+p14: J. Life Sci. https://doi.org/10.1016/j.njas.2019.04.002.
+p14: Fleming, A., Jakku, E., Lim-Camacho, L., Taylor, B., Thorburn, P., 2018. Is big data for big
+p14: farming or for everyone? Perceptions in the Australian grains industry. Agron.
+p14: Sustain. Dev. 38, 24.
+p14: Fountas, S., Blackmore, S., Ess, D., Hawkins, S., Blumhoff, G., Lowenberg-Deboer, J.,
+p14: Sorensen, C.G., 2005. Farmer experience with precision agriculture in Denmark and
+p14: the US Eastern Corn Belt. Precis. Agric. 6, 121–141.
+p14: Fraser, A., 2019a. The digital revolution, data curation, and the new dynamics of food
+p14: sovereignty construction. J. Peasant Stud. 1–19.
+p14: Fraser, A., 2019b. Land grab/data grab: precision agriculture and its new horizons. J.
+p14: 
+p14: 13
+p14: 
+p15: ===== PDF p15 =====
+p15: NJAS - Wageningen Journal of Life Sciences 90–91 (2019) 100315
+p15: 
+p15: L. Klerkx, et al.
+p15: Peasant Stud. 46, 893–912.
+p15: Freidberg, S., 2019. “Unable to determine”: limits to metrical governance in agricultural
+p15: supply chains. Sci. Technol. Human Values, 0162243919870234.
+p15: Gaitán-Cremaschi, D., Klerkx, L., Duncan, J., Trienekens, J.H., Huenchuleo, C., Dogliotti,
+p15: S., Contesse, M.E., Rossing, W.A.H., 2019. Characterizing diversity of food systems in
+p15: view of sustainability transitions. A review. Agron. Sustain. Dev. 39, 1.
+p15: Galliano, D., Gonçalves, A., Triboulet, P., 2017. Eco-innovations in rural territories: organizational dynamics and resource mobilization in low density areas. Journal of
+p15: Innovation Economics Management 2017, 35–62.
+p15: Geissdoerfer, M., Savaget, P., Bocken, N.M., Hultink, E.J., 2017. The Circular Economy–A
+p15: new sustainability paradigm? J. Clean. Prod. 143, 757–768.
+p15: Glenna, L., Hesse, A., Hinrichs, C., Chiles, R., Sachs, C., 2019. Qualitative research ethics
+p15: in the big-data era. Am. Behav. Sci. 63, 555–559.
+p15: Glover, D., Sumberg, J., Ton, G., Andersson, J., Badstue, L., 2019. Rethinking technological change in smallholder agriculture. Outlook Agric. 48 (3), 169–180.
+p15: Glover, D., Venot, J.P., Maat, H., 2017. On the movement of agricultural technologies:
+p15: packaging, unpacking and situated reconfiguration. In: Sumberg, J. (Ed.), Agronomy
+p15: for Development: The Politics of Knowledge in Agricultural Research. Routledge,
+p15: London, pp. 14–30.
+p15: Hansen, B.G., 2015. Robotic milking-farmer experiences and adoption rate in Jæren,
+p15: Norway. J. Rural Stud. 41, 109–117.
+p15: Hay, R., Pearce, P., 2014. Technology adoption by rural women in Queensland, Australia:
+p15: women driving technology from the homestead for the paddock. J. Rural Stud. 36,
+p15: 318–327.
+p15: Higgins, V., Bryant, M., Howell, A., Battersby, J., 2017. Ordering adoption: materiality,
+p15: knowledge and farmer engagement with precision agriculture technologies. J. Rural
+p15: Stud. 55, 193–202.
+p15: Holy-Luczaj, M., Blok, V., 2019. Hybrids and the boundaries of moral considerability or
+p15: revisiting the idea of non-instrumental value. Philos. Technol. https://doi.org/10.
+p15: 1007/s13347-019-00380-9.
+p15: Hull, V., Liu, J., 2018. Telecoupling: a new frontier for global sustainability. Ecol. Soc. 23
+p15: (4), 41.
+p15: Hunt, E.R., Daughtry, C.S.T., 2018. What good are unmanned aircraft systems for agricultural remote sensing and precision agriculture? Int. J. Remote Sens. 39,
+p15: 5345–5376.
+p15: Ingram, J., Gaskell, P., 2019. Searching for meaning: co-constructing ontologies with
+p15: stakeholders for smarter search engines in agriculture. Njas - Wageningen J. Life Sci.
+p15: https://doi.org/10.1016/j.njas.2019.04.006.
+p15: Islam, M.S., Grönlund, A., 2010. An agricultural market information service (AMIS) in
+p15: Bangladesh: evaluating a mobile phone based e-service in a rural context. Inf. Dev.
+p15: 26, 289–302. https://doi.org/10.1177/0266666910385556.
+p15: Jakku, E., Taylor, B., Fleming, A., Mason, C., Fielke, S., Sounness, C., Thorburn, P., 2019.
+p15: “If they don’t tell us what they do with it, why would we trust them?” Trust, transparency and benefit-sharing in Smart Farming. Njas - Wageningen J. Life Sci. https://
+p15: doi.org/10.1016/j.njas.2018.11.002.
+p15: Janc, K., Czapiewski, K., Wójcik, M., 2019. In the starting blocks for smart agriculture: the
+p15: internet as a source of knowledge in transitional agriculture. Njas - Wageningen J.
+p15: Life Sci. https://doi.org/10.1016/j.njas.2019.100309. 100309.
+p15: Jansen, K., Vellema, S., 2011. What is technography? Njas - Wageningen J. Life Sci. 57,
+p15: 169–177.
+p15: Janssen, S.J.C., Porter, C.H., Moore, A.D., Athanasiadis, I.N., Foster, I., Jones, J.W., Antle,
+p15: J.M., 2017. Towards a new generation of agricultural system data, models and
+p15: knowledge products: information and communication technology. Agric. Syst. 155,
+p15: 200–212.
+p15: Jensen, H., Jacobsen, L.-B., Pedersen, S., Tavella, E., 2012. Socioeconomic impact of
+p15: widespread adoption of precision farming and controlled traffic systems in Denmark.
+p15: Precis. Agric. 13, 661–677.
+p15: Jespersen, L.M., Hansen, J.P., Brunori, G., Jensen, A.L., Holst, K., Mathiesen, C., Nalberg,
+p15: N., Rasmussen, I.A., 2014. ICT and social media as drivers of multi-actor innovation
+p15: in agriculture - barriers, recommendations and potentials. Chapter 6 in Agricultural
+p15: Knowledge and Innovation Systems Towards 2020 : - an Orientation Article on
+p15: Linking Innovation and Research. EU, Brussels.
+p15: Jirotka, M., Grimpe, B., Stahl, B., Eden, G., Hartswood, M., 2017. Responsible research
+p15: and innovation in the digital age. Commun. ACM 60, 62–68.
+p15: Jouanjean, M.-A., 2019. Digital Opportunities for Trade in the Agriculture and Food
+p15: Sectors. OECD Food, Agriculture and Fisheries Papers, No. 122. OECD Publishing,
+p15: Paris.
+p15: Kamilaris, A., Kartakoullis, A., Prenafeta-Boldú, F.X., 2017. A review on the practice of
+p15: big data analysis in agriculture. Comput. Electron. Agric. 143, 23–37.
+p15: Kaushik, P., Chowdhuy, A., Hambly Odame, H., van Passen, A., 2018. Social media for
+p15: enhancing stakeholders’ innovation networks in Ontario, Canada. J. Agric. Food Inf.
+p15: 1–23.
+p15: Kelly, N., Bennett, J.M., Starasts, A., 2017. Networked learning for agricultural extension:
+p15: a framework for analysis and two cases. J. Agric. Educ. Ext. 23, 399–414.
+p15: Keogh, M., Henry, M., 2016. The Implications of Digital Agriculture and Big Data for
+p15: Australian Agriculture. Australian Farm Institute, Sydney, Australia.
+p15: Kernecker, M., Knierim, A., Wurbs, A., Kraus, T., Borges, F., 2019. Experience versus
+p15: expectation: farmers’ perceptions of smart farming technologies for cropping systems
+p15: across Europe. Precis. Agric. https://doi.org/10.1007/s11119-019-09651-z. in press.
+p15: Klerkx, L., Proctor, A., 2013. Beyond fragmentation and disconnect: networks for
+p15: knowledge exchange in the English land management advisory system. Land Use
+p15: Policy 30, 13–24.
+p15: Knierim, A., Kernecker, M., Erdle, K., Kraus, T., Borges, F., Wurbs, A., et al., 2019. Smart
+p15: farming technology innovations – insights and reflections from the German SmartAKIS hub. Njas - Wageningen J. Life Sci.
+p15: Koch, T., Windsperger, J., 2017. Seeing through the network: competitive advantage in
+p15: 
+p15: the digital economy. J. Organ. Des. 6, 6.
+p15: Köhler, J., Geels, F.W., Kern, F., Markard, J., Onsongo, E., Wieczorek, A., Alkemade, F.,
+p15: Avelino, F., Bergek, A., Boons, F., Fünfschilling, L., Hess, D., Holtz, G., Hyysalo, S.,
+p15: Jenkins, K., Kivimaa, P., Martiskainen, M., McMeekin, A., Mühlemeier, M.S., Nykvist,
+p15: B., Pel, B., Raven, R., Rohracher, H., Sandén, B., Schot, J., Sovacool, B., Turnheim, B.,
+p15: Welch, D., Wells, P., 2019. An agenda for sustainability transitions research: state of
+p15: the art and future directions. Environ. Innov. Soc. Transit. 31, 1–32.
+p15: Kozinets, R.V., 2010. Netnography: doing ethnographic research online. Int. J. Advert. 29,
+p15: 328–330.
+p15: Kutter, T., Tiemann, S., Siebert, R., Fountas, S., 2011. The role of communication and cooperation in the adoption of precision farming. Precis. Agric. 12, 2–17.
+p15: Labarthe, P., 2009. Extension services and multifunctional agriculture. Lessons learnt
+p15: from the French and Dutch contexts and approaches. J. Environ. Manage. 90,
+p15: S193–S202.
+p15: Leeuwis, C., 1993. Of Computers, Myths and Modelling : the Social Construction of
+p15: Diversity, Knowledge, Information, and Communication Technologies in Dutch
+p15: Horticulture and Agricultural Extension. PhD dissertation, Wageningen University,
+p15: The Netherlands.
+p15: Leeuwis, C., 1999. Integral Design: Innovation in Agriculture and Resource Management.
+p15: Wageningen University, Wageningen, The Netherlands.
+p15: Leeuwis, C., Cieslik, K.J., Aarts, M.N.C., Dewulf, A.R.P.J., Ludwig, F., Werners, S.E.,
+p15: Struik, P.C., 2018. Reflections on the potential of virtual citizen science platforms to
+p15: address collective action challenges: lessons and implications for future research.
+p15: Njas - Wageningen J. Life Sci. 86–87, 146–157.
+p15: Lele, U., Goswami, S., 2017. The fourth industrial revolution, agricultural and rural innovation, and implications for public policy and investments: a case of India. Agric.
+p15: Econ. 48, 87–100.
+p15: Leonard, E., Rainbow, R., Trindall, J., Baker, I., Barry, S., Darragh, S., Darnell, R., George,
+p15: A., Heath, R., Jakku, E., Laurie, A., Lamb, D., Llewellyn, R., Perrett, E., Sanderson, J.,
+p15: Skinner, A., Stollery, T., Wiseman, W., Wood, G., Zhang, A., 2017. Accelerating
+p15: Precision Agriculture to Decision Agriculture: Enabling Digital Agriculture in
+p15: Australia. Cotton Research and Development Corporation.
+p15: Leveau, L., Bénel, A., Cahier, J.P., Pinet, F., Salembier, P., Soulignac, V., Bergez, J.E.,
+p15: 2019. Information and Communication Technology (ICT) and the Agroecological
+p15: Transition, Agroecological Transitions: From Theory to Practice in Local
+p15: Participatory Design. pp. 263–287.
+p15: Leviäkangas, P., 2016. Digitalisation of Finland’s transport sector. Technol. Soc. 47, 1–15.
+p15: Lindblom, J., Lundström, C., Ljung, M., Jonsson, A., 2017. Promoting sustainable intensification in precision agriculture: review of decision support systems development and strategies. Precis. Agric. 18, 309–331.
+p15: Lioutas, E.D., Charatsari, C., La Rocca, G., De Rosa, M., 2019. Key questions on the use of
+p15: big data in farming: an activity theory approach. Njas - Wageningen J. Life Sci.
+p15: https://doi.org/10.1016/j.njas.2019.04.003.
+p15: Lio, M., Liu, M.-C., 2006. ICT and agricultural productivity: evidence from cross-country
+p15: data. Agric. Econ. 34, 221–228. https://doi.org/10.1111/j.1574-0864.2006.00120.x.
+p15: Lowenberg-DeBoer, J., Erickson, B., 2019. Setting the record straight on precision agriculture adoption. Agron. J. 111, 1552. https://doi.org/10.2134/agronj2018.12.
+p15: 0779.
+p15: Liu, J., Hull, V., Batistella, M., DeFries, R., Dietz, T., Fu, F., Hertel, T.W., Izaurralde, R.C.,
+p15: Lambin, E.F., Li, S., Martinelli, L.A., McConnell, W.J., Moran, E.F., Naylor, R.,
+p15: Ouyang, Z., Polenske, K.R., Reenberg, A., de Miranda Rocha, G., Simmons, C.S.,
+p15: Verburg, P.H., Vitousek, P.M., Zhang, F., Zhu, C., 2013. Framing sustainability in a
+p15: telecoupled world. Ecol. Soc. 18 (2), 26.
+p15: Lundström, C., Lindblom, J., 2018. Considering farmers’ situated knowledge of using
+p15: agricultural decision support systems (AgriDSS) to Foster farming practices: the case
+p15: of CropSAT. Agric. Syst. 159, 9–20.
+p15: Lupton, D., 2014. Digital Sociology. Taylor and Francis, London.
+p15: Lusch, R.F., Vargo, S.L., O’Brien, M., 2007. Competing through service: insights from
+p15: service-dominant logic. J. Retail. 83, 5–18.
+p15: Mann, L., 2018. Left to other peoples’ devices? A political economy perspective on the big
+p15: data revolution in development. Dev. Change 49, 3–36.
+p15: Marin, A., Navas-Alemán, L., Perez, C., 2015. Natural resource industries as a platform for
+p15: the development of knowledge intensive industries. Tijdschr. Voor Econ. En Soc.
+p15: Geogr. 106, 154–168.
+p15: McCown, R.L., 2002. Changing systems for supporting farmers’ decisions: problems,
+p15: paradigms, and prospects. Agric. Syst. 74, 179–220.
+p15: McMichael, P., 2005. Global Development and The Corporate Food Regime, Research in
+p15: Rural Sociology and Development. pp. 265–299.
+p15: McPhearson, T., Haase, D., Kabisch, N., Gren, Å., 2016. Advancing understanding of the
+p15: complex nature of urban systems. Ecol. Indic. 70, 566–573.
+p15: Mills, J., Gaskell, P., Ingram, J., Dwyer, J., Reed, M., Short, C., 2017. Engaging farmers in
+p15: environmental management through a better understanding of behaviour. Agric.
+p15: Human Values 34, 283–299.
+p15: Miles, C., 2019. The combine will tell the truth: On precision agriculture and algorithmic
+p15: rationality. Big Data Soc. 6. https://doi.org/10.1177/2053951719849444.
+p15: Mills, K.A., 2018. What are the threats and potentials of big data for qualitative research?
+p15: Qual. Res. 18, 591–603.
+p15: Miles, C., Smith, N., 2015. What grows in silicon valley? The emerging ideology of food
+p15: technology. In: Louise Davis, H., Pilgrim, Karyn, Sinha, Madhudaya (Eds.), Chapter 8
+p15: In The Ecopolitics of Consumption: The Food Trade. Lexington Books,
+p15: Washington D.C.
+p15: Mogili, U.R., Deepak, B.B.V.L., 2018. Review on application of drone systems in precision
+p15: agriculture. Procedia Comput. Sci. 502–509.
+p15: Munthali, N., Leeuwis, C., van Paassen, A., Lie, R., Asare, R., van Lammeren, R., Schut,
+p15: M., 2018. Innovation intermediation in a digital age: comparing public and private
+p15: new-ICT platforms for agricultural extension in Ghana. Njas - Wageningen J. Life Sci.
+p15: 
+p15: 14
+p15: 
+p16: ===== PDF p16 =====
+p16: NJAS - Wageningen Journal of Life Sciences 90–91 (2019) 100315
+p16: 
+p16: L. Klerkx, et al.
+p16: 86–87, 64–76.
+p16: Nambisan, S., Wright, M., Feldman, M., 2019. The digital transformation of innovation
+p16: and entrepreneurship: progress, challenges and key themes. Res. Policy 48, 103773.
+p16: O’Donoghue, C., McKinstry, A., Green, S., Fealy, R., Heanue, K., Ryan, M., Connolly, K.,
+p16: Desplat, J.C., Horan, B., Crosson, P., 2016. A blueprint for a big data analytical solution to low farmer engagement with financial management. Int. Food Agribusiness
+p16: Manage. Rev. 19 (A), 131–154.
+p16: Oosterveer, P., 2015. Promoting sustainable palm oil: viewed from a global networks and
+p16: flows perspective. J. Clean. Prod. 107, 146–153.
+p16: Oreszczyn, S., Lane, A., Carr, S., 2010. The role of networks of practice and webs of
+p16: influencers on farmers’ engagement with and learning about agricultural innovations.
+p16: J. Rural Stud. 26, 404–417.
+p16: Owen, R., Macnaghten, P., Stilgoe, J., 2012. Responsible research and innovation: from
+p16: science in society to science for society, with society. Sci. Public Policy 39, 751–760.
+p16: Patrício, D.I., Rieder, R., 2018. Computer vision and artificial intelligence in precision
+p16: agriculture for grain crops: a systematic review. Comput. Electron. Agric. 153, 69–81.
+p16: Phillips, P.W.B., Relf-Eckstein, J.-A., Jobe, G., Wixted, B., 2019. Configuring the new
+p16: digital landscape in western Canadian agriculture. Njas - Wageningen J. Life Sci.
+p16: https://doi.org/10.1016/j.njas.2019.04.001.
+p16: Pigford, A.-A.E., Hickey, G.M., Klerkx, L., 2018. Beyond agricultural innovation systems?
+p16: Exploring an agricultural innovation ecosystems approach for niche design and development in sustainability transitions. Agric. Syst. 164, 116–121.
+p16: Plumecocq, G., Debril, T., Duru, M., Magrini, M.-B., Sarthou, J.P., Therond, O., 2018. The
+p16: plurality of values in sustainable agriculture models: diverse lock-in and coevolution
+p16: patterns. Ecol. Soc. 23 (1), 21.
+p16: Prager, K., Labarthe, P., Caggiano, M., Lorenzo-Arribas, A., 2016. How does commercialisation impact on the provision of farm advisory services? Evidence from Belgium,
+p16: Italy, Ireland and the UK. Land Use Policy 52, 329–344.
+p16: Poppe, K.J., Wolfert, S., Verdouw, C., Verwaart, T., 2013. Information and communication technology as a driver for change in agri-food chains. EuroChoices 12, 60–65.
+p16: Portanguen, S., Tournayre, P., Sicard, J., Astruc, T., Mirade, P.S., 2019. Toward the design
+p16: of functional foods and biobased products by 3D printing: a review. Trends Food Sci.
+p16: Technol. 86, 188–198.
+p16: Protopop, I., Shanoyan, A., 2016. Big data and smallholder farmers: big data applications
+p16: in the agri-food supply chain in developing countries. Int. Food Agribusiness Manage.
+p16: Rev. 19 (A), 173–190.
+p16: Regan, Á., 2019. ‘Smart farming’ in Ireland: a risk perception study with key governance
+p16: actors. Njas - Wageningen J. Life Sci. https://doi.org/10.1016/j.njas.2019.02.003.
+p16: Relf-Eckstein, J.-A., Ballantyne, A.T., Phillips, P.W.B., 2019. Farming Reimagined: a case
+p16: study of autonomous farm equipment and creating an innovation opportunity space
+p16: for broadacre smart farming. Njas - Wageningen J. Life Sci.
+p16: Rijswijk, K., Klerkx, L., Turner, J.A., 2019. Digitalisation in the New Zealand Agricultural
+p16: Knowledge and Innovation System: initial understandings and emerging organisational responses to digital agriculture. Njas - Wageningen J. Life Sci.
+p16: Roberts, E., Beel, D., Philip, L., Townsend, L., 2017. Rural resilience in a digital society:
+p16: editorial. J. Rural Stud. 54, 355–359.
+p16: Rogers, E.M., 1995. Diffusion of Innovations. Free Press, New York.
+p16: Rojo Gimeno, C., Van der Voort, M., Niemi, J., Lauwers, L., Ringgaard Kristensen, A.,
+p16: Wauters, E., 2019. Assessment of the value of information of precision livestock
+p16: farming: A conceptual framework. NJAS - Wageningen Journal of Life Sciences.
+p16: Rose, D.C., Chilvers, J., 2018. Agriculture 4.0: Broadening Responsible Innovation in an
+p16: Era of Smart Farming. Frontiers in Sustainable Food Systems, pp. 87.
+p16: Rose, D.C., Parker, C., Fodey, J., Park, C., Sutherland, W.J., Dicks, L.V., 2018. Involving
+p16: stakeholders in agricultural decision support systems: improving user-centred design.
+p16: Int. J. Agric. Manag. 6, 80–89.
+p16: Rose, D.C., Sutherland, W.J., Parker, C., Lobley, M., Winter, M., Morris, C., Twining, S.,
+p16: Ffoulkes, C., Amano, T., Dicks, L.V., 2016. Decision support tools for agriculture:
+p16: towards effective design and delivery. Agric. Syst. 149, 165–174.
+p16: Roth, S., Dahms, H.F., Welz, F., Cattacin, S., 2019. Print theories of computer societies.
+p16: Introduction to the digital transformation of social theory. Technol. Forecast. Soc.
+p16: Change 149, 119778.
+p16: Rotz, S., Duncan, E., Small, M., Botschner, J., Dara, R., Mosby, I., Reed, M., Fraser, E.D.G.,
+p16: 2019a. The politics of digital agricultural technologies: a preliminary review. Sociol.
+p16: Ruralis 59, 203–229.
+p16: Rotz, S., Gravely, E., Mosby, I., Duncan, E., Finnis, E., Horgan, M., LeBlanc, J., Martin, R.,
+p16: Neufeld, H.T., Nixon, A., Pant, L., Shalla, V., Fraser, E., 2019b. Automated pastures
+p16: and the digital divide: how agricultural technologies are shaping labour and rural
+p16: communities. J. Rural Stud. 68, 112–122.
+p16: Rutten, C.J., Steeneveld, W., Oude Lansink, A.G.J.M., Hogeveen, H., 2018. Delaying investments in sensor technology: the rationality of dairy farmers’ investment decisions
+p16: illustrated within the framework of real options theory. J. Dairy Sci. 101, 7650–7660.
+p16: Rutten, C.J., Velthuis, A.G.J., Steeneveld, W., Hogeveen, H., 2013. Invited review: sensors
+p16: to support health management on dairy farms. J. Dairy Sci. 96, 1928–1952.
+p16: Salemink, K., Strijker, D., Bosworth, G., 2017. Rural development in the digital age: a
+p16: systematic literature review on unequal ICT availability, adoption, and use in rural
+p16: areas. J. Rural Stud. 54, 360–371.
+p16: Sanderson, J., Wiseman, L., Poncini, S., 2018. What’s behind the ag-data logo? An examination of voluntary agricultural-data codes of practice. Int. J. Rural Law Policy 1,
+p16: 1–21.
+p16: Schewe, R., Stuart, D., 2015. Diversity in agricultural technology adoption: How are
+p16: automatic milking systems used and to what end? Agric. Human Values 32 (2),
+p16: 199–213.
+p16: Schimmelpfennig, D., Ebel, R., 2016. Sequential adoption and cost savings from precision
+p16: agriculture. Journal of Agricultural and Resource Economics 41, 97–115. https://doi.
+p16: org/10.22004/ag.econ.230776.
+p16: Scholz, R., Bartelsman, E., Diefenbach, S., Franke, L., Grunwald, A., Helbing, D., Hill, R.,
+p16: 
+p16: Hilty, L., Höjer, M., Klauser, S., Montag, C., Parycek, P., Prote, J., Renn, O., Reichel,
+p16: A., Schuh, G., Steiner, G., Viale Pereira, G., 2018. Unintended side effects of the
+p16: digital transition: european scientists’ messages from a proposition-based expert
+p16: round table. Sustainability 10 (6), 2001.
+p16: Schuster, J., 2017. Big data ethics and the digital age of agriculture. Resource:
+p16: Engineering and Technology for Sustainable World 24, 20–21.
+p16: Sclar, E., 2015. The political economics of investment Utopia: public–private partnerships
+p16: for urban infrastructure finance. J. Econ. Policy Reform 18, 1–15.
+p16: Shamshiri, R.R., Weltzien, C., Hameed, I.A., Yule, I.J., Grift, T.E., Balasundram, S.K.,
+p16: Pitonakova, L., Ahmad, D., Chowdhary, G., 2018. Research and development in
+p16: agricultural robotics: a perspective of digital farming. Int. J. Agric. Biol. Eng. 11,
+p16: 1–14.
+p16: Shepherd, M., Turner, J.A., Small, B., Wheeler, D., 2018. Priorities for science to overcome hurdles thwarting the full promise of the ‘digital agriculture’ revolution. J. Sci.
+p16: Food Agric. https://doi.org/10.1002/jsfa.9346.
+p16: Skvortsov, E.A., Skvortsova, E.G., Sandu, I.S., Iovlev, G.A., 2018. Transition of agriculture
+p16: to digital, intellectual and robotics technologies. Econ. Reg. 14, 1014–1028.
+p16: Smith, M.J., 2018. Getting value from artificial intelligence in agriculture. Anim. Prod.
+p16: Sci. https://doi.org/10.1071/AN18522. (in press).
+p16: Soma, K., Bogaardt, M.J., Poppe, K., Wolfert, S., Beers, G., Urdu, D., Pesce, Kirova, M.,
+p16: Thurston, C., Monfort Belles, C., 2019. Research for AGRI Committee - Impacts of the
+p16: Digital Economy on the Food Chain and the CAP. Policy Department for Structural
+p16: and Cohesion Policies, European Parliament. Brussels.
+p16: Stevens, T.M., Aarts, N., Termeer, C.J.A.M., Dewulf, A., 2016. Social media as a new
+p16: playing field for the governance of agro-food sustainability. Curr. Opin. Environ.
+p16: Sustain. 18, 99–106.
+p16: Sulaiman V, R., Hall, A., Kalaivani, N.J., Dorai, K., Reddy, T.S.V., 2012. Necessary, but
+p16: not sufficient: critiquing the role of information and communication technology in
+p16: putting knowledge into use. J. Agric. Educ. Ext. 18, 331–346.
+p16: Sykuta, M., 2016. Big data in agriculture: property rights, privacy and competition in Ag
+p16: data services. Int. Food Agribusiness Manage. Rev. 19 (A), 57–74.
+p16: Taebi, B., Correljé, A., Cuppen, E., Dignum, M., Pesch, U., 2014. Responsible innovation
+p16: as an endorsement of public values: the need for interdisciplinary research. J.
+p16: Responsible Innov. 1 (1), 118–124. https://doi.org/10.1080/23299460.2014.
+p16: 882072.
+p16: Teece, D.J., 2018. Profiting from innovation in the digital economy: enabling technologies, standards, and licensing models in the wireless world. Res. Policy 47,
+p16: 1367–1387.
+p16: Teece, D.J., Linden, G., 2017. Business models, value capture, and the digital enterprise.
+p16: J. Organ. Des. 6, 8.
+p16: Tey, Y., Brindal, M., 2012. Factors influencing the adoption of precision agricultural
+p16: technologies: a review for policy implications. Precis. Agric. 13, 713–730.
+p16: Tsouvalis, J., Seymour, S., Watkins, C., 2000. Exploring knowledge-cultures: precision
+p16: farming, yield mapping, and the expert–farmer interface. Environ. Plan. A 32,
+p16: 909–924. https://doi.org/10.1068/a32138.
+p16: Tilson, D., Lyytinen, K., Sørensen, C., 2010. Research commentary—digital infrastructures: the missing IS research agenda. Inf. Syst. Res. 21, 748–759.
+p16: Tisenkopfs, T., Kunda, I., šūmane, S., Brunori, G., Klerkx, L., Moschitz, H., 2015. Learning
+p16: and innovation in agriculture and rural development: the use of the concepts of
+p16: boundary work and boundary objects. J. Agric. Educ. Ext. 21, 13–33.
+p16: Trendov, N.M., Varas, S., Zenf, M., 2019. Digital Technologies in Agriculture and Rural
+p16: Areas: Status Report. Food and Agricultural Organization of the United Nations,
+p16: Rome.
+p16: Turner, J.A., Klerkx, L., Rijswijk, K., Williams, T., Barnard, T., 2016. Systemic problems
+p16: affecting co-innovation in the New Zealand Agricultural Innovation System: identification of blocking mechanisms and underlying institutional logics. Njas Wageningen J. Life Sci. 76, 99–112.
+p16: Van der Burg, S., Bogaardt, M.-J., Wolfert, S., 2019. Ethics of smart farming: current
+p16: questions and directions for responsible innovation towards the future. Njas Wageningen J. Life Sci. https://doi.org/10.1016/j.njas.2019.01.001.
+p16: Van der Jagt, A.P.N., Raven, R., Dorst, H., Runhaar, H., 2019. Nature-based innovation
+p16: systems. Environ. Innov. Soc. Transit. https://doi.org/10.1016/j.eist.2019.09.005. In
+p16: press.
+p16: Van Der Vorst, J.G.A.J., Ossevoort, R., De Keizer, M., Van Woensel, T., Verdouw, C.N.,
+p16: Wenink, E., Koppes, R., Van Willegen, R., 2015. DAVINC3I: Towards Collaborative
+p16: Responsive Logistics Networks in Floriculture, Logistics and Supply Chain
+p16: Innovation: Bridging the Gap Between Theory and Practice. pp. 37–53.
+p16: Van Hulst, F., Ellis, R., Prager, K., Msika, J., 2020. Using co-constructed mental models to
+p16: understand stakeholder perspectives on agroecology. Int. J. Agric. Sustainability.
+p16: https://doi.org/10.1080/14735903.2020.1743553.
+p16: Vasconez, J.P., Kantor, G.A., Auat Cheein, F.A., 2019. Human–robot interaction in agriculture: a survey and current challenges. Biosyst. Eng. 179, 35–48.
+p16: Verdouw, C.N., Beulens, A.J.M., van der Vorst, J.G.A.J., 2013. Virtualisation of floricultural supply chains: a review from an internet of things perspective. Comput.
+p16: Electron. Agric. 99, 160–175.
+p16: Verdouw, C., Wolfert, S., Tekinerdogan, B., 2016a. Internet of things in agriculture. CAB
+p16: reviews: perspectives in agriculture, veterinary science, nutrition and natural resources. CABI 11, 35.
+p16: Verdouw, C.N., Wolfert, J., Beulens, A.J.M., Rialland, A., 2016b. Virtualization of food
+p16: supply chains with the internet of things. J. Food Eng. 176, 128–136.
+p16: Vik, J., Stræte, E.P., Hansen, B.G., Nærland, T., 2019. The political robot – the structural
+p16: consequences of automated milking systems (AMS) in Norway. Njas - Wageningen J.
+p16: Life Sci. 100305. https://doi.org/10.1016/j.njas.2019.100305.
+p16: Voon, S.L., An, J., Wong, G., Zhang, Y., Chua, C.K., 2019. 3D food printing: a categorised
+p16: review of inks and their development. Virtual Phys. Prototyp. 14, 203–218.
+p16: Wathes, C.M., Kristensen, H.H., Aerts, J.M., Berckmans, D., 2008. Is precision livestock
+p16: 
+p16: 15
+p16: 
+p17: ===== PDF p17 =====
+p17: NJAS - Wageningen Journal of Life Sciences 90–91 (2019) 100315
+p17: 
+p17: L. Klerkx, et al.
+p17: farming an engineer’s daydream or nightmare, an animal’s friend or foe, and a
+p17: farmer’s panacea or pitfall? Comput. Electron. Agric. 64, 2–10.
+p17: Weersink, A., Fraser, E., Pannell, D., Duncan, E., Rotz, S., 2018. Opportunities and
+p17: challenges for big data in agricultural and environmental analysis. Annu. Rev.
+p17: Resour. Economics 10, 19–37.
+p17: West, J., 2018. A prediction model framework for cyber-attacks to precision agriculture
+p17: technologies. J. Agric. Food Inf. 19, 307–330.
+p17: Wettenhall, R., 2003. The rhetoric and reality of public-private partnerships. Public
+p17: Organ. Rev. 3, 77–107. https://doi.org/10.1023/A:1023000128175.
+p17: Wieczorek, A.J., Hekkert, M.P., 2012. Systemic instruments for systemic innovation
+p17: problems: a framework for policy makers and innovation scholars. Sci. Public Policy
+p17: 39, 74–87.
+p17: Wiseman, L., Sanderson, J., Zhang, A., Jakku, E., 2019. Farmers and their data: an examination of farmers’ reluctance to share their data through the lens of the laws
+p17: impacting smart farming. Njas - Wageningen J. Life Sci. https://doi.org/10.1016/j.
+p17: njas.2019.04.007.
+p17: Wolf, S., Just, D., Zilberman, D., 2001. Between data and decisions: the organization of
+p17: agricultural economic information systems. Res. Policy 30, 121–141.
+p17: Wolf, S.A., Buttel, F.H., 1996. The political economy of precision farming. Am. J. Agric.
+p17: Econ. 78, 1269–1274.
+p17: Wolf, S.A., Wood, S.D., 1997. Precision farming: environmental legitimation,
+p17: 
+p17: commodification of information, and industrial coordination. Rural Sociol. 62,
+p17: 180–206.
+p17: Wolfert, S., Ge, L., Verdouw, C., Bogaardt, M.-J., 2017. Big data in smart farming – a
+p17: review. Agric. Syst. 153, 69–80.
+p17: World Bank, 2017. ICT In Agriculture: Connecting Smallholders to Knowledge, Networks,
+p17: and Institutions. World Bank Group, Washington, D.C.
+p17: World Bank, 2019. Future of Food - Harnessing Digital Technologies to Improve Food
+p17: System Outcomes. World Bank, Washington D.C.
+p17: Wyche, S., Steinfield, C., 2016. Why Don’t Farmers Use Cell Phones to Access Market
+p17: Prices? Technology Affordances and Barriers to Market Information Services
+p17: Adoption in Rural Kenya. Inf. Technol. Dev. 22, 320–333. https://doi.org/10.1080/
+p17: 02681102.2015.1048184.
+p17: Yeates, J.W., 2017. How good? Ethical criteria for a ‘Good Life’ for farm animals. J. Agric.
+p17: Environ. Ethics 30 (1), 23–35. https://doi.org/10.1007/s10806-017-9650-2.
+p17: Yoo, 2010. Computing in Everyday Life: A Call for Research on Experiential Computing.
+p17: MIS Quarterly. pp. 34.
+p17: Zhang, D., Wei, B., 2017. Robotics and Mechatronics for Agriculture. CRC Press, Boca
+p17: Raton.
+p17: Zhao, G., Liu, S., Lopez, C., Lu, H., Elgueta, S., Chen, H., Boshkoska, B.M., 2019.
+p17: Blockchain technology in agri-food value chain management: a synthesis of applications, challenges and future research directions. Comput. Ind. 109, 83–99.
+p17: 
+p17: 16
+p17: 
+p17: 

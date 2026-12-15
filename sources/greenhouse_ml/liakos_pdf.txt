@@ -1,0 +1,3174 @@
+sensors
+Review
+
+Machine Learning in Agriculture: A Review
+Konstantinos G. Liakos 1 , Patrizia Busato 2 , Dimitrios Moshou 1,3 , Simon Pearson 4 ID
+and Dionysis Bochtis 1, * ID
+1
+
+2
+3
+4
+
+*
+
+Institute for Bio-Economy and Agri-Technology (IBO), Centre of Research and
+Technology—Hellas (CERTH), 6th km Charilaou-Thermi Rd, GR 57001 Thessaloniki, Greece;
+k.liakos@certh.gr (K.G.L.); dmoshou@auth.gr (D.M.)
+Department of Agriculture, Forestry and Food Sciences (DISAFA), Faculty of Agriculture,
+University of Turin, Largo Braccini 2, 10095 Grugliasco, Italy; patrizia.busato@unito.it
+Agricultural Engineering Laboratory, Faculty of Agriculture, Aristotle University of Thessaloniki,
+54124 Thessaloniki, Greece
+Lincoln Institute for Agri-food Technology (LIAT), University of Lincoln, Brayford Way, Brayford Pool,
+Lincoln LN6 7TS, UK, spearson@lincoln.ac.uk
+Correspondence: d.bochtis@certh.gr; Tel.: +30-2310-498210
+
+Received: 27 June 2018; Accepted: 7 August 2018; Published: 14 August 2018
+
+
+
+
+Abstract: Machine learning has emerged with big data technologies and high-performance computing
+to create new opportunities for data intensive science in the multi-disciplinary agri-technologies
+domain. In this paper, we present a comprehensive review of research dedicated to applications
+of machine learning in agricultural production systems. The works analyzed were categorized in
+(a) crop management, including applications on yield prediction, disease detection, weed detection
+crop quality, and species recognition; (b) livestock management, including applications on animal
+welfare and livestock production; (c) water management; and (d) soil management. The filtering
+and classification of the presented articles demonstrate how agriculture will benefit from machine
+learning technologies. By applying machine learning to sensor data, farm management systems are
+evolving into real time artificial intelligence enabled programs that provide rich recommendations
+and insights for farmer decision support and action.
+Keywords: crop management; water management; soil management; livestock management; artificial
+intelligence; planning; precision agriculture
+
+1. Introduction
+Agriculture plays a critical role in the global economy. Pressure on the agricultural system will
+increase with the continuing expansion of the human population. Agri-technology and precision
+farming, now also termed digital agriculture, have arisen as new scientific fields that use data
+intense approaches to drive agricultural productivity while minimizing its environmental impact.
+The data generated in modern agricultural operations is provided by a variety of different sensors that
+enable a better understanding of the operational environment (an interaction of dynamic crop, soil,
+and weather conditions) and the operation itself (machinery data), leading to more accurate and faster
+decision making.
+Machine learning (ML) has emerged together with big data technologies and high-performance
+computing to create new opportunities to unravel, quantify, and understand data intensive processes
+in agricultural operational environments. Among other definitions, ML is defined as the scientific field
+that gives machines the ability to learn without being strictly programmed [1]. Year by year, ML applies
+in more and more scientific fields including, for example, bioinformatics [2,3], biochemistry [4,5],
+
+Sensors 2018, 18, 2674; doi:10.3390/s18082674
+
+www.mdpi.com/journal/sensors
+
+Sensors 2018, 18, 2674
+
+2 of 29
+
+medicine [6–8], meteorology [9–11], economic sciences [12–14], robotics [15,16], aquaculture [17,18],
+and food security [19,20], and climatology [21].
+In this paper, we present a comprehensive review of the application of ML in agriculture.
+A number of relevant papers are presented that emphasise key and unique features of popular
+ML models. The structure of the present work is as follows: the ML terminology, definition, learning
+tasks, and analysis are initially given in Section 2, along with the most popular learning models and
+algorithms. Section 3 presents the implemented methodology for the collection and categorization of
+the presented works. Finally, in Section 4, the advantages derived from the implementation of ML in
+agri-technology are listed, as well as the future expectations in the domain.
+Because of the large number of abbreviations used in the relative scientific works, Tables 1–4 list
+the abbreviations that appear in this work, categorized to ML models, algorithms, statistical measures,
+and general abbreviations, respectively.
+Table 1. Abbreviations for machine learning models.
+Abbreviation
+
+Model
+
+ANNs
+BM
+DL
+DR
+DT
+EL
+IBM
+SVMs
+
+artificial neural networks
+bayesian models
+deep learning
+dimensionality reduction
+decision trees
+ensemble learning
+instance based models
+support vector machines
+
+Table 2. Abbreviations for machine learning algorithms.
+Abbreviation
+
+Algorithm
+
+ANFIS
+Bagging
+BBN
+BN
+BPN
+CART
+CHAID
+CNNs
+CP
+DBM
+DBN
+DNN
+ELMs
+EM
+ENNs
+GNB
+GRNN
+KNN
+LDA
+LS-SVM
+LVQ
+LWL
+MARS
+MLP
+MLR
+MOG
+OLSR
+
+adaptive-neuro fuzzy inference systems
+bootstrap aggregating
+bayesian belief network
+bayesian network
+back-propagation network
+classification and regression trees
+chi-square automatic interaction detector
+convolutional neural networks
+counter propagation
+deep boltzmann machine
+deep belief network
+deep neural networks
+extreme learning machines
+expectation maximisation
+ensemble neural networks
+gaussian naive bayes
+generalized regression neural network
+k-nearest neighbor
+linear discriminant analysis
+least squares-support vector machine
+learning vector quantization
+locally weighted learning
+multivariate adaptive regression splines
+multi-layer perceptron
+multiple linear regression
+mixture of gaussians
+ordinary least squares regression
+
+Sensors 2018, 18, 2674
+
+3 of 29
+
+Table 2. Cont.
+Abbreviation
+
+Algorithm
+
+PCA
+PLSR
+RBFN
+RF
+SaE-ELM
+SKNs
+SOMs
+SPA-SVM
+SVR
+
+principal component analysis
+partial least squares regression
+radial basis function networks
+random forest
+self adaptive evolutionary-extreme learning machine
+supervised kohonen networks
+self-organising maps
+successive projection algorithm-support vector machine
+support vector regression
+
+Table 3. Abbreviations for statistical measures for the validation of machine learning algorithms.
+Abbreviation
+
+Measure
+
+APE
+MABE
+MAE
+MAPE
+MPE
+NS
+R
+R2
+RMSE
+RMSEP
+RPD
+RRMSE
+
+average prediction error
+mean absolute bias error
+mean absolute error
+mean absolute percentage error
+mean percentage error
+nash-sutcliffe coefficient
+radius
+coefficient of determination
+root mean squared error
+root mean square error of prediction
+relative percentage difference
+average relative root mean square error
+Table 4. General abbreviations.
+
+Abbreviation
+AUS
+Cd
+FBG
+HSV
+K
+MC
+Mg
+ML
+NDVI
+NIR
+OC
+Rb
+RGB
+TN
+UAV
+VIS-NIR
+
+aircraft unmanned system
+cadmium
+fiber bragg grating
+hue saturation value color space
+potassium
+moisture content
+magnesium
+machine learning
+normalized difference vegetation index
+near infrared
+organic carbon
+rubidium
+red green blue
+total nitrogen
+unmanned aerial vehicle
+visible-near infrared
+
+2. An Overview on Machine Learning
+2.1. Machine Learning Terminology and Definitions
+Typically, ML methodologies involves a learning process with the objective to learn from
+“experience” (training data) to perform a task. Data in ML consists of a set of examples. Usually,
+an individual example is described by a set of attributes, also known as features or variables. A feature
+can be nominal (enumeration), binary (i.e., 0 or 1), ordinal (e.g., A+ or B−), or numeric (integer, real
+
+Sensors 2018, 18, 2674
+
+4 of 29
+
+Sensors 2018, 18, x FOR PEER REVIEW
+
+4 of 31
+
+number, etc.). The performance of the ML model in a specific task is measured by a performance
+metric
+metricthat
+thatisisimproved
+improvedwith
+withexperience
+experienceover
+overtime.
+time.To
+Tocalculate
+calculatethe
+theperformance
+performanceof
+ofML
+MLmodels
+modelsand
+and
+algorithms,
+statistical
+andand
+mathematical
+models
+are used.
+After the
+endthe
+of the
+learning
+algorithms,various
+various
+statistical
+mathematical
+models
+are used.
+After
+end of
+the process,
+learning
+the
+trained
+can be
+used
+classify,
+orpredict,
+cluster or
+newcluster
+examples
+data)
+usingdata)
+the
+process,
+themodel
+trained
+model
+cantobe
+used topredict,
+classify,
+new (testing
+examples
+(testing
+experience
+obtained
+during
+the
+training
+process.
+Figure
+1
+shows
+a
+typical
+ML
+approach.
+using the experience obtained during the training process. Figure 1 shows a typical ML approach.
+
+Figure 1. A typical machine learning approach.
+Figure 1. A typical machine learning approach.
+
+ML
+MLtasks
+tasksare
+aretypically
+typicallyclassified
+classifiedinto
+intodifferent
+differentbroad
+broadcategories
+categoriesdepending
+dependingon
+onthe
+thelearning
+learningtype
+type
+(supervised/unsupervised),
+learning
+models
+(classification,
+regression,
+clustering,
+and
+dimensionality
+(supervised/unsupervised), learning models (classification, regression, clustering, and
+reduction),
+or thereduction),
+learning or
+models
+employed to
+implement
+thetoselected
+task.the selected task.
+dimensionality
+the learning
+models
+employed
+implement
+2.2.
+2.2.Tasks
+TasksofofLearning
+Learning
+ML
+MLtasks
+tasksare
+areclassified
+classifiedinto
+intotwo
+twomain
+maincategories,
+categories,that
+thatis,
+is,supervised
+supervisedand
+andunsupervised
+unsupervisedlearning,
+learning,
+depending
+on
+the
+learning
+signal
+of
+the
+learning
+system.
+In
+supervised
+learning,
+data
+are
+presented
+depending on the learning signal of the learning system. In supervised learning, data are presented
+with
+and
+thethe
+corresponding
+outputs,
+andand
+the the
+objective
+is toisconstruct
+a general
+rule that
+withexample
+exampleinputs
+inputs
+and
+corresponding
+outputs,
+objective
+to construct
+a general
+rule
+maps
+inputs to
+outputs.
+In some
+cases, cases,
+inputs can
+becan
+onlybe only
+partially
+available
+with some
+the of
+target
+that maps
+inputs to
+outputs.
+In some
+inputs
+partially
+available
+withofsome
+the
+outputs
+missing
+or
+given
+only
+as
+feedback
+to
+the
+actions
+in
+a
+dynamic
+environment
+(reinforcement
+target outputs missing or given only as feedback to the actions in a dynamic environment
+learning).
+In thelearning).
+supervised
+setting,
+the acquired
+(trained
+model)
+is used
+to predict
+the
+(reinforcement
+In the
+supervised
+setting,expertise
+the acquired
+expertise
+(trained
+model)
+is used
+to
+missing
+outputs
+(labels)
+for
+the
+test
+data.
+In
+unsupervised
+learning,
+however,
+there
+is
+no
+distinction
+predict the missing outputs (labels) for the test data. In unsupervised learning, however, there is no
+between
+training
+andtraining
+test setsand
+with
+data
+unlabeled.
+The learnerThe
+processes
+input datainput
+with data
+the
+distinction
+between
+test
+setsbeing
+with data
+being unlabeled.
+learner processes
+goal
+of
+discovering
+hidden
+patterns.
+with the goal of discovering hidden patterns.
+2.3. Analysis of Learning
+2.3. Analysis of Learning
+Dimensionality reduction (DR) is an analysis that is executed in both families of supervised
+Dimensionality reduction (DR) is an analysis that is executed in both families of supervised and
+and unsupervised learning types, with the aim of providing a more compact, lower-dimensional
+unsupervised learning types, with the aim of providing a more compact, lower‐dimensional
+representation of a dataset to preserve as much information as possible from the original data. It is
+representation of a dataset to preserve as much information as possible from the original data. It is
+usually performed prior to applying a classification or regression model in order to avoid the effects of
+usually performed prior to applying a classification or regression model in order to avoid the effects
+dimensionality. Some of the most common DR algorithms are the following: (i) principal component
+of dimensionality. Some of the most common DR algorithms are the following: (i) principal component
+analysis [22], (ii) partial least squares regression [23], and (iii) linear discriminant analysis [24].
+analysis [22], (ii) partial least squares regression [23], and (iii) linear discriminant analysis [24].
+2.4. Learning Models
+2.4. Learning Models
+The presentation of the learning models in ML is limited to the ones that have been implemented
+The presentation of the learning models in ML is limited to the ones that have been implemented
+in works presented in this review.
+in works presented in this review.
+2.4.1. Regression
+2.4.1. Regression
+Regression constitutes a supervised learning model, which aims to provide the prediction of an
+Regression
+constitutes
+supervised
+learningwhich
+model,
+aims
+to provide
+the prediction
+of an
+output
+variable according
+toathe
+input variables,
+arewhich
+known.
+Most
+known algorithms
+include
+output
+variable and
+according
+to the
+input [25],
+variables,
+which
+known.
+Most [26].
+known
+algorithms
+include
+linear
+regression
+logistic
+regression
+as well
+as are
+stepwise
+regression
+Also,
+more complex
+linear
+regression
+and
+logistic
+regression
+[25],
+as
+well
+as
+stepwise
+regression
+[26].
+Also,
+more
+complex
+regression algorithms have been developed, such as ordinary least squares regression [27], multivariate
+regression algorithms have been developed, such as ordinary least squares regression [27],
+multivariate adaptive regression splines [28], multiple linear regression, cubist [29], and locally
+estimated scatterplot smoothing [30].
+
+Sensors 2018, 18, 2674
+
+5 of 29
+
+adaptive regression splines [28], multiple linear regression, cubist [29], and locally estimated scatterplot
+smoothing [30].
+2.4.2. Clustering
+Clustering [31] is a typical application of unsupervised learning model, typically used to
+find natural groupings of data (clusters). Well established clustering techniques are the k-means
+technique [32], the hierarchical technique [33], and the expectation maximisation technique [34].
+2.4.3. Bayesian Models
+Bayesian models (BM) are a family of probabilistic graphical models in which the analysis is
+undertaken within the context of Bayesian inference. This type of model belongs to the supervised
+learning category and can be employed for solving either classification or regression problems.
+Naive bayes [35], gaussian naive bayes, multinomial naive bayes, bayesian network [36], mixture
+of gaussians [37], and bayesian belief network [38] are some of the most prominent algorithms in
+the literature.
+2.4.4. Instance Based Models
+Instance based models (IBM) are memory-based models that learn by comparing new examples
+with instances in the training database. They construct hypotheses directly from the data available,
+while they do not maintain a set of abstractions, and generate classification or regression predictions
+using only specific instances. The disadvantage of these models is that their complexity grows with
+data. The most common learning algorithms in this category are the k-nearest neighbor [39], locally
+weighted learning [40], and learning vector quantization [41].
+2.4.5. Decision Trees
+Decision trees (DT) are classification or regression models formulated in a tree-like
+architecture [42]. With DT, the dataset is progressively organized in smaller homogeneous subsets
+(sub-populations), while at the same time, an associated tree graph is generated. Each internal node
+of the tree structure represents a different pairwise comparison on a selected feature, whereas each
+branch represents the outcome of this comparison. Leaf nodes represent the final decision or prediction
+taken after following the path from root to leaf (expressed as a classification rule). The most common
+learning algorithms in this category are the classification and regression trees [43], the chi-square
+automatic interaction detector [44], and the iterative dichotomiser [45].
+2.4.6. Artificial Neural Networks
+Artificial neural networks (ANNs) are divided into two categories; “Traditional ANNs” and
+“Deep ANNs”.
+ANNs are inspired by the human brain functionality, emulating complex functions such as
+pattern generation, cognition, learning, and decision making [46]. The human brain consists of billions
+of neurons that inter-communicate and process any information provided. Similarly, an ANN as a
+simplified model of the structure of the biological neural network, consists of interconnected processing
+units organized in a specific topology. A number of nodes are arranged in multiple layers including
+the following:
+1.
+2.
+3.
+
+An input layer where the data is fed into the system,
+One or more hidden layers where the learning takes place, and
+An output layer where the decision/prediction is given.
+
+Sensors 2018, 18, 2674
+
+6 of 29
+
+ANNs are supervised models that are typically used for regression and classification problems.
+The learning algorithms commonly used in ANNs include the radial basis function networks [47],
+perceptron algorithms [48], back-propagation [49], and resilient back-propagation [50]. Also, a large
+number of ANN-based learning algorithms have been reported, such as counter propagation
+algorithms [51], adaptive-neuro fuzzy inference systems [52], autoencoder, XY-Fusion, and supervised
+Kohonen networks [53], as well as Hopfield networks [54], multilayer perceptron [55], self-organising
+maps [56], extreme learning machines [57], generalized regression neural network [58], ensemble neural
+networks or ensemble averaging, and self-adaptive evolutionary extreme learning machines [59].
+Deep ANNs are most widely referred to as deep learning (DL) or deep neural networks
+(DNNs) [60]. They are a relatively new area of ML research allowing computational models that
+are composed of multiple processing layers to learn complex data representations using multiple
+levels of abstraction. One of the main advantages of DL is that in some cases, the step of feature
+extraction is performed by the model itself. DL models have dramatically improved the state-of-the-art
+in many different sectors and industries, including agriculture. DNN’s are simply an ANN with
+multiple hidden layers between the input and output layers and can be either supervised, partially
+supervised, or even unsupervised. A common DL model is the convolutional neural network (CNN),
+where feature maps are extracted by performing convolutions in the image domain. A comprehensive
+introduction on CNNs is given in the literature [61]. Other typical DL architectures include deep
+Boltzmann machine, deep belief network [62], and auto-encoders [63].
+2.4.7. Support Vector Machines
+Support vector machines (SVMs) were first introduced in the work of [64] on the foundation of
+statistical learning theory. SVM is intrinsically a binary classifier that constructs a linear separating
+hyperplane to classify data instances. The classification capabilities of traditional SVMs can be
+substantially enhanced through transformation of the original feature space into a feature space of
+a higher dimension by using the “kernel trick”. SVMs have been used for classification, regression,
+and clustering. Based on global optimization, SVMs deal with overfitting problems, which appear
+in high-dimensional spaces, making them appealing in various applications [65,66]. Most used SVM
+algorithms include the support vector regression [67], least squares support vector machine [68],
+and successive projection algorithm-support vector machine [69].
+2.4.8. Ensemble Learning
+Ensemble learning (EL) models aim at improving the predictive performance of a given statistical
+learning or model fitting technique by constructing a linear combination of simpler base learner.
+Considering that each trained ensemble represents a single hypothesis, these multiple-classifier systems
+enable hybridization of hypotheses not induced by the same base learner, thus yielding better results in
+the case of significant diversity among the single models. Decision trees have been typically used as the
+base learner in EL models, for example, random forest [70], whereas a large number of boosting and
+bagging implementations have been also proposed, for example, boosting technique [71], adaboost [72],
+and bootstrap aggregating or bagging algorithm [73].
+3. Review
+The reviewed articles have been, on a first level, classified in four generic categories; namely, crop
+management, livestock management, water management, and soil management. The applications of
+ML in the crop section were divided into sub-categories including yield prediction, disease detection,
+weed detection crop quality, and species recognition. The applications of ML in the livestock section
+were divided into two sub-categories; animal welfare and livestock production.
+
+Sensors 2018, 18, 2674
+
+7 of 29
+
+The search engines implemented were Scopus, ScienceDirect and PubMed. The selected articles
+regard works presented solely in journal papers. Climate prediction, although very important for
+agricultural production, has not been included in the presented review, considering the fact that ML
+applications for climate prediction is a complete area by itself. Finally, all articles presented here regard
+the period from 2004 up to the present.
+3.1. Crop Management
+3.1.1. Yield Prediction
+Yield prediction, one of the most significant topics in precision agriculture, is of high importance
+for yield mapping, yield estimation, matching of crop supply with demand, and crop management to
+increase productivity. Examples of ML applications include in those in the works of [74]; an efficient,
+low-cost, and non-destructive method that automatically counted coffee fruits on a branch. The method
+calculates the coffee fruits in three categories: harvestable, not harvestable, and fruits with disregarded
+maturation stage. In addition, the method estimated the weight and the maturation percentage of the
+coffee fruits. The aim of this work was to provide information to coffee growers to optimise economic
+benefits and plan their agricultural work. Another study that used for yield prediction is that by
+the authors of [75], in which they developed a machine vision system for automating shaking and
+catching cherries during harvest. The system segments and detects occluded cherry branches with
+full foliage even when these are inconspicuous. The main aim of the system was to reduce labor
+requirements in manual harvesting and handling operations. In another study [76], authors developed
+an early yield mapping system for the identification of immature green citrus in a citrus grove under
+outdoor conditions. As all other relative studies, the aim of the study was to provide growers with
+yield-specific information to assist them to optimise their grove in terms of profit and increased yield.
+In another study [77], the authors developed a model for the estimation of grassland biomass (kg dry
+matter/ha/day) based on ANNs and multitemporal remote sensing data. Another study dedicated
+to yield prediction, and specifically to wheat yield prediction, was presented in another study [78].
+The developed method used satellite imagery and received crop growth characteristics fused with
+soil data for a more accurate prediction. The authors of [79] presented a method for the detection of
+tomatoes based on EM and remotely sensed red green blue (RGB) images, which were captured by an
+unmanned aerial vehicle (UAV). Also, in the work of [80], authors developed a method for the rice
+development stage prediction based on SVM and basic geographic information obtained from weather
+stations in China. Finally, a generalized method for agricultural yield predictions, was presented in
+another study [81]. The method is based on an ENN application on long-period generated agronomical
+data (1997–2014). The study regards regional predictions (specifically in in Taiwan) focused on the
+supporting farmers to avoid imbalances in market supply and demand caused or hastened by harvest
+crop quality.
+Table 5 summarizes the above papers for the case of yield prediction sub-category.
+
+Sensors 2018, 18, 2674
+
+8 of 29
+
+Table 5. Crop: yield prediction table.
+Article
+
+Crop
+
+Observed Features
+
+Functionality
+
+Models/Algorithms
+
+Results
+Harvestable:
+(1)
+
+[74]
+
+Coffee
+
+Forty-two (42) color features in digital
+images illustrating coffee fruits
+
+Automatic count of coffee
+fruits on a coffee branch
+
+(2)
+SVM
+
+Not harvestable:
+(1)
+
+[75]
+
+[76]
+
+Ripe/overripe: 82.54–87.83%
+visibility percentage
+Semi-ripe: 68.25–85.36%
+visibility percentage
+Unripe: 76.91–81.39%
+visibility percentage
+
+Cherry
+
+Colored digital images depicting leaves,
+branches, cherry fruits, and the background
+
+Detection of cherry
+branches with full foliage
+
+BM/GNB
+
+89.6% accuracy
+
+Green citrus
+
+Image features (form 20 × 20 pixels digital
+images of unripe green citrus fruits)
+such as coarseness, contrast, directionality,
+line-likeness, regularity, roughness,
+granularity, irregularity, brightness,
+smoothness, and fineness
+
+Identification of the number
+of immature green citrus
+fruit under natural
+outdoor conditions
+
+SVM
+
+80.4% accuracy
+
+ANN/ANFIS
+
+Moorepark:
+R2 = 0.85
+RMSE = 11.07
+Grange:
+R2 = 0.76
+RMSE = 15.35
+
+[77]
+
+Grass
+
+Vegetation indices, spectral bands of red
+and NIR
+
+Estimation of grassland
+biomass (kg dry
+matter/ha/day) for two
+managed grassland farms
+in Ireland; Moorepark
+and Grange
+
+[78]
+
+Wheat
+
+Normalized values of on-line predicted soil
+parameters and the satellite NDVI
+
+Wheat yield prediction
+within field variation
+
+ANN/SNKs
+
+81.65% accuracy
+
+[79]
+
+Tomato
+
+High spatial resolution RGB images
+
+Detection of tomatoes via
+RGB images captured
+by UAV
+
+Clustering/EM
+
+Recall: 0.6066
+Precision: 0.9191
+F-Measure: 0.7308
+
+Sensors 2018, 18, 2674
+
+9 of 29
+
+Table 5. Cont.
+Article
+
+Crop
+
+Observed Features
+
+Functionality
+
+Models/Algorithms
+
+[80]
+
+Rice
+
+Agricultural, surface weather, and soil
+physico-chemical data with yield or
+development records
+
+Rice development stage
+prediction and yield
+prediction
+
+SVM
+
+[81]
+
+General
+
+Agriculture data: meteorological,
+environmental, economic, and harvest
+
+Method for the accurate
+analysis for agricultural
+yield predictions
+
+ANN/ENN and
+BPN based
+
+Results
+Middle-season rice:
+Tillering stage:
+RMSE (kg h−1 m2 ) = 126.8
+Heading stage:
+RMSE (kg h−1 m2 ) = 96.4
+Milk stage:
+RMSE (kg h−1 m2 ) = 109.4
+Early rice:
+Tillering stage:
+RMSE (kg h−1 m2 ) = 88.3
+Heading stage:
+RMSE (kg h−1 m2 ) = 68.0
+Milk stage:
+RMSE (kg h−1 m2 ) = 36.4
+Late rice:
+Tillering stage:
+RMSE (kg h−1 m2 ) = 89.2
+Heading stage:
+RMSE (kg h−1 m2 ) = 69.7
+Milk stage:
+RMSE (kg h−1 m2 ) = 46.5
+1.3% error rate
+
+Sensors 2018, 18, 2674
+
+10 of 29
+
+3.1.2. Disease Detection
+Disease detection and yield prediction are the sub-categories with the higher number of articles
+presented in this review. One of the most significant concerns in agriculture is pest and disease
+control in open-air (arable farming) and greenhouse conditions. The most widely used practice
+in pest and disease control is to uniformly spray pesticides over the cropping area. This practice,
+although effective, has a high financial and significant environmental cost. Environmental impacts
+can be residues in crop products, side effects on ground water contamination, impacts on local
+wildlife and eco-systems, and so on. ML is an integrated part of precision agriculture management,
+where agro-chemicals input is targeted in terms of time and place. In the literature [82], a tool
+is presented for the detection and discrimination of healthy Silybum marianum plants and those
+infected by smut fungus Microbotyum silybum during vegetative growth. In the work of [83], authors
+developed a new method based on image processing procedure for the classification of parasites
+and the automatic detection of thrips in strawberry greenhouse environment, for real-time control.
+The authos of [84] presented a method for detection and screening of Bakanae disease in rice seedlings.
+More specifically, the aim of the study was the accurate detection of pathogen Fusarium fujikuroi for
+two rice cultivars. The automated detection of infected plants increased grain yield and was less
+time-consuming compared with naked eye examination.
+Wheat is one of the most economically significant crops worldwide. The last five studies presented
+in this sub-category are dedicated to the detection and discrimination between diseased and healthy
+wheat crops. The authors of [85] developed a new system for the detection of nitrogen stressed,
+and yellow rust infected and healthy winter wheat canopies based on hierarchical self-organizing
+classifier and hyperspectral reflectance imaging data. The study aimed at the accurate detection of these
+categories for a more effective usage of fungicides and fertilizers according to the plant’s needs. In the
+next case study [86], the development of a system was presented that automatically discriminated
+between water stressed Septoria tritici infected and healthy winter wheat canopies. The approach used
+an least squares (LS)-SVM classifier with optical multisensor fusion. The authors of [87] presented a
+method to detect either yellow rust infected or healthy wheat, based on ANN models and spectral
+reflectance features. The accurate detection of either infected or healthy plants enables the precise
+targeting of pesticides in the field. In the work of [88], a real time remote sensing system is presented
+for the detection of yellow rust infected and healthy wheat. The system is based on a self-organising
+map (SOM) neural network and data fusion of hyper-spectral reflection and multi-spectral fluorescence
+imaging. The goal of the study was the accurate detection, before it can visibly detected, of yellow
+rust infected winter wheat cultivar “Madrigal”. Finally, the authors of [89] presented a method for
+the simultaneous identification and discrimination of yellow rust infected, and nitrogen stressed and
+healthy wheat plants of cultivar “Madrigal”. The approach is based on an SOM neural network and
+hyperspectral reflectance imaging. The aim of the study was the accurate discrimination between
+the plant stress, which is caused by disease and nutrient deficiency stress under field conditions.
+Finally, the author of [90] presented a CNN-based method for the disease detection diagnosis based
+on simple leaves images with sufficient accuracy to classify between healthy and diseased leaves in
+various plants.
+Table 6 summarizes the above papers for the case of the disease detection sub-category.
+
+Sensors 2018, 18, 2674
+
+11 of 29
+
+Table 6. Crop: disease detection table.
+Author
+
+[82]
+
+[83]
+
+[84]
+
+[85]
+
+Crop
+
+Observed Features
+
+Functionality
+
+Models/Algorithms
+
+Results
+
+Silybum marianum
+
+Images with leaf spectra
+using a handheld visible
+and NIR spectrometer
+
+Detection and
+discrimination between
+healthy Silybum marianum
+plants and those that are
+infected by smut fungus
+Microbotyum silybum
+
+ANN/XY-Fusion
+
+95.16% accuracy
+
+Strawberry
+
+Region index: ratio of
+major diameter to minor
+diameter; and color
+indexes: hue, saturation,
+and intensify
+
+Classification of parasites
+and automatic detection
+of thrips
+
+SVM
+
+MPE = 2.25%
+
+Rice
+
+Morphological and color
+traits from healthy and
+infected from Bakanae
+disease, rice seedlings,
+for cultivars Tainan 11
+and Toyonishiki
+
+Detection of Bakanae
+disease, Fusarium fujikuroi,
+in rice seedlings
+
+SVM
+
+87.9% accuracy
+
+Wheat
+
+Hyperspectral reflectance
+imaging data
+
+Detection of nitrogen
+stressed, yellow rust
+infected and healthy
+winter wheat canopies
+
+ANN/XY-Fusion
+
+Nitrogen stressed: 99.63% accuracy
+Yellow rust: 99.83% accuracy
+Healthy: 97.27% accuracy
+Four scenarios:
+(1)
+
+[86]
+
+Wheat
+
+Spectral reflectance and
+fluorescence features
+
+Detection of water
+stressed, Septoria tritici
+infected, and healthy
+winter wheat canopies
+
+(2)
+SVM/LS-SVM
+(3)
+(4)
+
+Control treatment, healthy and well
+supplied with water: 100% accuracy
+Inoculated treatment, with Septoria
+tritici and well supplied with water:
+98.75% accuracy
+Healthy treatment and deficient water
+supply: 100% accuracy
+Inoculated treatment and deficient
+water supply: 98.7% accuracy
+
+Sensors 2018, 18, 2674
+
+12 of 29
+
+Table 6. Cont.
+Author
+
+Crop
+
+[87]
+
+Wheat
+
+Wheat
+
+[88]
+
+Observed Features
+
+Functionality
+
+Models/Algorithms
+
+Results
+
+Spectral reflectance
+features
+
+Detection of yellow rust
+infected and healthy
+winter wheat canopies
+
+ANN/MLP
+
+Yellow rust infected wheat: 99.4% accuracy
+Healthy: 98.9% accuracy
+
+Data fusion of
+hyper-spectral reflection
+and multi-spectral
+fluorescence imaging
+
+Detection of yellow rust
+infected and healthy
+winter wheat under field
+circumstances
+
+ANN/SOM
+
+Yellow rust infected wheat: 99.4% accuracy
+Healthy: 98.7% accuracy
+
+ANN/SOM
+
+Yellow rust infected wheat: 99.92% accuracy
+Nitrogen stressed: 100% accuracy
+Healthy: 99.39% accuracy
+
+DNN/CNN
+
+99.53% accuracy
+
+[89]
+
+Wheat
+
+Hyperspectral
+reflectance images
+
+Identification and
+discrimination of yellow
+rust infected, nitrogen
+stressed, and healthy
+winter wheat in
+field conditions
+
+[90]
+
+Generilized
+approach for various
+crops (25 in total)
+
+Simple leaves images
+of healthy and
+diseased plants
+
+Detection and diagnosis
+of plant diseases
+
+Sensors 2018, 18, 2674
+
+13 of 29
+
+3.1.3. Weed Detection
+Weed detection and management is another significant problem in agriculture. Many producers
+indicate weeds as the most important threat to crop production. The accurate detection of weeds is
+of high importance to sustainable agriculture, because weeds are difficult to detect and discriminate
+from crops. Again, ML algorithms in conjunction with sensors can lead to accurate detection and
+discrimination of weeds with low cost and with no environmental issues and side effects. ML for
+weed detection can enable the development of tools and robots to destroy weeds, which minimise
+the need for herbicides. Two studies on ML applications for weed detection issues in agriculture
+have been presented. In the first study [91], authors presented a new method based on counter
+propagation (CP)-ANN and multispectral images captured by unmanned aircraft systems (UAS) for
+the identification of Silybum marianum, a weed that is hard to eradicate and causes major loss on
+crop yield. In the second study [92], the authors developed a new method based on ML techniques
+and hyperspectral imaging, for crop and weed species recognition. More specifically, the authors
+created an active learning system for the recognition of Maize (Zea mayas), as crop plant species
+and Ranunculus repens, Cirsium arvense, Sinapis arvensis, Stellaria media, Tarraxacum officinale,
+Poa annua, Polygonum persicaria, Urtica dioica, Oxalis europaea, and Medicago lupulina as weed
+species. The main goal was the accurate recognition and discrimination of these species for economic
+and environmental purposes. In another study [93], the authors developed a weed detection method
+based on SVN in grassland cropping.
+Table 7 summarizes the above papers for the case of weed detection sub-category.
+Table 7. Crop: Weed detection table.
+Author
+
+Observed Features
+
+Functionality
+
+[91]
+
+Spectral bands of
+red, green, and NIR
+and texture layer
+
+Detection and
+mapping of
+Silybum marianum
+
+ANN/CP
+
+98.87% accuracy
+
+Spectral features
+from hyperspectral
+imaging
+
+Recognition and
+discrimination of
+Zea mays and
+weed species
+
+ANN/one-class
+SOM and
+Clustering/one-class
+MOG
+
+Zea mays: SOM = 100%
+accuracy MOG = 100%
+accuracy
+Weed species: SOM =
+53–94% accuracy
+MOG = 31–98% accuracy
+
+Camera images of
+grass and various
+weeds types
+
+Reporting on
+performance of
+classification
+methods for grass
+vs. weed detection
+
+SVN
+
+97.9% Again Rumex
+classification6
+94.65% Urtica
+classification
+95.1% for mixed
+weed and mixed
+weather conditions
+
+[92]
+
+[93]
+
+Models/Algorithms
+
+Results
+
+3.1.4. Crop Quality
+The penultimate sub-category for the crop category is studies developed for the identification
+of features connected with the crop quality. The accurate detection and classification of crop quality
+characteristics can increase product price and reduce waste. In the first study [94], the authors presented
+and developed a new method for the detection and classification of botanical and non-botanical
+foreign matter embedded inside cotton lint during harvesting. The aim of the study was quality
+improvement while the minimising fiber damage. Another study [95] regards pears production and,
+more specifically, a method was presented for the identification and differentiation of Korla fragrant
+pears into deciduous-calyx or persistent-calyx categories. The approach applied ML methods with
+hyperspectral reflectance imaging. The final study for this sub-category was by the authors of [96],
+in which a method was presented for the prediction and classification of the geographical origin for
+
+Sensors 2018, 18, 2674
+
+14 of 29
+
+rice samples. The method was based on ML techniques applied on chemical components of samples.
+More specifically, the main goal was the classification of the geographical origin of rice, for two
+different climate regions in Brazil; Goias and Rio Grande do Sul. The results showed that Cd, Rb, Mg,
+and K are the four most relevant chemical components for the classification of samples.
+Table 8 summarizes the above presented articles.
+Table 8. Crop: crop quality table.
+Author
+
+[94]
+
+[95]
+
+[96]
+
+Crop
+
+Observed Features
+
+Functionality
+
+Models/Algorithms
+
+Cotton
+
+Short wave infrared
+hyperspectral
+transmittance images
+depicting cotton along
+with botanical and
+non-botanical types of
+foreign matter
+
+Detection and
+classification of common
+types of botanical and
+non-botanical foreign
+matter that are embedded
+inside the cotton lint
+
+Pears
+
+Hyperspectral
+reflectance imaging
+
+Identification and
+differentiation of Korla
+fragrant pears into
+deciduous-calyx or
+persistent-calyx categories
+
+SVM/SPA-SVM
+
+Rice
+
+Twenty (20) chemical
+components that were
+found in composition of
+rice samples with
+inductively coupled
+plasma mass spectrometry
+
+Prediction and
+classification of
+geographical origin of a
+rice sample
+
+EL/RF
+
+SVM
+
+Results
+According to the
+optimal selected
+wavelengths,
+the classification
+accuracies are over
+95% for the spectra
+and the images.
+Deciduous-calyx pears:
+93.3% accuracy
+Persistent-calyx pears:
+96.7% accuracy
+
+93.83% accuracy
+
+3.1.5. Species Recognition
+The last sub-category of crop category is the species recognition. The main goal is the automatic
+identification and classification of plant species in order to avoid the use of human experts, as well as
+to reduce the classification time. A method for the identification and classification of three legume
+species, namely, white beans, red beans, and soybean, via leaf vein patterns has been presented in [97].
+Vein morphology carries accurate information about the properties of the leaf. It is an ideal tool for
+plant identification in comparison with color and shape.
+Table 9 summarizes the above study for the case of species recognition sub-category.
+Table 9. Crop: Species recognition.
+Author
+
+[97]
+
+Crop
+
+Observed
+Features
+
+Functionality
+
+Legume
+
+Vein leaf
+images of white
+and red beans
+as well as and
+soybean
+
+Identification and
+classification of three
+legume species:
+soybean, and white
+and red bean
+
+Models/Algorithms
+
+Results
+
+DL/CNN
+
+White bean: 90.2%
+accuracy
+Red bean: 98.3%
+accuracy
+Soybean: 98.8%
+accuracy for five
+CNN layers
+
+3.2. Livestock Management
+The livestock category consists of two sub-categories, namely, animal welfare and livestock
+production. Animal welfare deals with the health and wellbeing of animals, with the main application
+of ML in monitoring animal behaviour for the early detection of diseases. On the other hand, livestock
+production deals with issues in the production system, where the main scope of ML applications is the
+accurate estimation of economic balances for the producers based on production line monitoring.
+
+Sensors 2018, 18, 2674
+
+15 of 29
+
+3.2.1. Animal Welfare
+Several articles are reported to belong to the animal welfare sub-category. In the first article [98],
+a method is presented for the classification of cattle behaviour based on ML models using data collected
+by collar sensors with magnetometers and three-axis accelerometers. The aim of the study was the
+prediction of events such as the oestrus and the recognition of dietary changes on cattle. In the second
+article [99], a system was presented for the automatic identification and classification of chewing
+patterns in calves. The authors created a system based on ML applying data from chewing signals of
+dietary supplements, such as hay and ryegrass, combined with behaviour data, such as rumination
+and idleness. Data was collected by optical FBG sensors. In another study [100], an automated
+monitoring system based on ML was presented for animal behavior tracking, including tracking of
+animal movements by depth video cameras, for monitoring various activities of the animal (standing,
+moving, feeding, and drinking).
+Table 10 summarizes the features of the above presented articles.
+3.2.2. Livestock Production
+The sub-category of livestock production regards studies developed for the accurate prediction
+and estimation of farming parameters to optimize the economic efficiency of the production system.
+This sub-category consists of the presentation of four articles, three with cattle production and one for
+hens’ eggs production. In the work of [101], a method for the prediction of the rumen fermentation
+pattern from milk fatty acids was presented. The main aim of the study was to achieve the most
+accurate prediction of rumen fermentations, which play a significant role for the evaluation of diets for
+milk production. In addition, this work showed that milk fatty acids have ideal features to predict
+the molar proportions of volatile fatty acids in the rumen. The next study [102] was related to hen
+production. Specifically, a method based on SVM model was presented for the early detection and
+warning of problems in the commercial production of eggs. Based on SVM methods [103], a method for
+the accurate estimation of bovine weight trajectories over time was presented. The accurate estimation
+of cattle weights is very important for breeders. The last article of the section [104] deals with the
+development of a function for the prediction of carcass weight for beef cattle of the Asturiana de los
+Valles breed based on SVR models and zoometric measurements features. The results show that the
+presented method can predict carcass weights 150 days prior to the slaughter day. The authors of [105]
+presented a method based on convolutional neural networks (CNNs) applied in digital images for
+pig face recognition. The main aim of the research was the identification of animals without the need
+for radio frequency identification (RFID) tags, which involve a distressing activity for the animal, are
+limited in their range, and are a time-consuming method.
+Table 11 summarizes the features of the above presented works.
+3.3. Water Management
+Water management in agricultural production requires significant efforts and plays a significant
+role in hydrological, climatological, and agronomical balance.
+
+Sensors 2018, 18, 2674
+
+16 of 29
+
+Table 10. Livestock: animal welfare.
+Author
+
+[98]
+
+[99]
+
+[100]
+
+Animal Species
+
+Observed Features
+
+Cattle
+
+Features like grazing,
+ruminating, resting,
+and walking, which were
+recorded using collar
+systems with three-axis
+accelerometer and
+magnetometer
+
+Classification of
+cattle behaviour
+
+Calf
+
+Data: chewing signals
+from dietary supplement,
+Tifton hay, ryegrass,
+rumination, and idleness.
+Signals were collected
+from optical FBG sensors
+
+Identification and
+classification of chewing
+patterns in calves
+
+3D motion data by using
+two depth cameras
+
+Animal tracking and
+behavior annotation of the
+pigs to measure
+behavioral changes in
+pigs for welfare and
+health monitoring
+
+Pigs
+
+Functionality
+
+Models/Algorithms
+
+Results
+
+EL/Bagging with
+tree learner
+
+96% accuracy
+
+DT/C4.5
+
+94% accuracy
+
+BM: Gaussian Mixture
+Models (GMMs)
+
+Animal tracking: mean multi-object tracking
+precision (MOTP) = 0.89 accuracy behavior
+annotation: standing: control R2 = 0.94,
+treatment R2 = 0.97 feeding: control
+R2 = 0.86, treatment R2 = 0.49
+
+Sensors 2018, 18, 2674
+
+17 of 29
+
+Table 11. Livestock: livestock production table.
+Author
+
+Animal Species
+
+[101]
+
+Cattle
+
+Functionality
+
+Models/Algorithms
+
+Milk fatty acids
+
+Prediction of rumen
+fermentation pattern from
+milk fatty acids
+
+ANN/BPN
+
+Hens
+
+Six (6) features, which
+were created from
+mathematical models
+related to farm’s egg
+production line and
+collected over a period
+of seven (7) years.
+
+Early detection and
+warning of problems in
+production curves of
+commercial hens eggs
+
+SVM
+
+98% accuracy
+
+Bovine
+
+Geometrical relationships
+of the trajectories of
+weights along the time
+
+Estimation of cattle
+weight trajectories for
+future evolution with only
+one or a few weights.
+
+SVM
+
+Angus bulls from Indiana Beef Evaluation Program:
+weights 1, MAPE = 3.9 + −3.0%
+Bulls from Association of Breeder of Asturiana de
+los Valles: weights 1, MAPE = 5.3 + −4.4%
+Cow from Wokalup Selection Experiment in
+Western Australia: weights 1, MAPE = 9.3 + −6.7%
+
+[104]
+
+Cattle
+
+Zoometric measurements
+of the animals 2 to 222
+days before the slaughter
+
+Prediction of carcass
+weight for beef cattle 150
+days before the slaughter
+day
+
+SVM/SVR
+
+[105]
+
+Pigs
+
+1553 color images with
+pigs faces
+
+Pigs face recognition
+
+[102]
+
+[103]
+
+Observed Features
+
+DNNs: Convolutional
+Neural Networks (CNNs)
+
+Results
+Acetate:
+RMSE = 2.65%
+Propionate: RMSE = 7.67%
+Butyrate: RMSE = 7.61%
+
+Average MAPE = 4.27%
+
+96.7% Accuracy
+
+Sensors 2018, 18, 2674
+
+18 of 29
+
+This section consists of four studies that were mostly developed for the estimation of daily, weekly,
+or monthly evapotranspiration. The accurate estimation of evapotranspiration is a complex process
+and is of a high importance for resource management in crop production, as well as for the design
+and the operation management of irrigation systems. In another study [106], the authors developed a
+computational method for the estimation of monthly mean evapotranspiration for arid and semi-arid
+regions. It used monthly mean climatic data of 44 meteorological stations for the period 1951–2010.
+In another study dedicated to ML applications on agricultural water management [107], two scenarios
+were presented for the estimation of the daily evapotranspiration from temperature data collected
+from six meteorological stations of a region during the long period (i.e., 1961–2014). Finally, in another
+study [108], authors developed a method based on ELM model fed with temperature data for the
+weekly estimation of evapotranspiration for two meteorological weather stations. The purpose was
+the accurate estimation of weekly evapotranspiration in arid regions of India based on limited data
+scenario for crop water management.
+Daily dew point temperature, on the other hand, is a significant element for the identification of
+expected weather phenomena, as well as for the estimation of evapotranspiration and evaporation.
+In another article [109], a model is presented for the prediction of daily dew point temperature, based
+on ML. The weather data were collected from two different weather stations.
+Table 12 summarizes the above papers for the case of the water management sub-category.
+3.4. Soil Management
+The final category of this review concerns ML application on prediction-identification of
+agricultural soil properties, such as the estimation of soil drying, condition, temperature, and moisture
+content. Soil is a heterogeneous natural resource, with complex processes and mechanisms that are
+difficult to understand. Soil properties allow researchers to understand the dynamics of ecosystems
+and the impingement in agriculture. The accurate estimation of soil conditions can lead to improved
+soil management. Soil temperature alone plays a significant role for the accurate analysis of the
+climate change effects of a region and eco-environmental conditions. It is a significant meteorological
+parameter controlling the interactive processes between ground and atmosphere. In addition, soil
+moisture has an important role for crop yield variability. However, soil measurements are generally
+time-consuming and expensive, so a low cost and reliable solution for the accurate estimation of soil
+can be achieved with the usage of computational analysis based on ML techniques. The first study for
+this last sub-category is the work of [110]. More specifically, this study presented a method for the
+evaluation of soil drying for agricultural planning. The method accurately evaluates the soil drying,
+with evapotranspiration and precipitation data, in a region located in Urbana, IL of the United States.
+The goal of this method was the provision of remote agricultural management decisions. The second
+study [111] was developed for the prediction of soil condition. In particular, the study presented the
+comparison of four regression models for the prediction of soil organic carbon (OC), moisture content
+(MC), and total nitrogen (TN). More specifically, the authors used a visible-near infrared (VIS-NIR)
+spectrophotometer to collect soil spectra from 140 unprocessed and wet samples of the top layer of
+Luvisol soil types. The samples were collected from an arable field in Premslin, Germany in August
+2013, after the harvest of wheat crops. They concluded that the accurate prediction of soil properties
+can optimize soil management. In a third study [112], the authors developed a new method based on a
+self adaptive evolutionary-extreme learning machine (SaE-ELM) model and daily weather data for
+the estimation of daily soil temperature at six different depths of 5, 10, 20, 30, 50, and 100 cm in two
+different in climate conditions regions of Iran; Bandar Abbas and Kerman. The aim was the accurate
+estimation of soil temperature for agricultural management. The last study [113] presented a novel
+method for the estimation of soil moisture, based on ANN models using data from force sensors on a
+no-till chisel opener.
+Table 13 summarizes the above papers for the case of soil management sub-category.
+
+Sensors 2018, 18, 2674
+
+19 of 29
+
+Table 12. Water: Water management table.
+Author
+
+[106]
+
+[107]
+
+[108]
+
+[109]
+
+Property
+
+Observed Features
+
+Functionality
+
+Models/Algorithms
+
+Evapotranspiration
+
+Data such as maximum,
+minimum, and mean
+temperature; relative
+humidity; solar radiation;
+and wind speed
+
+Estimation of monthly
+mean reference
+evapotranspiration arid
+and semi-arid regions
+
+Regression/MARS
+
+Evapotranspiration
+
+Temperature data:
+maximum and minimum
+temperature, air
+temperature at 2 m height,
+mean relative humidity,
+wind speed at 10 m height,
+and sunshine duration
+
+Estimation of daily
+evapotranspiration for
+two scenarios (six regional
+meteorological stations).
+Scenario A: Models
+trained and tested from
+local data of each Station
+(2). Scenario B: Models
+trained from pooled data
+from all stations
+
+Evapotranspiration
+
+Locally maximum and
+minimum air temperature,
+extraterrestrial radiation,
+and extrinsic
+evapotranspiration
+
+Estimation of weekly
+evapotranspiration based
+on data from two
+meteorological
+weather stations
+
+Daily dew point
+temperature
+
+Weather data such as
+average air temperature,
+relative humidity,
+atmospheric pressure,
+vapor pressure,
+and horizontal global
+solar radiation
+
+Prediction of daily dew
+point temperature
+
+(1)
+(2)
+
+Scenario
+ANN/ELM
+Scenario
+ANN/GRNN
+
+Results
+MAE = 0.05
+RMSE = 0.07
+R = 0.9999
+
+(1)
+(2)
+
+Scenario A: RRMSE = 0.198 MAE =
+0.267 mm d−1 NS = 0.891
+Scenario B: RRMSE = 0.194 MAE =
+0.263 mm d−1 NS = 0.895
+
+ANN/ELM
+
+Station A: RMSE = 0.43 mm d−1
+Station B: RMSE = 0.33 mm d−1
+
+ANN/ELM
+
+Region case A:
+MABE = 0.3240 ◦ C
+RMSE = 0.5662 ◦ C
+R = 0.9933
+Region case B:
+MABE = 0.5203 ◦ C
+RMSE = 0.6709 ◦ C
+R = 0.9877
+
+Sensors 2018, 18, 2674
+
+20 of 29
+
+Table 13. Soil management table.
+Author
+
+Property
+
+Observed Features
+
+Functionality
+
+Models/Algorithms
+
+[110]
+
+Soil drying
+
+Precipitation and
+potential
+evapotranspiration data
+
+Evaluation of soil drying
+for agricultural planning
+
+IBM/KNN and ANN/BP
+
+[111]
+
+Soil condition
+
+140 soil samples from top
+soil layer of an arable field
+
+Prediction of soil OC, MC,
+and TN
+
+SVM/LS-SVM and
+Regression/Cubist
+
+OC: RMSEP = 0.062% & RPD = 2.20 (LS-SVM)
+MC: RMSEP = 0.457% & RPD = 2.24 (LS-SVM)
+TN: RMSEP = 0.071% & RPD = 1.96 (Cubist)
+
+Soil temperature
+
+Daily weather data:
+maximum, minimum,
+and average air
+temperature; global solar
+radiation; and
+atmospheric pressure.
+Data were collected for
+the period of 1996–2005
+for Bandar Abbas and for
+the period of 1998–2004
+for Kerman
+
+Estimation of soil
+temperature for six (6)
+different depths 5, 10, 20,
+30, 50, and 100 cm, in two
+different in climate
+conditions Iranian regions;
+Bandar Abbas and
+Kerman
+
+ANN/SaE-ELM
+
+Bandar Abbas station:
+MABE = 0.8046 to 1.5338 ◦ C
+RMSE = 1.0958 to 1.9029 ◦ C
+R = 0.9084 to 0.9893
+Kerman station:
+MABE = 1.5415 to 2.3422 ◦ C
+RMSE = 2.0017 to 2.9018 ◦ C
+R = 0.8736 to 0.9831 depending on the depth
+
+[112]
+
+[113]
+
+Soil moisture
+
+Dataset of forces acting on
+a chisel and speed
+
+Estimation of soil
+moisture
+
+ANN/MLP and RBF
+
+Results
+Both performed with 91–94% accuracy
+
+MLP:
+RMSE = 1.27%
+R2 = 0.79
+APE = 3.77%
+RBF:
+RMSE = 1.30%
+R2 = 0.80
+APE = 3.75%
+
+Sensors 2018, 18, 2674
+Sensors 2018, 18, x FOR PEER REVIEW
+
+21 of 29
+23 of 31
+
+4. Discussion
+Discussion and
+and Conclusions
+Conclusions
+4.
+The number
+number of
+of articles
+articles included
+included in
+in this
+this review
+review was
+was 40
+40 in
+in total.
+total. Twenty‐five
+Twenty-five (25)
+(25) of
+of the
+the presented
+presented
+The
+articles
+were
+published
+in
+the
+journal
+«Computer
+and
+Electronics
+in
+Agriculture»,
+six
+were
+published
+articles were published in the journal «Computer and Electronics in Agriculture», six were published
+in the
+thejournal
+journalofof
+«Biosystems
+Engineering»,
+andrest
+theofrest
+of the articles
+were published
+to the
+in
+«Biosystems
+Engineering»,
+and the
+the articles
+were published
+to the following
+following
+journals:
+«Sensors»,
+«Sustainability»,
+«Real-Time
+Imagining»,
+«Precision
+Agriculture»,
+journals: «Sensors», «Sustainability», «Real‐Time Imagining», «Precision Agriculture», «Earth
+«Earth
+Observations
+and Remote
+Sensing»,
+Journal
+of Biological
+Sciences»,
+«Scientific
+Reports»,
+Observations
+and Remote
+Sensing»,
+«Saudi«Saudi
+Journal
+of Biological
+Sciences»,
+«Scientific
+Reports»,
+and
+and «Computers
+in Industry».
+Among
+the articles,
+of them
+related
+to applications
+of ML
+«Computers
+in Industry».
+Among
+the articles,
+eighteight
+of them
+are are
+related
+to applications
+of ML
+in
+in livestock
+management,
+four
+articles
+related
+to applications
+of ML
+in water
+management,
+livestock
+management,
+four
+articles
+areare
+related
+to applications
+of ML
+in water
+management,
+fourfour
+are
+are related
+to soil
+management,
+while
+largest
+number
+them(i.e.,
+(i.e.,2424articles)
+articles) are
+are related
+related to
+to
+related
+to soil
+management,
+while
+thethe
+largest
+number
+ofofthem
+applications of
+ofof
+thethe
+articles
+according
+to
+applications
+of ML
+ML in
+incrop
+cropmanagement.
+management.Figure
+Figure22presents
+presentsthe
+thedistribution
+distribution
+articles
+according
+these
+application
+domains
+and
+to
+the
+defined
+sub-categories.
+to these application domains and to the defined sub‐categories.
+
+LIVESTOCK
+Animal welfare
+
+19%
+
+Livestock production
+
+12%
+
+Yield prediction
+Disease detection
+
+20%
+
+7%
+SOIL
+
+10%
+
+10%
+
+Weed detection
+Crop quality
+Species recognition
+Water management
+
+10%
+10%
+WATER
+
+22%
+
+3%
+8%
+
+61%
+8%
+
+CROP
+
+Soil management
+
+Figure 2. Pie chart presenting the papers according to the application domains.
+Figure 2. Pie chart presenting the papers according to the application domains.
+
+From the analysis of these articles, it was found that eight ML models have been implemented
+FromMore
+the analysis
+of thesefive
+articles,
+was found
+thatimplemented
+eight ML models
+been implemented
+in
+in total.
+specifically,
+ML itmodels
+were
+in have
+the approaches
+on crop
+total. More specifically,
+MLpopular
+models were
+implemented
+in the
+approaches
+on crop
+management,
+management,
+where thefive
+most
+models
+were ANNs
+(with
+most frequent
+crop
+at hand—
+where
+the
+most
+popular
+models
+were
+ANNs
+(with
+most
+frequent
+crop
+at
+hand—wheat).
+In livestock
+wheat). In livestock management category, four ML models were implemented, with most
+popular
+management
+four ML
+modelslivestock
+were implemented,
+with most popular
+models
+being SVMs
+models
+beingcategory,
+SVMs (most
+frequent
+type at hand—cattle).
+For water
+management
+in
+(most
+frequent
+livestock
+type
+at
+hand—cattle).
+For
+water
+management
+in
+particular
+evapotranspiration
+particular evapotranspiration estimation, two ML models were implemented and the most frequently
+estimation, two
+ML models
+implemented
+and
+the most frequently
+were ANNs.
+implemented
+were
+ANNs. were
+Finally,
+in the soil
+management
+category,implemented
+four ML models
+were
+Finally,
+in the soil
+management
+category,
+four
+MLbeing
+models
+implemented,
+with the
+mosteight
+popular
+implemented,
+with the
+most popular
+one
+again
+thewere
+ANN model.
+In Figure
+3, the
+ML
+one
+again
+being
+the
+ANN
+model.
+In
+Figure
+3,
+the
+eight
+ML
+models
+with
+their
+total
+rates
+are
+presented,
+models with their total rates are presented, and in Figure 4 and Table 14, the ML models for all studies
+and in Figure
+and Table 14,arethe
+ML models
+for in
+allFigure
+studies5 and
+according
+to the
+the future
+sub-category
+are
+according
+to the4 sub‐category
+presented.
+Finally,
+Table 15,
+techniques
+that were used according to each sub‐category are presented (it is noting that the figure and table
+provide the same information in different demonstration purposes).
+
+Sensors 2018, 18, 2674
+
+22 of 29
+
+presented. Finally, in Figure 5 and Table 15, the future techniques that were used according to
+each sub-category are presented (it is noting that the figure and table provide the same information in
+different
+demonstration
+purposes).
+Sensors
+2018, 18, x
+FOR PEER REVIEW
+24 of 31
+Sensors 2018, 18, x FOR PEER REVIEW
+
+24 of 31
+
+Figure
+3.
+of
+learning
+(ML)
+models
+with
+their
+total
+rate.
+Figure
+3. Presentation
+Presentation
+of machine
+machine
+learning
+(ML)
+models
+with
+their
+total
+rate.
+Figure
+3. Presentation
+of machine
+learning
+(ML)
+models
+with
+their
+total
+rate.
+
+Figure 4. The total number of ML models according to each sub‐category of the four main categories.
+Figure
+4. The
+total
+number
+of ML
+models
+according
+to each
+sub‐category
+of the
+four
+main
+categories.
+Figure
+4. The
+total
+number
+of ML
+models
+according
+to each
+sub-category
+of the
+four
+main
+categories.
+
+Sensors 2018, 18, 2674
+
+23 of 29
+
+Sensors 2018, 18, x FOR PEER REVIEW
+
+Table 14. The total number of ML models according to each sub-category of the four main categories.
+
+25 of 31
+
+Table 14. The total number of ML models
+according
+to each sub‐category of the four main categories.
+ML Models
+Per Section
+Model
+
+Crop
+Yield
+Disease
+Weed
+Crop
+Prediction
+Detection
+Detection
+Yield
+Disease
+Weed
+1
+Prediction Detection Detection
+
+Model
+Bayesian
+models
+Support
+Bayesian
+vector
+models
+machines
+Support
+Ensemblevector
+machines
+learning
+Ensemble
+Artificial
+&
+Deep
+learning
+neural
+Artificial
+&
+networks
+Deep neural
+Regression
+networks
+Instance
+Regression
+based
+Instance
+models based
+models
+Decision
+trees trees
+Decision
+Clustering
+Clustering
+Total
+Total
+
+3
+
+1
+
+3
+
+3
+
+1
+
+3
+
+Livestock
+Water
+Soil
+ML ModelsSpecies
+Per SectionAnimal
+Crop
+Livestock
+Water
+Soil
+Water Management
+Soil
+Quality Recognition Welfare Livestock
+Production Management
+Crop
+Species
+Animal
+Livestock
+Water
+Soil
+1
+Quality Recognition Welfare
+Production Management Management
+
+1
+
+3
+
+1
+
+13
+
+6
+
+3
+
+2
+
+6
+
+1
+
+1
+1
+
+2
+
+1
+
+3
+
+1
+
+1
+3
+
+3
+
+2
+
+1
+
+4
+
+2
+
+1
+
+4
+
+4
+1
+
+1
+1
+
+4
+1
+1
+
+1
+1
+8
+
+1
+8
+
+9 9
+
+11
+44
+
+44
+
+11
+
+1
+
+3 3
+
+5 5
+
+5
+
+5
+
+7
+
+7
+
+Figure
+Data
+resources
+usage
+according
+to each
+sub‐category.
+NDVI—normalized
+difference
+Figure
+5. 5.
+Data
+resources
+usage
+according
+to each
+sub-category.
+NDVI—normalized
+difference
+vegetation
+index;
+NIR—near
+infrared.
+vegetation
+index;
+NIR—near
+infrared.
+Table
+Data
+resources
+usage
+according
+each
+sub‐category.
+Table
+15.15.
+Data
+resources
+usage
+according
+to to
+each
+sub-category.
+Feature Collection
+Feature Collection
+Crop
+Livestock
+Water
+Soil
+Crop
+Livestock
+Water
+Soil
+Feature
+Feature
+Disease
+Weed
+Crop
+Species Animal
+Animal Livestock
+Livestock
+Water
+YieldYield Disease
+Weed
+Crop
+Species
+Water
+Soil Soil
+Technique
+Technique
+PredictionDetection
+Detection Detection
+Detection Quality
+Quality recognition
+recognition Welfare
+Welfare Production
+ProductionManagement
+Management
+Management
+Prediction
+Management
+Digital
+Digital images
+images
+andand
+color
+4
+3
+1
+1
+1
+1
+4
+3
+1
+1
+1
+1
+color
+indexes
+indexes
+NIR
+1
+1
+1
+NIR
+1
+1
+1
+NDVI
+1
+NDVI
+1
+Data
+records
+2
+4
+Data
+records
+2
+2 2
+11
+2 2
+4 4
+4 4
+4
+Spectral
+Spectral
+2 2
+2 2
+Hyperspectral
+Hyperspectral
+4 4
+1 1
+22
+Fluoresence
+2 2
+Fluoresence
+
+Sensors 2018, 18, 2674
+
+24 of 29
+
+From the above figures and tables, we show that ML models have been applied in multiple
+applications for crop management (61%); mostly yield prediction (20%) and disease detection (22%).
+This trend in the applications distribution reflects the data intense applications within crop and
+high use of images (spectral, hyperspectral, NIR, etc.). Data analysis, as a mature scientific field,
+provides the ground for the development of numerous applications related to crop management
+because, in most cases, ML-based predictions can be extracted without the need for fusion of data from
+other resources. In contrast, when data recordings are involved, occasionally at the level of big data,
+the implementations of ML are less in number, mainly because of the increased efforts required for
+the data analysis task and not for the ML models per se. This fact partially explains the almost equal
+distribution of ML applications in livestock management (19%), water management (10%), and soil
+management (10%). It is also evident from the analysis that most of the studies used ANN and SVM
+ML models. More specifically, ANNs were used mostly for implementations in crop, water, and soil
+management, while SVMs were used mostly for livestock management.
+By applying machine learning to sensor data, farm management systems are evolving into real
+artificial intelligence systems, providing richer recommendations and insights for the subsequent
+decisions and actions with the ultimate scope of production improvement. For this scope, in the future,
+it is expected that the usage of ML models will be even more widespread, allowing for the possibility
+of integrated and applicable tools. At the moment, all of the approaches regard individual approaches
+and solutions and are not adequately connected with the decision-making process, as seen in other
+application domains. This integration of automated data recording, data analysis, ML implementation,
+and decision-making or support will provide practical tolls that come in line with the so-called
+knowledge-based agriculture for increasing production levels and bio-products quality.
+Author Contributions: Writing-Original Draft Preparation, K.G.L., D.B. and P.B.; Methodology, D.M., S.P.
+and P.B.; Investigation, K.G.L. and D.M.; Conceptualization D.B. and D.M.; Writing-Review & Editing, S.P.;
+Supervision, D.B.
+Funding: This review work was partly supported by the project “Research Synergy to address major challenges
+in the nexus: energy–environment–agricultural production (Food, Water, Materials)”—NEXUS, funded by the
+Greek Secretariat for Research and Technology (GSRT)—Pr. No. MIS 5002496.
+Conflicts of Interest: The authors declare no conflict of interest.
+
+References
+1.
+2.
+
+3.
+
+4.
+
+5.
+
+6.
+
+7.
+
+Samuel, A.L. Some Studies in Machine Learning Using the Game of Checkers. IBM J. Res. Dev. 1959, 44,
+206–226. [CrossRef]
+Kong, L.; Zhang, Y.; Ye, Z.Q.; Liu, X.Q.; Zhao, S.Q.; Wei, L.; Gao, G. CPC: Assess the protein-coding potential
+of transcripts using sequence features and support vector machine. Nucleic Acids Res. 2007, 35, 345–349.
+[CrossRef] [PubMed]
+Mackowiak, S.D.; Zauber, H.; Bielow, C.; Thiel, D.; Kutz, K.; Calviello, L.; Mastrobuoni, G.; Rajewsky, N.;
+Kempa, S.; Selbach, M.; et al. Extensive identification and analysis of conserved small ORFs in animals.
+Genome Biol. 2015, 16, 179. [CrossRef] [PubMed]
+Richardson, A.; Signor, B.M.; Lidbury, B.A.; Badrick, T. Clinical chemistry in higher dimensions:
+Machine-learning and enhanced prediction from routine clinical chemistry data. Clin. Biochem. 2016,
+49, 1213–1220. [CrossRef] [PubMed]
+Wildenhain, J.; Spitzer, M.; Dolma, S.; Jarvik, N.; White, R.; Roy, M.; Griffiths, E.; Bellows, D.S.; Wright, G.D.;
+Tyers, M. Prediction of Synergism from Chemical-Genetic Interactions by Machine Learning. Cell Syst. 2015,
+1, 383–395. [CrossRef] [PubMed]
+Kang, J.; Schwartz, R.; Flickinger, J.; Beriwal, S. Machine learning approaches for predicting radiation therapy
+outcomes: A clinician’s perspective. Int. J. Radiat. Oncol. Biol. Phys. 2015, 93, 1127–1135. [CrossRef]
+[PubMed]
+Asadi, H.; Dowling, R.; Yan, B.; Mitchell, P. Machine learning for outcome prediction of acute ischemic stroke
+post intra-arterial therapy. PLoS ONE 2014, 9, e88225. [CrossRef] [PubMed]
+
+Sensors 2018, 18, 2674
+
+8.
+
+9.
+
+10.
+11.
+
+12.
+13.
+14.
+15.
+16.
+17.
+
+18.
+
+19.
+
+20.
+21.
+
+22.
+23.
+24.
+25.
+26.
+27.
+28.
+29.
+30.
+31.
+32.
+33.
+
+25 of 29
+
+Zhang, B.; He, X.; Ouyang, F.; Gu, D.; Dong, Y.; Zhang, L.; Mo, X.; Huang, W.; Tian, J.; Zhang, S. Radiomic
+machine-learning classifiers for prognostic biomarkers of advanced nasopharyngeal carcinoma. Cancer Lett.
+2017, 403, 21–27. [CrossRef] [PubMed]
+Cramer, S.; Kampouridis, M.; Freitas, A.A.; Alexandridis, A.K. An extensive evaluation of seven machine
+learning methods for rainfall prediction in weather derivatives. Expert Syst. Appl. 2017, 85, 169–181.
+[CrossRef]
+Rhee, J.; Im, J. Meteorological drought forecasting for ungauged areas based on machine learning: Using
+long-range climate forecast and remote sensing data. Agric. For. Meteorol. 2017, 237–238, 105–122. [CrossRef]
+Aybar-Ruiz, A.; Jiménez-Fernández, S.; Cornejo-Bueno, L.; Casanova-Mateo, C.; Sanz-Justo, J.;
+Salvador-González, P.; Salcedo-Sanz, S. A novel Grouping Genetic Algorithm-Extreme Learning Machine
+approach for global solar radiation prediction from numerical weather models inputs. Sol. Energy 2016, 132,
+129–142. [CrossRef]
+Barboza, F.; Kimura, H.; Altman, E. Machine learning models and bankruptcy prediction. Expert Syst. Appl.
+2017, 83, 405–417. [CrossRef]
+Zhao, Y.; Li, J.; Yu, L. A deep learning ensemble approach for crude oil price forecasting. Energy Econ. 2017,
+66, 9–16. [CrossRef]
+Bohanec, M.; Kljajić Borštnar, M.; Robnik-Šikonja, M. Explaining machine learning models in sales predictions.
+Expert Syst. Appl. 2017, 71, 416–428. [CrossRef]
+Takahashi, K.; Kim, K.; Ogata, T.; Sugano, S. Tool-body assimilation model considering grasping motion
+through deep learning. Rob. Auton. Syst. 2017, 91, 115–127. [CrossRef]
+Gastaldo, P.; Pinna, L.; Seminara, L.; Valle, M.; Zunino, R. A tensor-based approach to touch modality
+classification by using machine learning. Rob. Auton. Syst. 2015, 63, 268–278. [CrossRef]
+López-Cortés, X.A.; Nachtigall, F.M.; Olate, V.R.; Araya, M.; Oyanedel, S.; Diaz, V.; Jakob, E.;
+Ríos-Momberg, M.; Santos, L.S. Fast detection of pathogens in salmon farming industry. Aquaculture
+2017, 470, 17–24. [CrossRef]
+Zhou, C.; Lin, K.; Xu, D.; Chen, L.; Guo, Q.; Sun, C.; Yang, X. Near infrared computer vision and neuro-fuzzy
+model-based feeding decision system for fish in aquaculture. Comput. Electron. Agric. 2018, 146, 114–124.
+[CrossRef]
+Fragni, R.; Trifirò, A.; Nucci, A.; Seno, A.; Allodi, A.; Di Rocco, M. Italian tomato-based products
+authentication by multi-element approach: A mineral elements database to distinguish the domestic
+provenance. Food Control 2018, 93, 211–218. [CrossRef]
+Maione, C.; Barbosa, R.M. Recent applications of multivariate data analysis methods in the authentication of
+rice and the most analyzed parameters: A review. Crit. Rev. Food Sci. Nutr. 2018, 1–12. [CrossRef] [PubMed]
+Fang, K.; Shen, C.; Kifer, D.; Yang, X. Prolongation of SMAP to Spatiotemporally Seamless Coverage of
+Continental U.S. Using a Deep Learning Neural Network. Geophys. Res. Lett. 2017, 44, 11030–11039.
+[CrossRef]
+Pearson, K. On lines and planes of closest fit to systems of points in space. Lond. Edinb. Dublin Philos. Mag.
+J. Sci. 1901, 2, 559–572. [CrossRef]
+Wold, H. Partial Least Squares. In Encyclopedia of Statistical Sciences; John Wiley & Sons: Chichester, NY, USA,
+1985; Volume 6, pp. 581–591, ISBN 9788578110796.
+Fisher, R.A. The use of multiple measures in taxonomic problems. Ann. Eugen. 1936, 7, 179–188. [CrossRef]
+Cox, D.R. The Regression Analysis of Binary Sequences. J. R. Stat. Soc. Ser. B 1958, 20, 215–242. [CrossRef]
+Efroymson, M.A. Multiple regression analysis. Math. Methods Digit. Comput. 1960, 1, 191–203. [CrossRef]
+Craven, B.D.; Islam, S.M.N. Ordinary least-squares regression. SAGE Dict. Quant. Manag. Res. 2011, 224–228.
+Friedman, J.H. Multivariate Adaptive Regression Splines. Ann. Stat. 1991, 19, 1–67. [CrossRef]
+Quinlan, J.R. Learning with continuous classes. Mach. Learn. 1992, 92, 343–348.
+Cleveland, W.S. Robust locally weighted regression and smoothing scatterplots. J. Am. Stat. Assoc. 1979, 74,
+829–836. [CrossRef]
+Tryon, R.C. Communality of a variable: Formulation by cluster analysis. Psychometrika 1957, 22, 241–260.
+[CrossRef]
+Lloyd, S.P. Least Squares Quantization in PCM. IEEE Trans. Inf. Theory 1982, 28, 129–137. [CrossRef]
+Johnson, S.C. Hierarchical clustering schemes. Psychometrika 1967, 32, 241–254. [CrossRef] [PubMed]
+
+Sensors 2018, 18, 2674
+
+34.
+35.
+36.
+37.
+38.
+39.
+40.
+41.
+42.
+43.
+44.
+45.
+46.
+47.
+48.
+49.
+50.
+
+51.
+52.
+53.
+54.
+55.
+56.
+57.
+58.
+59.
+60.
+61.
+62.
+63.
+
+26 of 29
+
+Dempster, A.P.; Laird, N.M.; Rubin, D.B. Maximum likelihood from incomplete data via the EM algorithm.
+J. R. Stat. Soc. Ser. B Methodol. 1977, 39, 1–38. [CrossRef]
+Russell, S.J.; Norvig, P. Artificial Intelligence: A Modern Approach; Prentice Hall: Upper Saddle River, NJ, USA,
+1995; Volume 9, ISBN 9780131038059.
+Pearl, J. Probabilistic Reasoning in Intelligent Systems. Morgan Kauffmann San Mateo 1988, 88, 552.
+Duda, R.O.; Hart, P.E. Pattern Classification and Scene Analysis; Wiley: Hoboken, NJ, USA, 1973; Volume 7,
+ISBN 0471223611.
+Neapolitan, R.E. Models for reasoning under uncertainty. Appl. Artif. Intell. 1987, 1, 337–366. [CrossRef]
+Fix, E.; Hodges, J.L. Discriminatory Analysis–Nonparametric discrimination consistency properties.
+Int. Stat. Rev. 1951, 57, 238–247. [CrossRef]
+Atkeson, C.G.; Moorey, A.W.; Schaalz, S.; Moore, A.W.; Schaal, S. Locally Weighted Learning. Artif. Intell.
+1997, 11, 11–73. [CrossRef]
+Kohonen, T. Learning vector quantization. Neural Netw. 1988, 1, 303. [CrossRef]
+Belson, W.A. Matching and Prediction on the Principle of Biological Classification. Appl. Stat. 1959, 8, 65–75.
+[CrossRef]
+Breiman, L.; Friedman, J.H.; Olshen, R.A.; Stone, C.J. Classification and Regression Trees; Routledge: Abingdon,
+UK, 1984; Volume 19, ISBN 0412048418.
+Kass, G.V. An Exploratory Technique for Investigating Large Quantities of Categorical Data. Appl. Stat. 1980,
+29, 119. [CrossRef]
+Quinlan, J.R. C4.5: Programs for Machine Learning; Morgan Kaufmann Publishers Inc.: San Francisco, CA,
+USA, 1992; Volume 1, ISBN 1558602380.
+McCulloch, W.S.; Pitts, W. A logical calculus of the ideas immanent in nervous activity. Bull. Math. Biophys.
+1943, 5, 115–133. [CrossRef]
+Broomhead, D.S.; Lowe, D. Multivariable Functional Interpolation and Adaptive Networks. Complex Syst.
+1988, 2, 321–355.
+Rosenblatt, F. The perceptron: A probabilistic model for information storage and organization in the brain.
+Psychol. Rev. 1958, 65, 386–408. [CrossRef] [PubMed]
+Linnainmaa, S. Taylor expansion of the accumulated rounding error. BIT 1976, 16, 146–160. [CrossRef]
+Riedmiller, M.; Braun, H. A direct adaptive method for faster backpropagation learning: The RPROP
+algorithm. In Proceedings of the IEEE International Conference on Neural Networks, San Francisco, CA,
+USA, 28 March–1 April 1993; pp. 586–591. [CrossRef]
+Hecht-Nielsen, R. Counterpropagation networks. Appl. Opt. 1987, 26, 4979–4983. [CrossRef] [PubMed]
+Jang, J.S.R. ANFIS: Adaptive-Network-Based Fuzzy Inference System. IEEE Trans. Syst. Man Cybern. 1993,
+23, 665–685. [CrossRef]
+Melssen, W.; Wehrens, R.; Buydens, L. Supervised Kohonen networks for classification problems.
+Chemom. Intell. Lab. Syst. 2006, 83, 99–113. [CrossRef]
+Hopfield, J.J. Neural networks and physical systems with emergent collective computational abilities.
+Proc. Natl. Acad. Sci. USA 1982, 79, 2554–2558. [CrossRef] [PubMed]
+Pal, S.K.; Mitra, S. Multilayer Perceptron, Fuzzy Sets, and Classification. IEEE Trans. Neural Netw. 1992, 3,
+683–697. [CrossRef] [PubMed]
+Kohonen, T. The Self-Organizing Map. Proc. IEEE 1990, 78, 1464–1480. [CrossRef]
+Huang, G.-B.; Zhu, Q.-Y.; Siew, C.-K. Extreme learning machine: Theory and applications. Neurocomputing
+2006, 70, 489–501. [CrossRef]
+Specht, D.F. A general regression neural network. IEEE Trans. Neural Netw. 1991, 2, 568–576. [CrossRef]
+[PubMed]
+Cao, J.; Lin, Z.; Huang, G. Bin Self-adaptive evolutionary extreme learning machine. Neural Process. Lett.
+2012, 36, 285–305. [CrossRef]
+LeCun, Y.; Bengio, Y.; Hinton, G. Deep learning. Nature 2015, 521, 436–444. [CrossRef] [PubMed]
+Goodfellow, I.; Bengio, Y.; Courville, A. Deep Learning; MIT Press: Cambridge, MA, USA, 2016; pp. 216–261.
+Salakhutdinov, R.; Hinton, G. Deep Boltzmann Machines. Aistats 2009, 1, 448–455. [CrossRef]
+Vincent, P.; Larochelle, H.; Lajoie, I.; Bengio, Y.; Manzagol, P.-A. Stacked Denoising Autoencoders: Learning
+Useful Representations in a Deep Network with a Local Denoising Criterion Pierre-Antoine Manzagol.
+J. Mach. Learn. Res. 2010, 11, 3371–3408. [CrossRef]
+
+Sensors 2018, 18, 2674
+
+64.
+65.
+66.
+67.
+68.
+69.
+
+70.
+71.
+72.
+
+73.
+74.
+75.
+76.
+77.
+
+78.
+79.
+
+80.
+81.
+82.
+
+83.
+84.
+85.
+86.
+87.
+
+27 of 29
+
+Vapnik, V. Support vector machine. Mach. Learn. 1995, 20, 273–297.
+Suykens, J.A.K.; Vandewalle, J. Least Squares Support Vector Machine Classifiers. Neural Process. Lett. 1999,
+9, 293–300. [CrossRef]
+Chang, C.; Lin, C. LIBSVM: A Library for Support Vector Machines. ACM Trans. Intell. Syst. Technol. 2013, 2,
+1–39. [CrossRef]
+Smola, A. Regression Estimation with Support Vector Learning Machines. Master’s Thesis, The Technical
+University of Munich, Munich, Germany, 1996; pp. 1–78.
+Suykens, J.A.K.; Van Gestel, T.; De Brabanter, J.; De Moor, B.; Vandewalle, J. Least Squares Support Vector
+Machines; World Scientific: Singapore, 2002; ISBN 9812381511.
+Galvão, R.K.H.; Araújo, M.C.U.; Fragoso, W.D.; Silva, E.C.; José, G.E.; Soares, S.F.C.; Paiva, H.M. A variable
+elimination method to improve the parsimony of MLR models using the successive projections algorithm.
+Chemom. Intell. Lab. Syst. 2008, 92, 83–91. [CrossRef]
+Breiman, L. Random Forests. Mach. Learn. 2001, 45, 5–32. [CrossRef]
+Schapire, R.E. A brief introduction to boosting. In Proceedings of the IJCAI International Joint Conference
+on Artificial Intelligence, Stockholm, Sweden, 31 July–6 August 1999; Volume 2, pp. 1401–1406.
+Freund, Y.; Schapire, R.E. Experiments with a New Boosting Algorithm. In Proceedings of the Thirteenth
+International Conference on International Conference on Machine Learning, Bari, Italy, 3–6 July 1996; Morgan
+Kaufmann Publishers Inc.: San Francisco, CA, USA, 1996; pp. 148–156.
+Breiman, L. Bagging Predictors. Mach. Learn. 1996, 24, 123–140. [CrossRef]
+Ramos, P.J.; Prieto, F.A.; Montoya, E.C.; Oliveros, C.E. Automatic fruit count on coffee branches using
+computer vision. Comput. Electron. Agric. 2017, 137, 9–22. [CrossRef]
+Amatya, S.; Karkee, M.; Gongal, A.; Zhang, Q.; Whiting, M.D. Detection of cherry tree branches with full
+foliage in planar architecture for automated sweet-cherry harvesting. Biosyst. Eng. 2015, 146, 3–15. [CrossRef]
+Sengupta, S.; Lee, W.S. Identification and determination of the number of immature green citrus fruit in a
+canopy under different ambient light conditions. Biosyst. Eng. 2014, 117, 51–61. [CrossRef]
+Ali, I.; Cawkwell, F.; Dwyer, E.; Green, S. Modeling Managed Grassland Biomass Estimation by Using
+Multitemporal Remote Sensing Data—A Machine Learning Approach. IEEE J. Sel. Top. Appl. Earth Obs.
+Remote Sens. 2016, 10, 3254–3264. [CrossRef]
+Pantazi, X.-E.; Moshou, D.; Alexandridis, T.K.; Whetton, R.L.; Mouazen, A.M. Wheat yield prediction using
+machine learning and advanced sensing techniques. Comput. Electron. Agric. 2016, 121, 57–65. [CrossRef]
+Senthilnath, J.; Dokania, A.; Kandukuri, M.; Ramesh, K.N.; Anand, G.; Omkar, S.N. Detection of tomatoes
+using spectral-spatial methods in remotely sensed RGB images captured by UAV. Biosyst. Eng. 2016, 146,
+16–32. [CrossRef]
+Su, Y.; Xu, H.; Yan, L. Support vector machine-based open crop model (SBOCM): Case of rice production in
+China. Saudi J. Biol. Sci. 2017, 24, 537–547. [CrossRef] [PubMed]
+Kung, H.-Y.; Kuo, T.-H.; Chen, C.-H.; Tsai, P.-Y. Accuracy Analysis Mechanism for Agriculture Data Using
+the Ensemble Neural Network Method. Sustainability 2016, 8, 735. [CrossRef]
+Pantazi, X.E.; Tamouridou, A.A.; Alexandridis, T.K.; Lagopodi, A.L.; Kontouris, G.; Moshou, D.
+Detection of Silybum marianum infection with Microbotryum silybum using VNIR field spectroscopy.
+Comput. Electron. Agric. 2017, 137, 130–137. [CrossRef]
+Ebrahimi, M.A.; Khoshtaghaza, M.H.; Minaei, S.; Jamshidi, B. Vision-based pest detection based on SVM
+classification method. Comput. Electron. Agric. 2017, 137, 52–58. [CrossRef]
+Chung, C.L.; Huang, K.J.; Chen, S.Y.; Lai, M.H.; Chen, Y.C.; Kuo, Y.F. Detecting Bakanae disease in rice
+seedlings by machine vision. Comput. Electron. Agric. 2016, 121, 404–411. [CrossRef]
+Pantazi, X.E.; Moshou, D.; Oberti, R.; West, J.; Mouazen, A.M.; Bochtis, D. Detection of biotic and abiotic
+stresses in crops by using hierarchical self organizing classifiers. Precis. Agric. 2017, 18, 383–393. [CrossRef]
+Moshou, D.; Pantazi, X.-E.; Kateris, D.; Gravalos, I. Water stress detection based on optical multisensor
+fusion with a least squares support vector machine classifier. Biosyst. Eng. 2014, 117, 15–22. [CrossRef]
+Moshou, D.; Bravo, C.; West, J.; Wahlen, S.; McCartney, A.; Ramon, H. Automatic detection of “yellow rust”
+in wheat using reflectance measurements and neural networks. Comput. Electron. Agric. 2004, 44, 173–188.
+[CrossRef]
+
+Sensors 2018, 18, 2674
+
+88.
+
+28 of 29
+
+Moshou, D.; Bravo, C.; Oberti, R.; West, J.; Bodria, L.; McCartney, A.; Ramon, H. Plant disease detection
+based on data fusion of hyper-spectral and multi-spectral fluorescence imaging using Kohonen maps.
+Real-Time Imaging 2005, 11, 75–83. [CrossRef]
+89. Moshou, D.; Bravo, C.; Wahlen, S.; West, J.; McCartney, A.; De Baerdemaeker, J.; Ramon, H. Simultaneous
+identification of plant stresses and diseases in arable crops using proximal optical sensing and self-organising
+maps. Precis. Agric. 2006, 7, 149–164. [CrossRef]
+90. Ferentinos, K.P. Deep learning models for plant disease detection and diagnosis. Comput. Electron. Agric.
+2018, 145, 311–318. [CrossRef]
+91. Pantazi, X.E.; Tamouridou, A.A.; Alexandridis, T.K.; Lagopodi, A.L.; Kashefi, J.; Moshou, D. Evaluation of
+hierarchical self-organising maps for weed mapping using UAS multispectral imagery. Comput. Electron. Agric.
+2017, 139, 224–230. [CrossRef]
+92. Pantazi, X.-E.; Moshou, D.; Bravo, C. Active learning system for weed species recognition based on
+hyperspectral sensing. Biosyst. Eng. 2016, 146, 193–202. [CrossRef]
+93. Binch, A.; Fox, C.W. Controlled comparison of machine vision algorithms for Rumex and Urtica detection in
+grassland. Comput. Electron. Agric. 2017, 140, 123–138. [CrossRef]
+94. Zhang, M.; Li, C.; Yang, F. Classification of foreign matter embedded inside cotton lint using short wave
+infrared (SWIR) hyperspectral transmittance imaging. Comput. Electron. Agric. 2017, 139, 75–90. [CrossRef]
+95. Hu, H.; Pan, L.; Sun, K.; Tu, S.; Sun, Y.; Wei, Y.; Tu, K. Differentiation of deciduous-calyx and persistent-calyx
+pears using hyperspectral reflectance imaging and multivariate analysis. Comput. Electron. Agric. 2017, 137,
+150–156. [CrossRef]
+96. Maione, C.; Batista, B.L.; Campiglia, A.D.; Barbosa, F.; Barbosa, R.M. Classification of geographic origin of
+rice by data mining and inductively coupled plasma mass spectrometry. Comput. Electron. Agric. 2016, 121,
+101–107. [CrossRef]
+97. Grinblat, G.L.; Uzal, L.C.; Larese, M.G.; Granitto, P.M. Deep learning for plant identification using vein
+morphological patterns. Comput. Electron. Agric. 2016, 127, 418–424. [CrossRef]
+98. Dutta, R.; Smith, D.; Rawnsley, R.; Bishop-Hurley, G.; Hills, J.; Timms, G.; Henry, D. Dynamic cattle
+behavioural classification using supervised ensemble classifiers. Comput. Electron. Agric. 2015, 111, 18–28.
+[CrossRef]
+99. Pegorini, V.; Karam, L.Z.; Pitta, C.S.R.; Cardoso, R.; da Silva, J.C.C.; Kalinowski, H.J.; Ribeiro, R.; Bertotti, F.L.;
+Assmann, T.S. In vivo pattern classification of ingestive behavior in ruminants using FBG sensors and
+machine learning. Sensors 2015, 15, 28456–28471. [CrossRef] [PubMed]
+100. Matthews, S.G.; Miller, A.L.; PlÖtz, T.; Kyriazakis, I. Automated tracking to measure behavioural changes in
+pigs for health and welfare monitoring. Sci. Rep. 2017, 7, 17582. [CrossRef] [PubMed]
+101. Craninx, M.; Fievez, V.; Vlaeminck, B.; De Baets, B. Artificial neural network models of the rumen
+fermentation pattern in dairy cattle. Comput. Electron. Agric. 2008, 60, 226–238. [CrossRef]
+102. Morales, I.R.; Cebrián, D.R.; Fernandez-Blanco, E.; Sierra, A.P. Early warning in egg production curves from
+commercial hens: A SVM approach. Comput. Electron. Agric. 2016, 121, 169–179. [CrossRef]
+103. Alonso, J.; Villa, A.; Bahamonde, A. Improved estimation of bovine weight trajectories using Support Vector
+Machine Classification. Comput. Electron. Agric. 2015, 110, 36–41. [CrossRef]
+104. Alonso, J.; Castañón, Á.R.; Bahamonde, A. Support Vector Regression to predict carcass weight in beef cattle
+in advance of the slaughter. Comput. Electron. Agric. 2013, 91, 116–120. [CrossRef]
+105. Hansen, M.F.; Smith, M.L.; Smith, L.N.; Salter, M.G.; Baxter, E.M.; Farish, M.; Grieve, B. Towards on-farm pig
+face recognition using convolutional neural networks. Comput. Ind. 2018, 98, 145–152. [CrossRef]
+106. Mehdizadeh, S.; Behmanesh, J.; Khalili, K. Using MARS, SVM, GEP and empirical equations for estimation
+of monthly mean reference evapotranspiration. Comput. Electron. Agric. 2017, 139, 103–114. [CrossRef]
+107. Feng, Y.; Peng, Y.; Cui, N.; Gong, D.; Zhang, K. Modeling reference evapotranspiration using extreme learning
+machine and generalized regression neural network only with temperature data. Comput. Electron. Agric.
+2017, 136, 71–78. [CrossRef]
+108. Patil, A.P.; Deka, P.C. An extreme learning machine approach for modeling evapotranspiration using extrinsic
+inputs. Comput. Electron. Agric. 2016, 121, 385–392. [CrossRef]
+109. Mohammadi, K.; Shamshirband, S.; Motamedi, S.; Petković, D.; Hashim, R.; Gocic, M. Extreme learning
+machine based prediction of daily dew point temperature. Comput. Electron. Agric. 2015, 117, 214–225.
+[CrossRef]
+
+Sensors 2018, 18, 2674
+
+29 of 29
+
+110. Coopersmith, E.J.; Minsker, B.S.; Wenzel, C.E.; Gilmore, B.J. Machine learning assessments of soil drying for
+agricultural planning. Comput. Electron. Agric. 2014, 104, 93–104. [CrossRef]
+111. Morellos, A.; Pantazi, X.-E.; Moshou, D.; Alexandridis, T.; Whetton, R.; Tziotzios, G.; Wiebensohn, J.; Bill, R.;
+Mouazen, A.M. Machine learning based prediction of soil total nitrogen, organic carbon and moisture
+content by using VIS-NIR spectroscopy. Biosyst. Eng. 2016, 152, 104–116. [CrossRef]
+112. Nahvi, B.; Habibi, J.; Mohammadi, K.; Shamshirband, S.; Al Razgan, O.S. Using self-adaptive evolutionary
+algorithm to improve the performance of an extreme learning machine for estimating soil temperature.
+Comput. Electron. Agric. 2016, 124, 150–160. [CrossRef]
+113. Johann, A.L.; de Araújo, A.G.; Delalibera, H.C.; Hirakawa, A.R. Soil moisture modeling based on stochastic
+behavior of forces on a no-till chisel opener. Comput. Electron. Agric. 2016, 121, 420–428. [CrossRef]
+© 2018 by the authors. Licensee MDPI, Basel, Switzerland. This article is an open access
+article distributed under the terms and conditions of the Creative Commons Attribution
+(CC BY) license (http://creativecommons.org/licenses/by/4.0/).
+
+

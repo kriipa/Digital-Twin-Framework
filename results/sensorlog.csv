@@ -1,0 +1,2 @@
+label,controller,plant_seed,site,period,compliance,outages_per_30_days,sensor_bias,reports_offline,offline_notices,in_band_share,t_in_band_share,rh_in_band_share,co2_in_band_share,night_ok_share,frost_hours,heat_stress_hours,disease_rh_hours,degree_hours_outside,net_assimilation_mol,alerts_per_day,followed_per_day
+sensorlog,manual,1,simikot,all,0.85,0.0,0.0,True,0,0.45285996055226824,0.8691952016037766,0.5223332363307143,0.8338668477382223,0.9999297344601371,0.0,17.5,7308.333333333333,5957.584238464162,222.6330774922908,0.0,0.0

@@ -1,0 +1,1682 @@
+<!doctype html><html class="no-js" lang="en-US" ><head> <script>
+var gform;gform||(document.addEventListener("gform_main_scripts_loaded",function(){gform.scriptsLoaded=!0}),window.addEventListener("DOMContentLoaded",function(){gform.domLoaded=!0}),gform={domLoaded:!1,scriptsLoaded:!1,initializeOnLoaded:function(o){gform.domLoaded&&gform.scriptsLoaded?o():!gform.domLoaded&&gform.scriptsLoaded?window.addEventListener("DOMContentLoaded",o):document.addEventListener("gform_main_scripts_loaded",o)},hooks:{action:{},filter:{}},addAction:function(o,n,r,t){gform.addHook("action",o,n,r,t)},addFilter:function(o,n,r,t){gform.addHook("filter",o,n,r,t)},doAction:function(o){gform.doHook("action",o,arguments)},applyFilters:function(o){return gform.doHook("filter",o,arguments)},removeAction:function(o,n){gform.removeHook("action",o,n)},removeFilter:function(o,n,r){gform.removeHook("filter",o,n,r)},addHook:function(o,n,r,t,i){null==gform.hooks[o][n]&&(gform.hooks[o][n]=[]);var e=gform.hooks[o][n];null==i&&(i=n+"_"+e.length),gform.hooks[o][n].push({tag:i,callable:r,priority:t=null==t?10:t})},doHook:function(n,o,r){var t;if(r=Array.prototype.slice.call(r,1),null!=gform.hooks[n][o]&&((o=gform.hooks[n][o]).sort(function(o,n){return o.priority-n.priority}),o.forEach(function(o){"function"!=typeof(t=o.callable)&&(t=window[t]),"action"==n?t.apply(null,r):r[0]=t.apply(null,r)})),"filter"==n)return r[0]},removeHook:function(o,n,t,i){var r;null!=gform.hooks[o][n]&&(r=(r=gform.hooks[o][n]).filter(function(o,n,r){return!!(null!=i&&i!=o.tag||null!=t&&t!=o.priority)}),gform.hooks[o][n]=r)}});
+</script>
+<meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" /> <script>window['mst_global_context'] = {"content":{"id":18450,"author":"Ed Asscheman","type":"post","tags":["ai"],"cs_id":"171411","article_type":"News","is_premium":false,"categories":[{"slug":"indoor-farming","name":"indoor-farming","parent":{"id":1068,"slug":"smart-farming"}},{"slug":"smart-farming","name":"smart-farming"}]},"user":{"is_logged_in":false,"piano_user_id":null,"piano_user_is_entitled":false}};</script><meta name='robots' content='index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' /> <script>function freaveResetCookies(version) {
+
+  if (!version) {
+    console.error('Called freaveResetCookies without version number.');
+    return;
+  }
+
+  const resetCookieName = 'cookiereset';
+  const resetCookieExpiresDate = new Date();
+  const time = resetCookieExpiresDate.getTime();
+  const expireTime = time + 360*24*60*60*1000; // in 360 days
+  resetCookieExpiresDate.setTime(expireTime);
+
+  const resetCookiePattern = new RegExp('(?:^|;)\\s*?' + resetCookieName + '=([^;])*', 'i');
+
+  const cookieKeepPatterns = [
+    'AWSELB',
+    'ASP.NET_SessionId',
+    'PHPSESSID',
+    'wordpress_',
+    'wp-',
+    'wp_',
+    'gate_',
+  ].map(namePrefix => new RegExp('(?:^|;)\\s*?' + namePrefix + '[^=]*=(?:[^;])*', 'i'));
+
+  const resetCookieProperties = {
+    'samesite': 'Strict',
+    'path': '/',
+    'expires': resetCookieExpiresDate.toUTCString(),
+  }
+
+  const expireCookieProperties = {
+    'samesite': 'Strict',
+    'path': '/',
+    'expires': "Thu, 01 Jan 1970 00:00:01 GMT",
+  }
+
+  const resetCookie = document.cookie.match(resetCookiePattern);
+  if (!resetCookie || Number(resetCookie[1]) < Number(version)) {
+    resetCookies();
+  }
+
+  function resetCookies() {
+
+    const domains = getDomains();
+    const allCookies = document.cookie.split(';');
+
+    for (const cookie of allCookies) {
+      if (cookieKeepPatterns.some(pattern => pattern.test(cookie))) {
+        continue;
+      }
+      const [name, value] = cookie.split('=').map(part => part.trim());
+      const expireAttributes = Object.entries(expireCookieProperties)
+        .map(([key, value]) => `${key}=${value}`).join('; ');
+      for (const domain of domains) {
+        document.cookie = `${name}=${value};${expireAttributes};domain=${domain}`;
+      }
+      // also reset for the current exact domain by omitting the domain attribute
+      document.cookie = `${name}=${value};${expireAttributes}`;
+    }
+
+    document.cookie = `${resetCookieName}=${version};${Object.entries(resetCookieProperties)
+      .map(([key, value]) => `${key}=${value}`).join('; ')};domain=${domains[0]}`;
+  }
+
+  /**
+   * Get list of domains to reset cookies on.
+   * @returns {string[]}
+   */
+  function getDomains() {
+    const hostnameParts = window.location.hostname.split('.');
+    const domains = [
+      hostnameParts.join('.'),
+    ];
+    for (let i = hostnameParts.length; i >= 2; i--) {
+      domains.push(hostnameParts.slice(-i).join('.'));
+    }
+    if (hostnameParts[0] === 'www') {
+      domains.unshift(hostnameParts.slice(1).join('.'));
+    }
+    return domains;
+  }
+}
+;window.freaveResetCookies(3);</script> <script>window.googletag = window.googletag || {};
+                window.googletag.cmd = window.googletag.cmd || [];
+                window.dataLayer = window.dataLayer || [];
+
+                if (typeof window.gtag !== 'function') {
+                    window.gtag = function () {
+                        window.dataLayer.push(arguments);
+                    };
+                }
+
+                // Keep all Google consent signals denied by default until explicit consent is known.
+                window.gtag('consent', 'default', {
+                    ad_storage: 'denied',
+                    ad_user_data: 'denied',
+                    ad_personalization: 'denied',
+                    analytics_storage: 'denied',
+                    security_storage: 'granted',
+                    wait_for_update: 500,
+                });
+
+                // CookieHub exposes a valid GPP string in opt-out regions while keeping
+                // signalStatus "not ready" until the dialog is answered. GPT blocks all
+                // ad requests in that state, so expose the usable signal as ready.
+                (function installGppReadyWrapper() {
+                    function forceGppReady(ping) {
+                        if (
+                            ping &&
+                            typeof ping === 'object' &&
+                            ping.signalStatus === 'not ready' &&
+                            ping.cmpStatus === 'loaded' &&
+                            ping.gppString
+                        ) {
+                            try {
+                                ping.signalStatus = 'ready';
+                            } catch (e) {}
+                            return true;
+                        }
+
+                        return false;
+                    }
+
+                    function wrapGpp(gpp) {
+                        const wrapped = function(command, callback, parameter) {
+                            const args = Array.prototype.slice.call(arguments);
+
+                            if (
+                                typeof callback === 'function' &&
+                                (command === 'ping' || command === 'addEventListener')
+                            ) {
+                                args[1] = function(data, success) {
+                                    if (command === 'ping') {
+                                        forceGppReady(data);
+                                    } else if (
+                                        data &&
+                                        typeof data === 'object' &&
+                                        forceGppReady(data.pingData)
+                                    ) {
+                                        if (
+                                            data.eventName === 'signalStatus' &&
+                                            data.data === 'not ready'
+                                        ) {
+                                            data.data = 'ready';
+                                        }
+                                    }
+
+                                    return callback(data, success);
+                                };
+                            }
+
+                            return gpp.apply(this, args);
+                        };
+
+                        wrapped.__forcedReadySignalStatus = true;
+                        return wrapped;
+                    }
+
+                    let currentGpp = window.__gpp;
+
+                    try {
+                        Object.defineProperty(window, '__gpp', {
+                            configurable: true,
+                            get: function() {
+                                return currentGpp;
+                            },
+                            set: function(gpp) {
+                                currentGpp = typeof gpp === 'function' && !gpp.__forcedReadySignalStatus
+                                    ? wrapGpp(gpp)
+                                    : gpp;
+                            },
+                        });
+
+                        if (
+                            typeof currentGpp === 'function' &&
+                            !currentGpp.__forcedReadySignalStatus
+                        ) {
+                            currentGpp = wrapGpp(currentGpp);
+                        }
+                    } catch (e) {}
+                })();
+
+                let consentStateKnown = false;
+                let personalizationConsent = false;
+                const consentStateListeners = [];
+
+                // Ads are rendered as soon as the consent state is known; personalisation
+                // is a separate signal so refusing consent still yields contextual ads.
+                function whenConsentStateKnown(listener) {
+                    if (consentStateKnown) {
+                        listener();
+                        return;
+                    }
+
+                    consentStateListeners.push(listener);
+                }
+
+                function setConsentStateKnown() {
+                    if (consentStateKnown) return;
+
+                    consentStateKnown = true;
+                    for (const listener of consentStateListeners.splice(0)) {
+                        listener();
+                    }
+                }
+
+                function hasPersonalizationConsent() {
+                    return personalizationConsent;
+                }
+
+                // Targeting keys that identify the visitor and may only be sent when
+                // the visitor consented to personalisation. Shared with ads.js.
+                function isUserTargetingKey(key) {
+                    return /^(user_id|loggedin|piano_[a-z0-9_]+|is_paying_customer|type_subscription|subscription_type|is_newsletter_subscriber)$/i.test(key);
+                }
+
+                function clearPersonalizedTargeting() {
+                    const targetingKeys = new Set(['user_id', 'loggedin']);
+                    const dataLayerVariables = window.mst_dl_variables || {};
+
+                    for (const key of Object.keys(dataLayerVariables)) {
+                        if (isUserTargetingKey(key)) {
+                            targetingKeys.add(key.length > 20 ? key.substring(0, 20) : key);
+                        }
+                    }
+
+                    for (const key of targetingKeys) {
+                        window.googletag.pubads().clearTargeting(key);
+                    }
+                }
+
+                function setConsentState(consent) {
+                    personalizationConsent = !!consent.advertising;
+                    window.gtag('consent', 'update', {
+                        ad_storage: consent.advertising ? 'granted' : 'denied',
+                        ad_user_data: consent.advertising ? 'granted' : 'denied',
+                        ad_personalization: consent.advertising ? 'granted' : 'denied',
+                        analytics_storage: consent.analytics ? 'granted' : 'denied',
+                        functionality_storage: consent.analytics ? 'granted' : 'denied',
+                        personalization_storage: consent.advertising ? 'granted' : 'denied',
+                        security_storage: 'granted',
+                    });
+                    window.googletag.cmd.push(function () {
+                        googletag.pubads().setPrivacySettings({
+                            nonPersonalizedAds: !personalizationConsent,
+                        });
+                        if (!personalizationConsent) {
+                            clearPersonalizedTargeting();
+                        }
+                    });
+                    setConsentStateKnown();
+                }
+
+                function displayGPT(slotName) {
+                    if (!slotName) return;
+
+                    const displayAndRefresh = () => {
+                        // Guard: do not request a duplicate ad for the same slot if already shown
+                        try {
+                            const adsState = window.missetAds || (window.missetAds = {});
+                            const isAlreadyShowing = typeof adsState.isSlotShowing === 'function' ? adsState.isSlotShowing(slotName) : false;
+                            adsState._invokedDisplay = adsState._invokedDisplay || new Set();
+                            if (isAlreadyShowing || adsState._invokedDisplay.has(slotName)) {
+                                return; // Skip duplicate requests without hiding an already-rendered ad
+                            }
+                            adsState._invokedDisplay.add(slotName);
+                        } catch (e) {}
+
+                        googletag.cmd.push(function () {
+                            const state = window.missetAds || (window.missetAds = {});
+                            const display = function() {
+                                if (typeof state.defineAdSlot === 'function') {
+                                    state.defineAdSlot(slotName);
+                                }
+                                googletag.display(slotName);
+                            };
+                            if (state._servicesEnabled) {
+                                display();
+                            } else {
+                                state._pendingDisplayCalls = state._pendingDisplayCalls || [];
+                                state._pendingDisplayCalls.push(display);
+                            }
+                        });
+                    };
+
+                    const scheduleDisplay = () => {
+                        let el = document.getElementById(slotName);
+                        if (!el) {
+                            // Wait for element to appear in DOM
+                            let resolved = false;
+                            const onFound = () => {
+                                if (resolved) return;
+                                resolved = true;
+                                try { observer && observer.disconnect(); } catch (e) {}
+                                try { clearTimeout(timeoutId); } catch (e) {}
+                                displayAndRefresh();
+                            };
+                            const observer = new MutationObserver(() => {
+                                if (document.getElementById(slotName)) onFound();
+                            });
+                            try {
+                                observer.observe(document.documentElement || document.body, {childList: true, subtree: true});
+                            } catch (e) {}
+                            const timeoutId = setTimeout(() => {
+                                try { observer.disconnect(); } catch (e) {}
+                                resolved = true;
+                                if (document.getElementById(slotName)) displayAndRefresh();
+                            }, 6000);
+                            return;
+                        }
+                        displayAndRefresh();
+                    };
+
+                    whenConsentStateKnown(scheduleDisplay);
+                }</script> <script>window.dataLayer = window.dataLayer || [];
+window.googletag = window.googletag || {cmd: []};
+
+// Global ad state helpers to track rendered slots and creatives
+window.missetAds = window.missetAds || {};
+(function initMissetAdsState(){
+    const state = window.missetAds;
+    state._slotsShowing = state._slotsShowing || new Set();
+    state._shownCreatives = state._shownCreatives || new Set();
+    state._duplicateRetries = state._duplicateRetries || {};
+    state.isSlotShowing = function(slotId){
+        return state._slotsShowing.has(slotId);
+    };
+    state.hasCreativeShown = function(creativeKey){
+        return state._shownCreatives.has(creativeKey);
+    };
+    state._markSlotShowing = function(slotId){
+        state._slotsShowing.add(slotId);
+    };
+    state._clearSlotShowing = function(slotId){
+        state._slotsShowing.delete(slotId);
+    };
+    state.hideAndDestroySlot = function(slot){
+        try {
+            const id = slot.getSlotElementId();
+            const el = document.getElementById(id);
+            if (el) el.style.display = 'none';
+            if (window.googletag && googletag.destroySlots) {
+                googletag.destroySlots([slot]);
+            }
+            state._clearSlotShowing(id);
+        } catch (e) {}
+    };
+})();
+
+var CONTEXT_SECTION = mst_global_context.content.section;
+
+function getAdUnitSection() {
+    {
+        if (mst_global_context.content.type === 'topic') {
+    return 'Specials';
+} else {
+    return mst_global_context.content.sector ?? 'algemeen';
+};
+    }
+}
+
+const contentSection = getAdUnitSection();
+
+var AD_UNIT_SECTION = contentSection || 'Home';
+
+var AD_UNIT_PATH = `/21805559310/Futurefarming.com/${AD_UNIT_SECTION}`;
+
+var HAS_CONSENT = false;
+
+var IS_ARTICLE = mst_global_context.content.type !== 'overview';
+
+function initializeAds() {
+
+    /**
+     * INITIALIZE
+     *---------------------------------------------------------------------- */
+    googletag.cmd.push(function () {
+
+        var TAGS = {
+            'BillboardTop': {
+                sizes: [[970, 250], [970, 90], [728, 90], [468, 60], [320, 240], [320, 100]], // Sizes for this slot
+                onOverview: true, // Show on Overview page?
+                onArticle: true   // Show on Article page?
+            },
+            'Billboard2nd': {
+                sizes: [[728, 91], [468, 61], [320, 101]],
+                onOverview: true,
+                onArticle: true
+            },
+            'RectangleTop': {
+                sizes: [[336, 600], [300, 600], [160, 600], [336, 280], [300, 250], [320, 241]],
+                onOverview: true,
+                onArticle: true
+            },
+            'Rectangle2nd': {
+                sizes: [[336, 281], [300, 251], [320, 101]],
+                onOverview: true,
+                onArticle: true
+            },
+            'InArticle': {
+                sizes: [[610, 340], [468, 61], [320, 241]],
+                onOverview: true,
+                onArticle: true
+            },
+            'OutOfPage': {
+                sizes: [],
+                onOverview: true,
+                onArticle: true
+            },
+            'MobileAfterIntro': {
+                sizes: [[320, 241]],
+                onOverview: false,
+                onArticle: true
+            }
+        };
+
+        /**
+         * Setup your SIZE MAPS: EDIT THESE
+         * - TAGS['<name>'] should be EXACTLY as above
+         *---------------------------------------------------------------------- */
+
+        /* BillboardTop SizeMap */
+        TAGS['BillboardTop'].map = googletag.sizeMapping()
+            .addSize([1000, 10], [[970, 250], [970, 90], [728, 90]])
+            .addSize([768, 10], [[728, 90], [468, 60]])
+            .addSize([320, 10], [[320, 240], [320, 100]])
+            .addSize([0, 0], [])
+            .build();
+
+        /* Billboard2nd SizeMap */
+        TAGS['Billboard2nd'].map = googletag.sizeMapping()
+            .addSize([768, 10], [[728, 91], [468, 61]])
+            .addSize([320, 10], [320, 101])
+            .addSize([0, 0], [])
+            .build();
+
+        /* RectangleTop SizeMap */
+        TAGS['RectangleTop'].map = googletag.sizeMapping()
+            .addSize([1200, 10], [[336, 600], [300, 600], [160, 600], [336, 280]])
+            .addSize([1000, 10], [[300, 600], [160, 600], [300, 250]])
+            .addSize([768, 10], [])
+            .addSize([320, 10], [320, 241])
+            .addSize([0, 0], [])
+            .build();
+
+        /* Rectangle2nd SizeMap */
+        TAGS['Rectangle2nd'].map = googletag.sizeMapping()
+            .addSize([1200, 10], [336, 281])
+            .addSize([1000, 10], [300, 251])
+            .addSize([768, 10], [])
+            .addSize([320, 10], [320, 101])
+            .addSize([0, 0], [])
+            .build();
+
+        /* InArticle SizeMap */
+        TAGS['InArticle'].map = googletag.sizeMapping()
+            .addSize([1000, 10], [610, 340])
+            .addSize([768, 10], [468, 61])
+            .addSize([320, 10], [320, 241])
+            .addSize([0, 0], [])
+            .build();
+
+        /* MobileAfterIntro SizeMap */
+        TAGS['MobileAfterIntro'].map = googletag.sizeMapping()
+            .addSize([768, 10], [])
+            .addSize([320, 10], [320, 241])
+            .addSize([0, 0], [])
+            .build();
+
+        /**
+         * Build SLOTS from TAGS: DO NOT EDIT!
+         *---------------------------------------------------------------------- */
+        function defineAdSlot(slotKey) {
+            var _slot = TAGS[slotKey];
+
+            if (!_slot || _slot.slot) {
+                return;
+            }
+
+            /* NOTE: Exception for OutOfPage! */
+            if (slotKey === 'OutOfPage') {
+                /* Tag: OutOfPageSlot: show everywhere */
+                _slot.slot = googletag
+                    .defineOutOfPageSlot(AD_UNIT_PATH, slotKey)
+                    .addService(googletag.pubads());
+            } else if (document.getElementById(slotKey)) {
+                /* Generic Slot: check Article/Overview/Both */
+                if (
+                    (_slot.onOverview && _slot.onArticle) ||
+                    (_slot.onArticle && IS_ARTICLE) ||
+                    (_slot.onOverview && !IS_ARTICLE)
+                ) {
+                    _slot.slot = googletag
+                        .defineSlot(AD_UNIT_PATH, _slot.sizes, slotKey)
+                        .defineSizeMapping(_slot.map)
+                        .addService(googletag.pubads());
+                }
+            }
+        }
+
+        for (var slotKey in TAGS) {
+            defineAdSlot(slotKey);
+        }
+
+        // Themes may inject slot elements after this runs; displayGPT defines those on demand.
+        (window.missetAds || (window.missetAds = {})).defineAdSlot = defineAdSlot;
+
+        /**
+         * TARGETING ETC
+         *---------------------------------------------------------------------- */
+        // // Apply generic targetting to all slots
+        googletag.pubads().setTargeting('content_type', mst_global_context.content.type);
+
+        var context = mst_global_context;
+
+        if (context.content.type === 'post') {
+            googletag.pubads().setTargeting('content_premium', mst_global_context.content.is_premium ? 'premium' : 'not-premium');
+        } else {
+            googletag.pubads().setTargeting('content_premium', 'not-premium');
+        }
+
+        if (['post', 'tractor', 'brand', 'review', 'case', 'market-analysis'].includes(context.content.type)) {
+            if (context.content.cs_id) {
+                googletag.pubads().setTargeting('cs_id', context.content.cs_id.toString());
+            }
+            googletag.pubads().setTargeting('page_id', context.content.id.toString());
+            googletag.pubads().setTargeting('post_tags', context.content.tags.toString());
+
+            if (context.content.hasOwnProperty('categories')) {
+                let categorySlugs = [];
+
+                context.content.categories.forEach(function (category, index) {
+                    this[index] = category['slug'];
+                }, categorySlugs);
+
+                googletag.pubads().setTargeting('categories', categorySlugs.join(', '));
+            }
+        }
+
+        // window.mst_dl_variables is a global variable that contains the dataLayer variables
+        // it is set in the misset google analytics plugin
+        function setDataLayerTargeting() {
+            if (window.mst_dl_variables_ready === true && window.mst_dl_variables && typeof window.mst_dl_variables === 'object') {
+                let dataLayerVariables = window.mst_dl_variables;
+                // Loop through all properties of dataLayerVariables
+                Object.entries(dataLayerVariables).forEach(([key, value]) => {
+                    if (!hasPersonalizationConsent() && isUserTargetingKey(key)) {
+                        return;
+                    }
+
+                    // Ensure value exists and is (converted to) a string
+                    if (value !== null && value !== undefined) {
+                        if (typeof value !== 'string') {
+                            value = value.toString();
+                        }
+                        // Truncate key if it exceeds 20 characters (which is the limit for Google Ad Manager)
+                        const truncatedKey = key.length > 20 ? key.substring(0, 20) : key;
+                        googletag.pubads().setTargeting(truncatedKey, value);
+                    }
+                });
+                // Continue with the rest of the initialization
+                completeInitialization();
+            } else if (window.mst_dl_variables_ready === false || window.mst_dl_variables_ready === undefined) {
+                // Wait for data layer to be ready and retry
+                setTimeout(setDataLayerTargeting, 50);
+            } else {
+                // Fallback when mst_dl_variables is not available
+                if (context.content.hasOwnProperty('id')) {
+                    googletag.pubads().setTargeting('content_id', context.content.id.toString());
+                }
+                completeInitialization();
+            }
+        }
+
+        function completeInitialization() {
+            if (context.content.type === 'topic' || (context.content.type === 'overview')) {
+                if (context.content.id) {
+                    googletag.pubads().setTargeting('page_id', context.content.id.toString());
+                }
+            }
+
+            googletag.pubads().setTargeting('url_path', window.location.pathname);
+
+            if (context.user && hasPersonalizationConsent()) {
+                googletag.pubads().setTargeting('loggedin', context.user.is_logged_in ? 'user-logged-in' : 'user-not-logged-in');
+                googletag.pubads().setTargeting('user_id', context.user.piano_user_id?.toString() || null);
+            }
+
+            // Register event listeners once to track rendered slots and prevent duplicates
+            try {
+                const adsState = window.missetAds || {};
+                if (!adsState._listenersAdded) {
+                    // Hide the slot element as soon as a request is made to prevent duplicate flash
+                    googletag.pubads().addEventListener('slotRequested', function (event) {
+                        try {
+                            const slotId = event.slot.getSlotElementId();
+                            const state = window.missetAds || (window.missetAds = {});
+                            // mark request in flight for this slot
+                            state._requestInFlight = state._requestInFlight || new Set();
+                            state._requestInFlight.add(slotId);
+                            // track that this slot has ever made a request
+                            state._everRequestedSlots = state._everRequestedSlots || new Set();
+                            state._everRequestedSlots.add(slotId);
+                            const el = document.getElementById(slotId);
+                            if (el) el.style.visibility = 'hidden';
+                        } catch (e) {}
+                    });
+
+                    // Reveal only when a unique creative has rendered
+                    googletag.pubads().addEventListener('slotRenderEnded', function (event) {
+                        const slot = event.slot;
+                        const slotId = slot.getSlotElementId();
+                        const state = window.missetAds;
+                        // clear any pending request-in-flight marker on render end
+                        try { state._requestInFlight && state._requestInFlight.delete(slotId); } catch (e) {}
+                        if (event.isEmpty) {
+                            // Hide and collapse empty slot
+                            try {
+                                const el = document.getElementById(slotId);
+                                if (el) el.style.display = 'none';
+                            } catch (e) {}
+                            // clear request-in-flight flag for this slot
+                            try {
+                                state._requestInFlight && state._requestInFlight.delete(slotId);
+                            } catch (e) {}
+                            state._clearSlotShowing(slotId);
+                            return;
+                        }
+                        // Programmatic fills have no creative/line item IDs, so they can't be deduplicated.
+                        const creativeKey = event.creativeId || event.lineItemId
+                            ? String(event.creativeId || '') + ':' + String(event.lineItemId || '')
+                            : '';
+
+                        // Deduplicate creatives: refresh a duplicate once per slot, then accept
+                        try {
+                            state._dupRetry = state._dupRetry || new Set();
+                        } catch (e) {}
+
+                        const isDuplicateCreative = !!creativeKey && state._shownCreatives && typeof state._shownCreatives.has === 'function' ? state._shownCreatives.has(creativeKey) : false;
+                        const hasRetried = state._dupRetry && typeof state._dupRetry.has === 'function' ? state._dupRetry.has(slotId) : false;
+
+                        if (isDuplicateCreative && !hasRetried) {
+                            // Hide while we try to get a different creative
+                            try {
+                                const el = document.getElementById(slotId);
+                                if (el) el.style.visibility = 'hidden';
+                            } catch (e) {}
+                            try { state._dupRetry.add(slotId); } catch (e) {}
+                            try {
+                                // Trigger a single refresh to attempt a different creative
+                                googletag.pubads().refresh([slot]);
+                            } catch (e) {}
+                            return; // Don't mark as showing yet
+                        }
+
+                        // For the first unique creative, record it to prevent repeats. If duplicate after retry, accept and show.
+                        if (creativeKey && !isDuplicateCreative) {
+                            try { state._shownCreatives.add(creativeKey); } catch (e) {}
+                        }
+
+                        // Record a served request key (adUnitPath + sizes + pos)
+                        try {
+                            state._servedRequestKeys = state._servedRequestKeys || new Set();
+                            if (typeof slot.getAdUnitPath === 'function') {
+                                const unit = slot.getAdUnitPath && slot.getAdUnitPath();
+                                const sizeArr = (slot.getSizes ? slot.getSizes().map(sz => (typeof sz.getWidth === 'function' ? (sz.getWidth() + 'x' + sz.getHeight()) : (Array.isArray(sz) ? (sz[0] + 'x' + sz[1]) : String(sz)))) : []);
+                                const sizesKey = sizeArr && sizeArr.length ? sizeArr.sort().join('|') : '';
+                                const pos = (slot.getTargeting && slot.getTargeting('pos') || []).join(',');
+                                const reqKey = [unit, sizesKey, pos].join('#');
+                                if (reqKey) state._servedRequestKeys.add(reqKey);
+                            }
+                        } catch (e) {}
+
+                        state._markSlotShowing(slotId);
+                        // Show the element now that it has rendered (unique or accepted duplicate post-retry)
+                        try {
+                            const el = document.getElementById(slotId);
+                            if (el) {
+                                el.style.display = '';
+                                el.style.visibility = 'visible';
+                            }
+                        } catch (e) {}
+                    });
+                    adsState._listenersAdded = true;
+                    window.missetAds = adsState;
+                }
+            } catch (e) {}
+
+            googletag.pubads().setPrivacySettings({
+                nonPersonalizedAds: !hasPersonalizationConsent(),
+            });
+            googletag.pubads().enableSingleRequest();
+            googletag.pubads().collapseEmptyDivs();
+            googletag.enableServices();
+
+            // Flush any displayGPT calls that were queued before services were enabled
+            var adsState = window.missetAds || (window.missetAds = {});
+            adsState._servicesEnabled = true;
+            if (adsState._pendingDisplayCalls && adsState._pendingDisplayCalls.length) {
+                adsState._pendingDisplayCalls.forEach(function(fn) { fn(); });
+                adsState._pendingDisplayCalls = [];
+            }
+        }
+
+        // Start the data layer targeting process
+        setDataLayerTargeting();
+    });
+}
+
+/**
+ * Functions to assist in rendering the specials ads.
+ *
+ * @type {{defineSpecialsSlots: allaboutfeedSpecials.defineSpecialsSlots, isSpecial: allaboutfeedSpecials.isSpecial, renderSidebar: allaboutfeedSpecials.renderSidebar}}
+ */
+const allaboutfeedSpecials = {
+    isSpecial: function () {
+        if (!mst_global_context.hasOwnProperty('content') || !mst_global_context.content.hasOwnProperty('categories')) {
+            return false;
+        }
+
+        if (mst_global_context.content.type === 'topic') {
+            return true;
+        }
+
+        let categories = mst_global_context.content.categories;
+
+        for (let categoryIndex in categories) {
+            let category = categories[categoryIndex];
+            if (category.slug === 'specials') {
+                return true;
+            }
+        }
+
+        return false;
+    },
+
+    defineSpecialsSlots: function () {
+        if (!allaboutfeedSpecials.isSpecial()) {
+            return;
+        }
+
+        googletag.cmd.push(function () {
+
+            for (var i = 1; i <= 10; i++) {
+                var slotId = 'div-gpt-ad-1456153210814-' + i.toString();
+
+                var sizeMapping = googletag.sizeMapping().addSize([0, 0], [336, 140]).build();
+
+                googletag
+                    .defineSlot("/21805559310/Futurefarming.com", [[336, 140]], slotId)
+                    .setTargeting('pos', [i.toString()])
+                    .defineSizeMapping(sizeMapping)
+                    .addService(googletag.pubads());
+            }
+        })
+    },
+
+    renderSidebar: function () {
+        if (!allaboutfeedSpecials.isSpecial()) {
+            return;
+        }
+
+        for (var i = 1; i <= 10; i++) {
+            let script = "<div id='div-gpt-ad-1456153210814-" + i + "'>\n";
+            script += "<script>\n";
+            script += "displayGPT(\"div-gpt-ad-1456153210814-" + i + "\");\n";
+            script += "\<\/script\>";
+            script += "</div><br>";
+            document.write(script);
+        }
+    },
+
+    callback: function () {
+        initializeAds();
+    }
+};
+
+/**
+ * Retrieves a cookie value by name.
+ *
+ * @param name
+ * @returns {unknown}
+ */
+function mst_getCookieValue(name) {
+    return document.cookie.match('(^|;)\\s*' + name + '\\s*=\\s*([^;]+)')?.pop() || '';
+}
+
+window['allaboutfeedSpecials'] = allaboutfeedSpecials;
+
+allaboutfeedSpecials.defineSpecialsSlots();
+
+whenConsentStateKnown(initializeAds);
+
+let gptScript = document.createElement('script');
+gptScript.src = 'https://securepubads.g.doubleclick.net/tag/js/gpt.js';
+gptScript.async = true;
+document.getElementsByTagName('head')[0].appendChild(gptScript);</script>  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://sst.futurefarming.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-P76RMKM');</script> <link media="all" href="https://www.futurefarming.com/app/cache/autoptimize/css/autoptimize_70c181e599eaca1064eaa959216c194f.css" rel="stylesheet"><title>Source.ag receives investment to support growers with AI - Future Farming</title><meta name="description" content="Source.ag, AI provider for greenhouse growers, announced the successful completion of its Series A extension financing." /><link rel="canonical" href="https://www.futurefarming.com/smart-farming/source-ag-receives-investment-to-support-growers-with-ai/" /><meta property="og:locale" content="en_US" /><meta property="og:type" content="article" /><meta property="og:title" content="Source.ag receives investment to support growers with AI - Future Farming" /><meta property="og:description" content="Source.ag, AI provider for greenhouse growers, announced the successful completion of its Series A extension financing." /><meta property="og:url" content="https://www.futurefarming.com/smart-farming/source-ag-receives-investment-to-support-growers-with-ai/" /><meta property="og:site_name" content="Future Farming" /><meta property="article:publisher" content="https://www.facebook.com/futurefarmingonline/" /><meta property="article:published_time" content="2023-06-26T07:30:00+00:00" /><meta property="article:modified_time" content="2025-04-16T06:57:26+00:00" /><meta property="og:image" content="https://www.futurefarming.com/app/uploads/2023/06/IMG_SourceAG.jpg" /><meta property="og:image:width" content="1080" /><meta property="og:image:height" content="720" /><meta property="og:image:type" content="image/jpeg" /><meta name="author" content="Ed Asscheman" /><meta name="twitter:card" content="summary_large_image" /><meta name="twitter:creator" content="@futurefarming_" /><meta name="twitter:site" content="@futurefarming_" /><meta name="twitter:label1" content="Written by" /><meta name="twitter:data1" content="Ed Asscheman" /><meta name="twitter:label2" content="Est. reading time" /><meta name="twitter:data2" content="2 minutes" /> <script type="application/ld+json" class="yoast-schema-graph">{"@context":"https:\/\/schema.org","@graph":[{"@type":"Article","@id":"https:\/\/www.futurefarming.com\/smart-farming\/source-ag-receives-investment-to-support-growers-with-ai\/#article","isPartOf":{"@id":"https:\/\/www.futurefarming.com\/smart-farming\/source-ag-receives-investment-to-support-growers-with-ai\/"},"author":{"name":"Ed Asscheman","@id":"https:\/\/www.futurefarming.com\/#\/schema\/person\/9618109d58df028bc7e248e100e85689"},"headline":"Source.ag receives investment to support growers with AI","datePublished":"2023-06-26T07:30:00+00:00","dateModified":"2025-04-16T06:57:26+00:00","mainEntityOfPage":{"@id":"https:\/\/www.futurefarming.com\/smart-farming\/source-ag-receives-investment-to-support-growers-with-ai\/"},"wordCount":317,"publisher":{"@id":"https:\/\/www.futurefarming.com\/#organization"},"image":{"@id":"https:\/\/www.futurefarming.com\/smart-farming\/source-ag-receives-investment-to-support-growers-with-ai\/#primaryimage"},"thumbnailUrl":"https:\/\/www.futurefarming.com\/app\/uploads\/2023\/06\/IMG_SourceAG.jpg","keywords":["ai"],"articleSection":["Indoor farming","Smart farming"],"inLanguage":"en-US"},{"@type":"WebPage","@id":"https:\/\/www.futurefarming.com\/smart-farming\/source-ag-receives-investment-to-support-growers-with-ai\/","url":"https:\/\/www.futurefarming.com\/smart-farming\/source-ag-receives-investment-to-support-growers-with-ai\/","name":"Source.ag receives investment to support growers with AI - Future Farming","isPartOf":{"@id":"https:\/\/www.futurefarming.com\/#website"},"primaryImageOfPage":{"@id":"https:\/\/www.futurefarming.com\/smart-farming\/source-ag-receives-investment-to-support-growers-with-ai\/#primaryimage"},"image":{"@id":"https:\/\/www.futurefarming.com\/smart-farming\/source-ag-receives-investment-to-support-growers-with-ai\/#primaryimage"},"thumbnailUrl":"https:\/\/www.futurefarming.com\/app\/uploads\/2023\/06\/IMG_SourceAG.jpg","datePublished":"2023-06-26T07:30:00+00:00","dateModified":"2025-04-16T06:57:26+00:00","description":"Source.ag, AI provider for greenhouse growers, announced the successful completion of its Series A extension financing.","breadcrumb":{"@id":"https:\/\/www.futurefarming.com\/smart-farming\/source-ag-receives-investment-to-support-growers-with-ai\/#breadcrumb"},"inLanguage":"en-US","potentialAction":[{"@type":"ReadAction","target":["https:\/\/www.futurefarming.com\/smart-farming\/source-ag-receives-investment-to-support-growers-with-ai\/"]}]},{"@type":"ImageObject","inLanguage":"en-US","@id":"https:\/\/www.futurefarming.com\/smart-farming\/source-ag-receives-investment-to-support-growers-with-ai\/#primaryimage","url":"https:\/\/www.futurefarming.com\/app\/uploads\/2023\/06\/IMG_SourceAG.jpg","contentUrl":"https:\/\/www.futurefarming.com\/app\/uploads\/2023\/06\/IMG_SourceAG.jpg","width":1080,"height":720,"caption":"Source AG"},{"@type":"BreadcrumbList","@id":"https:\/\/www.futurefarming.com\/smart-farming\/source-ag-receives-investment-to-support-growers-with-ai\/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https:\/\/www.futurefarming.com\/"},{"@type":"ListItem","position":2,"name":"Source.ag receives investment to support growers with AI"}]},{"@type":"WebSite","@id":"https:\/\/www.futurefarming.com\/#website","url":"https:\/\/www.futurefarming.com\/","name":"Future Farming","description":"Gateway to the world of smart farming","publisher":{"@id":"https:\/\/www.futurefarming.com\/#organization"},"potentialAction":[{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https:\/\/www.futurefarming.com\/?s={search_term_string}"},"query-input":{"@type":"PropertyValueSpecification","valueRequired":true,"valueName":"search_term_string"}}],"inLanguage":"en-US"},{"@type":"Organization","@id":"https:\/\/www.futurefarming.com\/#organization","name":"Future Farming","url":"https:\/\/www.futurefarming.com\/","logo":{"@type":"ImageObject","inLanguage":"en-US","@id":"https:\/\/www.futurefarming.com\/#\/schema\/logo\/image\/","url":"https:\/\/www.futurefarming.com\/app\/uploads\/2021\/02\/Logo-FUT-01.png","contentUrl":"https:\/\/www.futurefarming.com\/app\/uploads\/2021\/02\/Logo-FUT-01.png","width":728,"height":72,"caption":"Future Farming"},"image":{"@id":"https:\/\/www.futurefarming.com\/#\/schema\/logo\/image\/"},"sameAs":["https:\/\/www.facebook.com\/futurefarmingonline\/","https:\/\/x.com\/futurefarming_","https:\/\/www.linkedin.com\/company\/future-farming\/","https:\/\/www.youtube.com\/channel\/UCdpZF0O_HCrfo2YRb8crBEA"]},{"@type":"Person","@id":"https:\/\/www.futurefarming.com\/#\/schema\/person\/9618109d58df028bc7e248e100e85689","name":"Ed Asscheman","image":{"@type":"ImageObject","inLanguage":"en-US","@id":"https:\/\/secure.gravatar.com\/avatar\/c4dc4b1349ccb46083900713130ece52729105c865f5199f8cd435e76f28f4e7?s=96&d=mm&r=g","url":"https:\/\/secure.gravatar.com\/avatar\/c4dc4b1349ccb46083900713130ece52729105c865f5199f8cd435e76f28f4e7?s=96&d=mm&r=g","contentUrl":"https:\/\/secure.gravatar.com\/avatar\/c4dc4b1349ccb46083900713130ece52729105c865f5199f8cd435e76f28f4e7?s=96&d=mm&r=g","caption":"Ed Asscheman"},"url":"https:\/\/www.futurefarming.com\/author\/ed-asscheman\/"}]}</script> <link rel='dns-prefetch' href='//static.addtoany.com' /><link rel='dns-prefetch' href='//maxcdn.bootstrapcdn.com' /><link href='https://sp-ao.shortpixel.ai' rel='preconnect' /><link rel='stylesheet' id='font-awesome-css' href='https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css' media='all' /> <script id="addtoany-core-js-before">window.a2a_config=window.a2a_config||{};a2a_config.callbacks=[];a2a_config.overlays=[];a2a_config.templates={};
+a2a_config.icon_color="#2a2a2a,#ffffff";
+
+//# sourceURL=addtoany-core-js-before</script> <script id="addtoany-core-js" defer src="https://static.addtoany.com/menu/page.js"></script> <script id="responsive-lightbox-js-before">var rlArgs = {"script":"swipebox","selector":"lightbox","customEvents":"","activeGalleries":true,"animation":true,"hideCloseButtonOnMobile":false,"removeBarsOnMobile":false,"hideBars":true,"hideBarsDelay":5000,"videoMaxWidth":1080,"useSVG":true,"loopAtEnd":false,"woocommerce_gallery":false,"ajaxurl":"https:\/\/www.futurefarming.com\/wp\/wp-admin\/admin-ajax.php","nonce":"8257a57fe6","preview":false,"postId":18450,"scriptExtension":false};
+
+//# sourceURL=responsive-lightbox-js-before</script>  <script>window["mst_context"] = {
+		"articleType": "news",
+		"category": "indoor-farming, smart-farming",
+		"tags": "ai",
+		"author": "Ed Asscheman",
+		"creator": "ed.asscheman@ext.misset.com",
+		"csID": "171411",
+		"GUID": "0"
+	};</script>  <script>/**
+                     * Cookie consent control for CookieHub
+                     */
+                    function syncConsentFromCookieHub(event) {
+                        const ch = window.cookiehub;
+                        // Opt-out regions (CookieHub "C3", e.g. US states) may serve
+                        // personalised ads before the visitor answered the CMP. Everywhere
+                        // else we wait for an actual answer. Note that allowSale is also
+                        // true in the EU, so the region is the only safe discriminator.
+                        const region = typeof event?.region === 'string' ? event.region.trim().toUpperCase() : '';
+                        const c3Default = region === 'C3';
+                        let hasAnswered = typeof event?.answered === 'boolean' ? event.answered : null;
+
+                        if (hasAnswered === null) {
+                            try {
+                                hasAnswered = !!(ch && typeof ch.hasAnswered === 'function' && ch.hasAnswered());
+                            } catch (e) {
+                                hasAnswered = false;
+                            }
+                        }
+
+                        if (!ch || (!hasAnswered && !c3Default)) return;
+
+                        const has = (key) => {
+                            try {
+                                return !!(ch && ch.hasConsented && ch.hasConsented(key));
+                            } catch (e) {
+                                return false;
+                            }
+                        };
+
+                        const advertising = hasAnswered ? has('marketing') : c3Default;
+
+                        setConsentState({
+                            advertising,
+                            analytics: has('analytics'),
+                        });
+                    }
+
+                    const cpm = {
+                        onInitialise: (event) => {
+                            syncConsentFromCookieHub(event);
+                        },
+                        onStatusChange: (event) => {
+                            syncConsentFromCookieHub(event);
+                        },
+                    }
+
+                    function waitFor(predicate, timeout) {
+                        return new Promise((resolve, reject) => {
+                            let running = true;
+
+                            const check = async () => {
+                                const res = await predicate();
+                                if (res) return resolve(res);
+                                if (running) setTimeout(check, 100);
+                            };
+
+                            check();
+
+                            if (!timeout) return;
+                            setTimeout(() => {
+                                running = false;
+                                reject();
+                            }, timeout);
+                        });
+                    }
+
+                    document.addEventListener("DOMContentLoaded", function() {
+                        waitFor(() => window.cookiehub, 5000).then(function() {
+                            window.cookiehub.load(cpm);
+                            syncConsentFromCookieHub();
+                        });
+                    });</script> <script src="https://cdn.cookiehub.eu/tcf/v3/stub.js"></script> <script src="https://cdn.cookiehub.eu/c2/cf320d01.js"></script> <meta name="cs:id" content="171411" /> <script>(function (src) {
+            const a = document.createElement('script');
+            a.type = 'text/javascript';
+            a.async = true;
+            a.src = src;
+            const b = document.getElementsByTagName('script')[0];
+            b.parentNode.insertBefore(a, b)
+        })(`https://id-eu.piano.io/xbuilder/experience/load?aid=YV1tYCagpe`);
+
+        window.tp = window.tp || [];
+
+        window.tpInitListeners = {
+            add(cb) {
+                window.tp.push(['init', () => cb(window.tp)]);
+            }
+        };
+
+        window.freave = {
+            pianoAid: "YV1tYCagpe",
+            resourceId: "RPD7R5E,RCME64R,RNKMNAS,RRG9CEA",
+            pianoServer: "id-eu.piano.io",
+            gformNewsletterRegistrationFormId: "",
+            gformNewsletterRegistrationFormFieldNameEmail: "",
+            gformNewsletterRegistrationFormFieldNameFirstName: "",
+        }
+
+        const cookieIsSet = (cookieName) => {
+            return document.cookie.split(';').some(item => item.trim().startsWith(`${cookieName}=`));
+        }
+
+        const waitForCookieValue = (cookieName, callback, interval = 500, current = 0) => {
+            const max = 300 * 1000 / interval; // 5 minutes
+            if (current > max) {
+                throw new Error('Could not read cookie value in time (5 minutes)');
+            }
+
+            if (cookieIsSet(cookieName)) {
+                const cookieValue = document.cookie.split(';')
+                    .find(item => item.trim().startsWith(`${cookieName}=`)).split('=')[1];
+                callback(cookieValue);
+            } else {
+                setTimeout(() => waitForCookieValue(cookieName, callback, interval, ++current), interval);
+            }
+        }
+
+        const waitForUnsetCookieValue = (cookieName, callback, interval = 500, current = 0) => {
+            const max = 300 * 1000 / interval; // 5 minutes
+            if (current > max) {
+                throw new Error('Cookie value is still present after limit. (5 minutes)');
+            }
+            if (!cookieIsSet(cookieName)) {
+                callback();
+            } else {
+                setTimeout(() => waitForUnsetCookieValue(cookieName, callback, interval, ++current), interval);
+            }
+        }
+
+        const missetGoogleAnalyticsPluginIsActive = true;
+        window.tp.push(['addHandler', 'loginSuccess', function (loginData) {
+            waitForCookieValue('__tac', () => {
+                setLoginLogoutButtonToLogout();
+                const pianoUser = window.tp.pianoId.getUser();
+                // check if user has confirmed email address, and if not, check if user needs to confirm it, and if not, do redirect (since doi is done or not needed)
+                // check source to see if we need to redirect after login
+                const doRedirect = (loginData?.source === "PIANOID") && (pianoUser.confirmed || !pianoUser.email_confirmation_required);
+                if (missetGoogleAnalyticsPluginIsActive) {
+                    if (loginData?.registration) {
+                        //waiting for signup datalayer event
+                        updateDataLayer({
+                            event: 'signup',
+                            eventCallback: () => {
+                                console.log('Callback triggered for event: signup');
+                                window.tp.experience.execute();
+                            },
+                        });
+                    } else {
+                        //waiting for login datalayer event
+                        updateDataLayer({
+                            event: 'login',
+                            eventCallback: () => {
+                                console.log('Callback triggered for event: login');
+                                if (doRedirect) {
+                                  location.assign(location.pathname);
+                                }
+                            },
+                        });
+                    }
+                } else {
+                    //not waiting for datalayer events
+                    if (doRedirect) {
+                      location.assign(location.pathname);
+                    }
+                }
+            });
+        }]);
+
+        window.tp.push(['addHandler', 'registrationSuccess', function () {
+            waitForCookieValue('__tac', () => {
+                const user = window.tp.pianoId.getUser();
+                const firstName = user?.firstName;
+                const emailAddress = user?.email;
+                window.tp.pianoId.loadExtendedUser({
+                    extendedUserLoaded: function (extendedUserData) {
+                        let newsletterOptIn = false;
+                        const today = new Date();
+                        const formattedDate = today.toISOString().split('T')[0];
+
+                        const customFieldValues = extendedUserData?.custom_field_values || [];
+                        for (const i in customFieldValues) {
+                            const fieldName = customFieldValues[i].field_name;
+                            const fieldValue = customFieldValues[i].value;
+                            if (fieldName === 'Newsletteroptin' || fieldName.startsWith('EmailOptIn')) {
+                                newsletterOptIn = fieldValue;
+                            }
+                        }
+
+                        const newsletterRegistrationDate = newsletterOptIn.toString().toLowerCase() === "true" ? formattedDate : null;
+
+                        const dataToSend = {
+                            contact: {
+                                email: emailAddress,
+                                firstName: firstName,
+                                newsletterOptIn: newsletterOptIn,
+                                currentDate: formattedDate,
+                                newsletterRegistrationDate: newsletterRegistrationDate
+                            }
+                        };
+
+                        postDataToZapierHook(dataToSend);
+                    },
+                });
+            });
+        }]);
+
+        window.tp.push(['addHandler', 'logout', function () {
+            waitForUnsetCookieValue('__tac', () => {
+                setLoginLogoutButtonToLogin();
+                location.reload();
+            });
+        }]);
+
+        const tags = [];
+        if (window.mst_global_context) {
+            if (window.mst_global_context.content.is_premium) {
+                tags.push('Premium');
+            }
+        }
+
+        window.tp.push(['setTags', tags]);
+
+        function postDataToZapierHook(dataToSend) {
+            fetch('/wp-json/zapier/v1/send-data', {
+                method: 'POST',
+                credentials: 'same-origin',
+                headers: {
+                    'Content-Type': 'application/json',
+                },
+                body: JSON.stringify(dataToSend)
+            })
+                .then(response => response.json())
+                .then(data => {
+                    if (data !== 'data successfully sent to zapier') {
+                        console.error('failed to send data to zapier');
+                    }
+                })
+                .catch(error => {
+                    console.error('error sending data to wordpress endpoint:', error);
+                });
+        }
+
+        function setLoginLogoutButtonToLogin() {
+            document.getElementById('pianoLogin').style.display = 'inline-flex';
+            document.getElementById('pianoLogout').style.display = 'none';
+        }
+
+        function setLoginLogoutButtonToLogout() {
+            document.getElementById('pianoLogin').style.display = 'none';
+            document.getElementById('pianoLogout').style.display = 'inline-flex';
+        }
+
+
+        function pianoLoginOrLogout() {
+            window.tpInitListeners.add(function (tp) {
+                if (tp && tp.user && !tp.pianoId.isUserValid()) {
+                    tp.user.showLogin();
+                } else {
+                    if (!(tp?.user) ?? false) {
+                        return;
+                    }
+                    tp.user.logout();
+                }
+            });
+        }
+
+        function pianoLogin() {
+            window.tpInitListeners.add(function (tp) {
+                if (tp && tp.user && !tp.pianoId.isUserValid()) {
+                    tp.user.showLogin();
+                }
+            });
+        }
+
+        function pianoLogout() {
+            window.tpInitListeners.add(function (tp) {
+                if (!(tp?.user) ?? false) {
+                    return;
+                }
+                tp.user.logout();
+            });
+        }
+
+        window.tpInitListeners.add(function(tp) {
+            // Password can be reset only if user is anonymous
+            if (!tp.user || tp.pianoId.isUserValid()) {
+                return;
+            }
+
+            // If URL has reset_token parameter
+            const tokenMatch = location.search.match(/reset_token=([A-Za-z0-9]+)/);
+            if (tokenMatch) {
+                // Get value of the token
+                const token = tokenMatch[1];
+                // Present password reset form with the found token
+                tp.pianoId.show({
+                    'resetPasswordToken': token,
+                    loggedIn: function () {
+                        // Once user logs in - refresh the page
+                        document.location.href = "/";
+                    }
+                });
+            }
+
+            // If URL has reset password parameter
+            const resetPassword = location.search.match(/reset_password=true/);
+            if (resetPassword) {
+                tp.pianoId.show({
+                    screen: 'restore'
+                });
+            }
+
+            // If URL has login parameter
+            const login = location.search.match(/login=true/);
+            if (login) {
+                tp.pianoId.show({
+                    screen: 'login'
+                });
+            }
+        });</script>  <script type='text/javascript'>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+document,'script','https://connect.facebook.net/en_US/fbevents.js?v=next');</script>  <script type='text/javascript'>var url = window.location.origin + '?ob=open-bridge';
+        fbq('set', 'openbridge', '579938509052282', url);</script> <script type='text/javascript'>fbq('init', '579938509052282', {}, {
+    "agent": "wordpress-7.0.2-3.0.16"
+})</script><script type='text/javascript'>fbq('track', 'PageView', []);</script>  <noscript> <img height="1" width="1" style="display:none" alt="fbpx"
+src="https://www.facebook.com/tr?id=579938509052282&ev=PageView&noscript=1" /> </noscript>  <script>window.dataLayer = window.dataLayer || [];
+
+                    window.mst_dl_variables = new class {
+                            constructor(props) {
+                                    this.set(props);
+                            }
+
+                            set(props) {
+                                    Object.assign(this, props);
+                            }
+                    }({"event":"page_load","page_type":"article","content_article_type":"News","content_publish_date":"2023-06-26 09:30:00","content_tags":"ai","content_author":"Ed Asscheman","content_category":"Indoor farming, Smart farming","content_id":18450,"content_name":"Source.ag receives investment to support growers with AI","content_url":"https:\/\/www.futurefarming.com\/smart-farming\/source-ag-receives-investment-to-support-growers-with-ai\/","is_premium_content":"false","is_partner_content":"false"});
+
+                    const updateDataLayer = (obj) => {
+                            const userCallback = obj.eventCallback;
+                            return new Promise((resolve) => {
+                                    obj.eventCallback = () => {
+                                            if (userCallback) userCallback();
+                                            resolve();
+                                    };
+                                    obj.eventTimeout ??= 2000;
+                                    dataLayer.push(obj);
+                            });
+                    }
+
+                    document.addEventListener("DOMContentLoaded", async () => {
+                            registerSharingEvents();
+
+                            async function hashValueWithSha256(message) {
+                                    const msgUint8 = new TextEncoder().encode(message); // encode as (utf-8) Uint8Array
+                                    const hashBuffer = await window.crypto.subtle.digest("SHA-256", msgUint8); // hash the message
+                                    const hashArray = Array.from(new Uint8Array(hashBuffer)); // convert buffer to byte array
+                                    const hashHex = hashArray
+                                    .map((b) => b.toString(16).padStart(2, "0"))
+                                    .join(""); // convert bytes to hex string
+                                    return hashHex;
+                            }
+
+                            const isNewsletterSubscriber = (extendedUserData) => {
+                                    return extendedUserData?.custom_field_values?.some(({field_name, value}) => (
+                                            (field_name === 'Newsletteroptin' || field_name.startsWith('EmailOptIn')) && value === "true"
+                                    )) ?? false;
+                            };
+
+                            const slugifyAndShorten = (input) => {
+                                    return input
+                                    .toString()
+                                    .toLowerCase()
+                                    .trim()
+                                    .replace(/free account - 3 articles per month/g, 'free-3-apm') // Shorten free acount
+                                    .replace(/gratis account - 3 artikelen per maand/g, 'gratis-3-apm') // Shorten free acount
+                                    .replace(/[^a-z0-9,]+/g, '-') // Replace non-alphanumerics except comma
+                                    .replace(/,+/g, ',') // Collapse multiple commas
+                                    .replace(/-+/g, '-') // Collapse multiple dashes
+                                    .replace(/,-|-,/g, ',') // Clean up dashes around commas
+                                    .replace(/^-|^,|-$|,$/g, ''); // Trim leading/trailing dashes
+                            };
+
+                            const pageVisit = async (userId, isPayingCustomer, resourceObjects) => (
+                                    new Promise((resolve) => {
+                                            window.tp.pianoId.loadExtendedUser({
+                                                    extendedUserLoaded: async (extendedUserData) => {
+                                                            const isNewsletterSubscriberValue = extendedUserData ? (isNewsletterSubscriber(extendedUserData) ? "true" : "false") : "false";
+
+                                                            // Create a comma-separated list of all resource names
+                                                            const typeSubscription = resourceObjects ? resourceObjects.map(r => r.name).join(", ") : "none";
+
+                                                            // Create a slugified and shortened version of the resource names
+                                                            // Only use resources where isBundledResource is false (do not include bundled resources)
+                                                            const subscriptionType = resourceObjects ? slugifyAndShorten(resourceObjects.filter(r => !r.isBundledResource).map(r => r.name).join(", ")) : "none";
+
+                                                            // Update the Misset Datalayer variables
+                                                            window.mst_dl_variables.set({
+                                                                    user_id: userId || null,
+                                                                    is_paying_customer: isPayingCustomer || "false",
+                                                                    type_subscription: typeSubscription,
+                                                                    subscription_type: subscriptionType,
+                                                                    is_newsletter_subscriber: isNewsletterSubscriberValue
+                                                            });
+                                                            const pageObject = {...window.mst_dl_variables};
+                                                            await updateDataLayer(pageObject);
+                                                            // Add property to make sure all the variabels are set
+                                                            window.mst_dl_variables_ready = true;
+                                                            resolve();
+                                                    },
+                                            });
+                                    })
+                            );
+
+                            const newsletterSubscribe = (isPayingCustomer, resourceObjects) => {
+                                    const newsletterFormId = "gform_4";
+                                    const newsletterForms = document.querySelectorAll(`[id="${newsletterFormId}"]`);
+                                    const typeSubscription = resourceObjects ? resourceObjects.map(r => r.name).join(", ") : "none";
+
+                                    if (!newsletterForms.length) {
+                                            return;
+                                    }
+
+                                    newsletterForms.forEach((newsletterForm) => {
+                                            newsletterForm.addEventListener("submit", async (e) => {
+                                                    const emailInput = newsletterForm.querySelector(".ginput_container_email input");
+                                                    const firstNameInput = newsletterForm.querySelector(".ginput_container_text input");
+
+                                                    const email = emailInput?.value || "";
+                                                    const firstName = firstNameInput?.value || "";
+
+                                                    if (!email) {
+                                                            return;
+                                                    }
+
+                                                    try {
+                                                            const hashedEmail = await hashValueWithSha256(email);
+                                                            await updateDataLayer({
+                                                                    event: "newsletter_sign_up",
+                                                                    email: hashedEmail,
+                                                                    first_name: firstName,
+                                                                    is_newsletter_subscriber: "true",
+                                                                    is_paying_customer: isPayingCustomer,
+                                                                    type_subscription: typeSubscription,
+                                                            });
+                                                    } catch (error) {
+                                                            console.error("Error processing newsletter subscription:", error);
+                                                    }
+                                            });
+                                    });
+                            };
+
+                            const loginAndRegistrationPiano = (isPayingCustomer, resourceObjects) => {
+                                    window.tpInitListeners?.add((tp) => {
+                                            tp.push(['addHandler', 'loginSuccess', (loginData) => {
+                                                    waitForCookieValue('__tac', (value) => {
+                                                            window.tp.pianoId.loadExtendedUser({
+                                                                    extendedUserLoaded: async (extendedUserData) => {
+                                                                            const hashedEmail = extendedUserData?.email
+                                                                                    ? await hashValueWithSha256(extendedUserData?.email)
+                                                                                    : undefined;
+
+                                                                            const typeSubscription = resourceObjects ? resourceObjects.map(r => r.name).join(", ") : "none";
+
+                                                                            const promises = [
+                                                                                    updateDataLayer({
+                                                                                            event: "login",
+                                                                                            user_id: extendedUserData.uid,
+                                                                                            email: hashedEmail ?? "",
+                                                                                            is_newsletter_subscriber: isNewsletterSubscriber(extendedUserData) ? "true" : "false",
+                                                                                            is_paying_customer: isPayingCustomer,
+                                                                                            type_subscription: typeSubscription,
+                                                                                    }),
+                                                                            ];
+
+                                                                            if (loginData?.registration) {
+                                                                                    promises.push(updateDataLayer({
+                                                                                            event: "signup",
+                                                                                            email: hashedEmail ?? "",
+                                                                                            is_newsletter_subscriber: isNewsletterSubscriber(extendedUserData) ? "true" : "false",
+                                                                                            is_paying_customer: isPayingCustomer,
+                                                                                            type_subscription: typeSubscription,
+                                                                                    }));
+                                                                            }
+
+                                                                            await Promise.all(promises);
+                                                                    }
+                                                            });
+                                                    });
+                                            }]);
+                                    });
+                            };
+
+                            const waitFor = [];
+
+                            const handleNoTpInitListeners = () => {
+                                    // page visit
+                                    waitFor.push(pageVisit(null, null, null));
+
+                                    // newsletter form submit
+                                    newsletterSubscribe(null, null);
+                            };
+
+                            const processAccessList = async (user, accessList) => {
+                                    let isPayingCustomer = "false";
+
+                                    // Get all parent access ids
+                                    const parentAccessIds = new Set(
+                                            accessList
+                                            .map(item => item?.parent_access_id)
+                                            .filter(Boolean)
+                                    );
+
+                                    const resourceObjects = accessList
+                                    .filter(item => item?.granted) // only granted resources
+                                    .map(item => {
+                                            const resourceName = item?.resource?.name ?? "";
+
+                                            // Check if this is a paying customer
+                                            if (
+                                                    !resourceName.toLowerCase().includes("free") &&
+                                                    !resourceName.toLowerCase().includes("gratis")
+                                            ) {
+                                                    isPayingCustomer = "true";
+                                            }
+
+                                            // the property isBundledResource indicates whether the resource is a bundled resource or not
+                                            return {
+                                                    name: resourceName,
+                                                    access_id: item?.access_id ?? null,
+                                                    isBundledResource: item?.access_id ? parentAccessIds.has(item.access_id) : false
+                                            };
+                                    });
+
+                                    // newsletter form submit
+                                    newsletterSubscribe(isPayingCustomer, resourceObjects);
+                                    // login & register
+                                    loginAndRegistrationPiano(isPayingCustomer, resourceObjects);
+                                    await pageVisit(user.uid, isPayingCustomer, resourceObjects);
+                            };
+
+                            const handleTpInitListeners = () => {
+                                    waitFor.push(
+                                            Promise.resolve(
+                                                    window.tpInitListeners.add(async (tp) => {
+                                                            const user = tp?.pianoId?.getUser();
+                                                            if (!user?.uid) {
+                                                                    newsletterSubscribe(null, null);
+                                                                    await pageVisit(null, null, null);
+                                                                    return;
+                                                            }
+
+                                                            await tp?.api.callApi("/access/list", {
+                                                                    cross_app: true,
+                                                                    expand_bundled: true
+                                                            }, async (res) => {
+                                                                    const accessList = res?.data || [];
+                                                                    await processAccessList(user, accessList);
+                                                            });
+                                                    })
+                                            )
+                                    );
+                            };
+
+                            window.tpInitListeners ? handleTpInitListeners() : handleNoTpInitListeners();
+
+                            // Search form
+                            const searchFormAction = (searchForm, searchTermField) => {
+                                    if (!searchTermField) return;
+
+                                    searchForm.addEventListener("submit", async (e) => {
+                                            await updateDataLayer({
+                                                    event: "search",
+                                                    search_term: searchTermField.value,
+                                            });
+                                    });
+                            }
+
+                            const searchFormDL = () => {
+                                    const searchForms = [...document.querySelectorAll("#searchform,.search-form")];
+                                    searchForms.forEach((form) => {
+                                            const searchTermField = form.querySelector("input[name='s']");
+                                            searchFormAction(form, searchTermField);
+                                    });
+                            };
+                            searchFormDL();
+
+
+                            // Search results
+                            const urlParams = new URLSearchParams(window.location.search);
+                            const searchTerm = urlParams.get("s");
+                            const searchResultsDL = () => {
+                                    waitFor.push(updateDataLayer({
+                                            event: "view_search_results",
+                                            search_term: searchTerm,
+                                    }));
+                            };
+                            if (searchTerm) searchResultsDL();
+
+
+                            // Show content list
+                            const getCategoryItems = () => {
+                                    return [{"content_id":18450,"content_name":"Source.ag receives investment to support growers with AI","content_author":"Ed Asscheman","content_category":"Indoor farming, Smart farming","content_publish_date":"2023-06-26 09:30:00","content_tags":"ai","content_article_type":"News","content_url":"https:\/\/www.futurefarming.com\/smart-farming\/source-ag-receives-investment-to-support-growers-with-ai\/"}];
+                            };
+
+                            const showContentList = async () => {
+                                    const term = null;
+                                    if (!term || !getCategoryItems()) return;
+
+                                    await updateDataLayer({
+                                            event: "view_content_list",
+                                            list_id: term.slug,
+                                            list_name: term.name,
+                                            contents: getCategoryItems(),
+                                    });
+                            };
+                            if (false) {
+                                    waitFor.push(showContentList());
+                            }
+
+
+                            // Select content
+                            const selectContent = () => {
+                                    const items = document.querySelectorAll('.category-cell');
+
+                                    items.forEach((i) => {
+                                            i.querySelectorAll('a').forEach((a) => {
+                                                    let linkIsClicked = false;
+
+                                                    a.addEventListener('click', async (e) => {
+                                                            if (linkIsClicked) {
+                                                                    return;
+                                                            }
+
+                                                            linkIsClicked = true;
+                                                            const content_item = getCategoryItems()?.find((ci) => ci.content_id === parseInt(i.id));
+                                                            if (!content_item) {
+                                                                    return;
+                                                            }
+
+                                                            await updateDataLayer({
+                                                                    event: "select_content",
+                                                                    ...content_item,
+                                                            });
+                                                    });
+                                            });
+                                    });
+                            };
+                            const isCategoryCellTypePage = document.querySelector('.category-cell-wrapper');
+                            if ((false) || (isCategoryCellTypePage ? true : false)) {
+                                    // selectContent(); // TODO: allow finding event data for all selectable content across titles
+                            }
+
+                            // give opportunity to wait for all promises, make sure it times out
+                            return new Promise(async (resolve, reject) => {
+                                    setTimeout(() => {
+                                            reject(new Error('Timeout'));
+                                    }, 3000);
+                                    await Promise.all(waitFor);
+                                    resolve();
+                            });
+                    });
+
+                    function registerSharingEvents() {
+                            const siteId = "international";
+                            if (!siteId) {
+                                    console.error('Site type not selected');
+                                    return;
+                            }
+                            const shareElements = (() => {
+                                    switch (siteId) {
+                                            case "boerderij":
+                                                    return document.querySelectorAll('.sharing');
+                                            case "trekker":
+                                                    return undefined;
+                                            case "international":
+                                                    return document.querySelectorAll('.addtoany_list');
+                                            case "flex":
+                                                    return document.querySelectorAll('.freave-sharing');
+                                    }
+                            })();
+                            shareElements?.forEach(element => {
+                                    element.addEventListener('click', async (e) => {
+                                            await updateDataLayer({
+                                                    event: "share",
+                                                    ...getShareType(e.target) ?? {
+                                                            share_type: 'unknown',
+                                                            platform: '',
+                                                    },
+                                                    ...{"content_article_type":"News","content_publish_date":"2023-06-26 09:30:00","content_tags":"ai","content_author":"Ed Asscheman","content_category":"Indoor farming, Smart farming","content_id":18450,"content_name":"Source.ag receives investment to support growers with AI","content_url":"https:\/\/www.futurefarming.com\/smart-farming\/source-ag-receives-investment-to-support-growers-with-ai\/"},
+                                            });
+                                    });
+                            });
+
+                            function getShareType(target) {
+                                    const anchor = target.closest('a');
+                                    switch (siteId) {
+                                            case 'boerderij':
+                                                    if (anchor?.href === '#print') {
+                                                            return {
+                                                                    share_type: 'print',
+                                                                    platform: '',
+                                                            };
+                                                    }
+                                                    if (anchor?.href.startsWith('mailto:')) {
+                                                            return {
+                                                                    share_type: 'email',
+                                                                    platform: '',
+                                                            };
+                                                    }
+                                                    return {
+                                                            share_type: 'social media',
+                                                            platform: getPlatformFromHref(anchor?.href ?? ''),
+                                                    };
+                                            case 'international':
+                                                    if (anchor?.href === '/#print') {
+                                                            return {
+                                                                    share_type: 'print',
+                                                                    platform: '',
+                                                            };
+                                                    }
+                                                    if (anchor?.href.startsWith('mailto:')) {
+                                                            return {
+                                                                    share_type: 'email',
+                                                                    platform: '',
+                                                            };
+                                                    }
+                                                    return {
+                                                            share_type: 'social media',
+                                                            platform: anchor?.href.split('/#')?.[1] ?? 'unknown',
+                                                    };
+                                            case 'flex':
+                                                    const sharingItemClass = 'freave-sharing-item';
+                                                    const item = target.closest(`.${sharingItemClass}`);
+                                                    if (item?.classList.contains('freave-sharing-print')) {
+                                                            return {
+                                                                    share_type: 'print',
+                                                                    platform: '',
+                                                            };
+                                                    }
+                                                    if (item?.classList.contains('freave-sharing-email')) {
+                                                            return {
+                                                                    share_type: 'email',
+                                                                    platform: '',
+                                                            };
+                                                    }
+                                                    if (item?.classList.contains('freave-sharing-copy')) {
+                                                            return {
+                                                                    share_type: 'copy',
+                                                                    platform: '',
+                                                            };
+                                                    }
+                                                    return {
+                                                            share_type: 'social media',
+                                                            platform: item?.href ? getPlatformFromHref(item.href) : '',
+                                                    };
+                                            default:
+                                                    return undefined;
+                                    }
+                            }
+
+                            function getPlatformFromHref(href) {
+                                    try {
+                                            const platformUrl = new URL(href);
+                                            if (platformUrl.protocol === 'whatsapp:') {
+                                                    return {
+                                                            share_type: 'social media',
+                                                            platform: 'whatsapp',
+                                                    };
+                                            }
+                                            return {
+                                                    share_type: 'social media',
+                                                    platform: platformUrl.hostname.split('.').at(-2),
+                                            };
+                                    } catch (e) {
+                                            return {
+                                                    share_type: 'unknown',
+                                                    platform: 'unknown',
+                                            };
+                                    }
+                            }
+                    }</script> <link rel="icon" href="https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_32,h_32/https://www.futurefarming.com/app/uploads/2021/02/cropped-FUT-favicon-32x32.png" sizes="32x32" /><link rel="icon" href="https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_192,h_192/https://www.futurefarming.com/app/uploads/2021/02/cropped-FUT-favicon-192x192.png" sizes="192x192" /><link rel="apple-touch-icon" href="https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_180,h_180/https://www.futurefarming.com/app/uploads/2021/02/cropped-FUT-favicon-180x180.png" /><meta name="msapplication-TileImage" content="https://www.futurefarming.com/app/uploads/2021/02/cropped-FUT-favicon-270x270.png" /> <script>document.addEventListener('DOMContentLoaded', function() {
+        document
+            .querySelectorAll(`
+                .woodwing-image.aligncenter,
+                figure.aligncenter,
+                .woodwing-image.alignleft,
+                figure.alignleft,
+                .woodwing-image.alignright,
+                figure.alignright
+            `)
+            .forEach((element) => {
+                const img = element.querySelector("img");
+                if (
+                    !(element instanceof HTMLElement) ||
+                    !(img instanceof HTMLImageElement)
+                ) {
+                return;
+            }
+            const maxWidth = element.classList.contains("aligncenter")
+                ? "100%"
+                : "50%";
+            if (img.complete) {
+                element.style.minWidth = `calc(min(${maxWidth}, ${getMinWidthOfImageContainer(img)}px))`;
+            } else {
+                img.onload = () => {
+                    element.style.minWidth = `calc(min(${maxWidth}, ${getMinWidthOfImageContainer(img)}px))`;
+                };
+            }
+          });
+    });
+    function getMinWidthOfImageContainer(image) {
+        return Math.max(image.naturalWidth, 200);
+    }</script> <style id="core-block-supports-inline-css">.wp-container-core-columns-is-layout-8f761849{flex-wrap:nowrap;}
+/*# sourceURL=core-block-supports-inline-css */</style></head><body class="wp-singular post-template-default single single-post postid-18450 single-format-standard wp-custom-logo wp-theme-wp-lite wp-child-theme-wp-lite-child regular"><a href="https://www.futurefarming.com/cdn-cgi/content?id=dyV_bNBSwPQ8j1cwbw2QAtV4ubRbGJAPxv5vFFEBU3U-1793814792.587173-1.2.1.1-aMzSGDttQMmQJtwv83mO0q3UK_X.ZWK1tKtTvTUnT05TN1FT5hXNcf4bkyqkbtMk" aria-hidden="true" rel="nofollow noopener" style="display: none !important; visibility: hidden !important"></a> <noscript><iframe src="https://sst.futurefarming.com/ns.html?id=GTM-P76RMKM" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript><div class="off-canvas position-right" id="offCanvasRight" data-off-canvas> <button class="close-button" aria-label="Close menu" type="button" data-close> <span aria-hidden="true">&times;</span> </button><ul id="menu-mobile-menu" class="menu" data-responsive-menu="accordion medium-dropdown" data-multi-open="false"><li id="menu-item-10232" class="menu-item menu-item-type-post_type menu-item-object-pillar-page menu-item-has-children has-dropdown menu-item-10232"><a href="https://www.futurefarming.com/dossier/buyers-guides/"><span>Buyers guides</span></a><ul class="dropdown menu vertical" data-dropdown-menu><li id="menu-item-11843" class="menu-item menu-item-type-post_type menu-item-object-pillar-page menu-item-11843"><a href="https://www.futurefarming.com/dossier/field-robots/"><span>Field robots</span></a></li><li id="menu-item-10239" class="menu-item menu-item-type-post_type menu-item-object-pillar-page menu-item-10239"><a href="https://www.futurefarming.com/dossier/autosteer-retrofit-kits-catalogue/"><span>Autosteer retrofit kits</span></a></li><li id="menu-item-10240" class="menu-item menu-item-type-post_type menu-item-object-pillar-page menu-item-10240"><a href="https://www.futurefarming.com/dossier/autonomous-retrofit-kits-catalogue/"><span>Autonomous Retrofit Kits</span></a></li><li id="menu-item-10241" class="menu-item menu-item-type-post_type menu-item-object-pillar-page menu-item-10241"><a href="https://www.futurefarming.com/dossier/autonomous-tractors-catalogue/"><span>Autonomous Tractors</span></a></li><li id="menu-item-10238" class="menu-item menu-item-type-post_type menu-item-object-pillar-page menu-item-10238"><a href="https://www.futurefarming.com/dossier/drone-catalogue/"><span>Drones</span></a></li><li id="menu-item-19744" class="menu-item menu-item-type-post_type menu-item-object-pillar-page menu-item-19744"><a href="https://www.futurefarming.com/dossier/smart-weeders/"><span>Smart weeders</span></a></li></ul></li><li id="menu-item-10233" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-has-children has-dropdown menu-item-10233"><a href="https://www.futurefarming.com/tech-in-focus/"><span>Tech in focus</span></a><ul class="dropdown menu vertical" data-dropdown-menu><li id="menu-item-10243" class="menu-item menu-item-type-post_type menu-item-object-pillar-page menu-item-10243"><a href="https://www.futurefarming.com/dossier/autonomous-semi-auto-steering-systems/"><span>Autonomous/semi-auto steering systems</span></a></li><li id="menu-item-10244" class="menu-item menu-item-type-post_type menu-item-object-pillar-page menu-item-10244"><a href="https://www.futurefarming.com/dossier/field-robots-2/"><span>Field robots</span></a></li><li id="menu-item-10245" class="menu-item menu-item-type-post_type menu-item-object-pillar-page menu-item-10245"><a href="https://www.futurefarming.com/dossier/drones/"><span>Drones</span></a></li></ul></li><li id="menu-item-10234" class="menu-item menu-item-type-taxonomy menu-item-object-category current-post-ancestor current-menu-parent current-post-parent menu-item-has-children active has-dropdown menu-item-10234"><a href="https://www.futurefarming.com/smart-farming/"><span>Smart farming</span></a><ul class="dropdown menu vertical" data-dropdown-menu><li id="menu-item-10250" class="menu-item menu-item-type-post_type menu-item-object-topic menu-item-10250"><a href="https://www.futurefarming.com/topic/indoor-farming/"><span>Indoor farming</span></a></li><li id="menu-item-10237" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-10237"><a href="https://www.futurefarming.com/smart-farming/tools-data/"><span>Tools &amp; data</span></a></li><li id="menu-item-10251" class="menu-item menu-item-type-post_type menu-item-object-topic menu-item-10251"><a href="https://www.futurefarming.com/topic/sustainability/"><span>Sustainability</span></a></li></ul></li><li id="menu-item-10235" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-has-children has-dropdown menu-item-10235"><a href="https://www.futurefarming.com/crop-solutions/"><span>Crop solutions</span></a><ul class="dropdown menu vertical" data-dropdown-menu><li id="menu-item-10247" class="menu-item menu-item-type-post_type menu-item-object-topic menu-item-10247"><a href="https://www.futurefarming.com/topic/fertilising/"><span>Fertilizing</span></a></li><li id="menu-item-10246" class="menu-item menu-item-type-post_type menu-item-object-topic menu-item-10246"><a href="https://www.futurefarming.com/topic/tillage/"><span>Tillage</span></a></li><li id="menu-item-10236" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-10236"><a href="https://www.futurefarming.com/crop-solutions/weed-pest-control/"><span>Weed/Pest control</span></a></li><li id="menu-item-22671" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-22671"><a href="https://www.futurefarming.com/crop-solutions/irigation/"><span>Irrigation</span></a></li><li id="menu-item-10248" class="menu-item menu-item-type-post_type menu-item-object-topic menu-item-10248"><a href="https://www.futurefarming.com/topic/harvest-storage/"><span>Harvest &#038; storage</span></a></li></ul></li><li id="menu-item-10252" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-10252"><a href="https://www.futurefarming.com/digital-magazine/"><span>Digital magazine</span></a></li><li id="menu-item-10253" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-10253"><a href="https://www.futurefarming.com/newsletter/"><span>Newsletter</span></a></li><li id="menu-item-10254" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-10254"><a href="https://www.futurefarming.com/our-sites/"><span>Our sites</span></a></li><li id="menu-item-10255" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-10255"><a href="http://subscription.futurefarming.com"><span>Subscribe</span></a></li></ul></div><div class="off-canvas-content" data-off-canvas-content><header id="header-wrap" class="site-header"><div class="outer-top-bar-section"><div class="top-bar-section burger"><div class="grid-container"><div class="flex-container align-right"><ul class="show-for-small-only"><li> <a class="button blue" onclick="pianoLoginOrLogout()" href="#">Login/Register</a></li><li> <a class="button blue" onclick="" href="https://subscription.futurefarming.com/">Subscribe</a></li></ul><ul id="menu-top-menu" class="align-center" data-responsive-menu="" ><li id="menu-item-13435" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-13435"><a href="https://www.futurefarming.com/our-content-partners/" class="button blue"><span>Partners</span></a></li><li id="menu-item-208" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-208"><a href="https://www.futurefarming.com/newsletter/" class="button blue"><span>Newsletter</span></a></li><li id="menu-item-210" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-210"><a href="https://subscription.futurefarming.com/" class="button blue"><span>Subscribe</span></a></li><li class="hide-for-small-only"><a href="#" onclick="pianoLoginOrLogout()" class=""><img decoding="async" id="pianoLogin" src="https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img/https://www.futurefarming.com/app/themes/wp-lite-child/images/user-black.png" alt="login" ><img decoding="async" id="pianoLogout" src="https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img/https://www.futurefarming.com/app/themes/wp-lite-child/images/logout.png" alt="logout" style="display: none;"></a></li></ul></div></div></div><div class="menu-wrapper"><div class="grid-container"><nav class="top-bar" data-topbar role="navigation"><div class="top-bar-left"><ul class=""><li class="name"> <a href="https://www.futurefarming.com" class="logo"> <img decoding="async" src="https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img/https://www.futurefarming.com/app/uploads/2021/02/Logo-FUT-01.png" alt="Future Farming" /> </a></li></ul></div><div class="top-bar-right flex-container align-middle"><ul id="menu-main-menu" class="menu hide-for-small-only" data-responsive-menu="drilldown medium-dropdown" ><li id="menu-item-6915" class="menu-item menu-item-type-post_type menu-item-object-pillar-page menu-item-has-children has-dropdown menu-item-6915"><a href="https://www.futurefarming.com/dossier/buyers-guides/"><span>Buyers guides</span></a><ul class="dropdown menu vertical" data-dropdown-menu><li id="menu-item-11827" class="menu-item menu-item-type-post_type menu-item-object-pillar-page menu-item-11827"><a href="https://www.futurefarming.com/dossier/field-robots/"><span>Field robots</span></a></li><li id="menu-item-6920" class="menu-item menu-item-type-post_type menu-item-object-pillar-page menu-item-6920"><a href="https://www.futurefarming.com/dossier/autonomous-tractors-catalogue/"><span>Autonomous Tractors</span></a></li><li id="menu-item-6919" class="menu-item menu-item-type-post_type menu-item-object-pillar-page menu-item-6919"><a href="https://www.futurefarming.com/dossier/autonomous-retrofit-kits-catalogue/"><span>Autonomous Retrofit Kits</span></a></li><li id="menu-item-7007" class="menu-item menu-item-type-post_type menu-item-object-pillar-page menu-item-7007"><a href="https://www.futurefarming.com/dossier/autosteer-retrofit-kits-catalogue/"><span>Autosteer Retrofit Kits</span></a></li><li id="menu-item-9872" class="menu-item menu-item-type-post_type menu-item-object-pillar-page menu-item-9872"><a href="https://www.futurefarming.com/dossier/drone-catalogue/"><span>Drones</span></a></li><li id="menu-item-17598" class="menu-item menu-item-type-post_type menu-item-object-pillar-page menu-item-17598"><a href="https://www.futurefarming.com/dossier/smart-weeders/"><span>Smart weeders</span></a></li></ul></li><li id="menu-item-6470" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-has-children has-dropdown menu-item-6470"><a href="https://www.futurefarming.com/tech-in-focus/"><span>Tech in focus</span></a><ul class="dropdown menu vertical" data-dropdown-menu><li id="menu-item-6696" class="menu-item menu-item-type-post_type menu-item-object-pillar-page menu-item-6696"><a href="https://www.futurefarming.com/dossier/drones/"><span>Drones</span></a></li><li id="menu-item-6697" class="menu-item menu-item-type-post_type menu-item-object-pillar-page menu-item-6697"><a href="https://www.futurefarming.com/dossier/field-robots-2/"><span>Field robots</span></a></li><li id="menu-item-7107" class="menu-item menu-item-type-post_type menu-item-object-pillar-page menu-item-7107"><a href="https://www.futurefarming.com/dossier/autonomous-semi-auto-steering-systems/"><span>Autonomous/semi-auto steering systems</span></a></li></ul></li><li id="menu-item-6467" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-has-children has-dropdown menu-item-6467"><a href="https://www.futurefarming.com/crop-solutions/"><span>Crop solutions</span></a><ul class="dropdown menu vertical" data-dropdown-menu><li id="menu-item-7508" class="menu-item menu-item-type-post_type menu-item-object-topic menu-item-7508"><a href="https://www.futurefarming.com/topic/fertilising/"><span>Fertilizing</span></a></li><li id="menu-item-7551" class="menu-item menu-item-type-post_type menu-item-object-topic menu-item-7551"><a href="https://www.futurefarming.com/topic/tillage/"><span>Tillage</span></a></li><li id="menu-item-6468" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-6468"><a href="https://www.futurefarming.com/crop-solutions/weed-pest-control/"><span>Weed/Pest control</span></a></li><li id="menu-item-17898" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-17898"><a href="https://www.futurefarming.com/crop-solutions/irigation/"><span>Irrigation</span></a></li><li id="menu-item-7077" class="menu-item menu-item-type-post_type menu-item-object-topic menu-item-7077"><a href="https://www.futurefarming.com/topic/harvest-storage/"><span>Harvest &#038; storage</span></a></li></ul></li><li id="menu-item-6469" class="menu-item menu-item-type-taxonomy menu-item-object-category current-post-ancestor current-menu-parent current-post-parent menu-item-has-children active has-dropdown menu-item-6469"><a href="https://www.futurefarming.com/smart-farming/"><span>Smart farming</span></a><ul class="dropdown menu vertical" data-dropdown-menu><li id="menu-item-7078" class="menu-item menu-item-type-post_type menu-item-object-topic menu-item-7078"><a href="https://www.futurefarming.com/topic/indoor-farming/"><span>Indoor farming</span></a></li><li id="menu-item-6475" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-6475"><a href="https://www.futurefarming.com/smart-farming/tools-data/"><span>Tools &amp; data</span></a></li><li id="menu-item-7079" class="menu-item menu-item-type-post_type menu-item-object-topic menu-item-7079"><a href="https://www.futurefarming.com/topic/sustainability/"><span>Sustainability</span></a></li></ul></li></ul><div class="search-wrap"> <a data-toggle="search_form" class="search-tottle"> <img decoding="async" src="https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img/https://www.futurefarming.com/app/themes/wp-lite-child/images/search-black.png" alt=""> </a><div class="" id="search_form" data-toggler=".is-expanded"><form role="search" method="get" id="searchform" action="https://www.futurefarming.com/"><div class="grid-x"><div class="cell auto"><input type="text" value="" name="s" id="s" placeholder="Search"></div><div class="cell shrink"><input type="submit" id="searchsubmit" value="Search" class="icon-button"></div><div class="cell shrink"><a class="close-search" data-toggle="search_form"><svg aria-hidden="true" focusable="false" data-prefix="fas" data-icon="times" class="svg-inline--fa fa-times fa-w-11" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 352 512"><path fill="#fff" d="M242.72 256l100.07-100.07c12.28-12.28 12.28-32.19 0-44.48l-22.24-22.24c-12.28-12.28-32.19-12.28-44.48 0L176 189.28 75.93 89.21c-12.28-12.28-32.19-12.28-44.48 0L9.21 111.45c-12.28 12.28-12.28 32.19 0 44.48L109.28 256 9.21 356.07c-12.28 12.28-12.28 32.19 0 44.48l22.24 22.24c12.28 12.28 32.2 12.28 44.48 0L176 322.72l100.07 100.07c12.28 12.28 32.2 12.28 44.48 0l22.24-22.24c12.28-12.28 12.28-32.19 0-44.48L242.72 256z"></path></svg></a></div></div></form></div><div class="user-menu1"><ul id="menu-logged-in-user-menu" class="" data-responsive-menu="" ><li id="menu-item-6458" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6458"><a href="?auth=logout"><span>Logout</span></a></li></ul></div> <button class="menu-icon show-for-small-only" type="button" data-open="offCanvasRight"></button></div></div></nav></div></div></div><div id="catcher"></div><div class="bottom-bar blue hide-for-small-only"><div class="grid-container"><div class=" flex-container align-right"> <span id="custom_html-5" class="widget_text widget_custom_html"><div class="textwidget custom-html-widget">Gateway to the world of smart farming</div></span></div></div></div></header><div id="custom_html-9" class="widget_text grid-container widget_custom_html"><div class="textwidget custom-html-widget"><p></p><center><p></p><div class="ad ad--rectangle"><div id="BillboardTop"> <script>displayGPT('BillboardTop');</script> </div></div><p></p></center><p></p><div id="OutOfPage"></div></div></div><div class="site-content"><div class="grid-container"><div itemscope itemtype="https://schema.org/NewsArticle" class="section article-page"><meta itemprop="isAccessibleForFree" content="true"><div class="grid-x grid-margin-x align-justify"><div class="medium-8 cell"><div class="article-header"><h1>Source.ag receives investment to support growers with AI</h1><div class="meta-header flex-container align-justify"><div class="aout-article"> <span>26-06-2023</span> | <a href="https://www.futurefarming.com/smart-farming/indoor-farming/" rel="tag">Indoor farming</a> | <a href="https://www.futurefarming.com/smart-farming/" rel="tag">Smart farming</a> | <a href="https://www.futurefarming.com/article-type/news/" rel="tag">News</a></div><div class="share-article"><div class="a2a_kit a2a_kit_size_32 addtoany_list" data-a2a-url="https://www.futurefarming.com/smart-farming/source-ag-receives-investment-to-support-growers-with-ai/" data-a2a-title="Source.ag receives investment to support growers with AI"><a class="a2a_button_linkedin" href="https://www.addtoany.com/add_to/linkedin?linkurl=https%3A%2F%2Fwww.futurefarming.com%2Fsmart-farming%2Fsource-ag-receives-investment-to-support-growers-with-ai%2F&amp;linkname=Source.ag%20receives%20investment%20to%20support%20growers%20with%20AI" title="LinkedIn" rel="nofollow noopener" target="_blank"></a><a class="a2a_button_facebook" href="https://www.addtoany.com/add_to/facebook?linkurl=https%3A%2F%2Fwww.futurefarming.com%2Fsmart-farming%2Fsource-ag-receives-investment-to-support-growers-with-ai%2F&amp;linkname=Source.ag%20receives%20investment%20to%20support%20growers%20with%20AI" title="Facebook" rel="nofollow noopener" target="_blank"></a><a class="a2a_button_x" href="https://www.addtoany.com/add_to/x?linkurl=https%3A%2F%2Fwww.futurefarming.com%2Fsmart-farming%2Fsource-ag-receives-investment-to-support-growers-with-ai%2F&amp;linkname=Source.ag%20receives%20investment%20to%20support%20growers%20with%20AI" title="X" rel="nofollow noopener" target="_blank"></a><a class="a2a_button_whatsapp" href="https://www.addtoany.com/add_to/whatsapp?linkurl=https%3A%2F%2Fwww.futurefarming.com%2Fsmart-farming%2Fsource-ag-receives-investment-to-support-growers-with-ai%2F&amp;linkname=Source.ag%20receives%20investment%20to%20support%20growers%20with%20AI" title="WhatsApp" rel="nofollow noopener" target="_blank"></a><a class="a2a_button_print" href="https://www.addtoany.com/add_to/print?linkurl=https%3A%2F%2Fwww.futurefarming.com%2Fsmart-farming%2Fsource-ag-receives-investment-to-support-growers-with-ai%2F&amp;linkname=Source.ag%20receives%20investment%20to%20support%20growers%20with%20AI" title="Print" rel="nofollow noopener" target="_blank"></a></div></div></div><figure><img width="848" height="565" src="https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_848,h_565/https://www.futurefarming.com/app/uploads/2023/06/IMG_SourceAG-848x565.jpg" class="attachment-single-post size-single-post wp-post-image" alt="Source AG" decoding="async" fetchpriority="high" srcset="https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_848/https://www.futurefarming.com/app/uploads/2023/06/IMG_SourceAG-848x565.jpg 848w, https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_300/https://www.futurefarming.com/app/uploads/2023/06/IMG_SourceAG-300x200.jpg 300w, https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_1024/https://www.futurefarming.com/app/uploads/2023/06/IMG_SourceAG-1024x683.jpg 1024w, https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_768/https://www.futurefarming.com/app/uploads/2023/06/IMG_SourceAG-768x512.jpg 768w, https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_414/https://www.futurefarming.com/app/uploads/2023/06/IMG_SourceAG-414x276.jpg 414w, https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_389/https://www.futurefarming.com/app/uploads/2023/06/IMG_SourceAG-389x260.jpg 389w, https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_288/https://www.futurefarming.com/app/uploads/2023/06/IMG_SourceAG-288x192.jpg 288w, https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_1080/https://www.futurefarming.com/app/uploads/2023/06/IMG_SourceAG.jpg 1080w" sizes="(max-width: 848px) 100vw, 848px" /><figcaption class="text-left">Source AG</figcaption></figure></div><div id="A3F26B77-88F7-7CAF-41B9-4EB975E8BF23" class="intro"><p class="Intro">Source.ag, AI provider for greenhouse growers, announced the successful completion of its Series A extension financing. The additional funding of $ 4M was split between SK networks, made through its US investment corporation Hico Capital, and existing investor MIT-affiliated E14 fund, bringing the total investment for this round to $ 27M.</p></div><div id="B787BAC2-D0A7-56E0-3937-C03C972F234F" class="tekst"><p>Earlier this year, <a href="https://source.ag/news/source-ag-receives-continued-investment-to-empower-growers-with-ai" target="_blank" rel="noopener">Source.ag</a> announced it had closed $ 23 million in its Series A funding round led by long term existing investors Astanor Ventures, Acre Venture Partners, and several of the Netherlands’ leading greenhouse operators.</p><p>Greenhouse agriculture is a proven solution to sustainable, local, and climate-resilient food production: it produces up to 15 times higher yields without the need for arable land and uses up to 20 times less water versus traditional farming methods. Source.ag focuses on the largest global fresh vegetable segments such as tomatoes and peppers, with the ambition to ultimately help all fruit and vegetable growers.</p><h2>More AI products</h2><p>Source.ag plans to introduce more AI products later this year by supporting greenhouse growers with advice on the optimal way to grow their crops. By utilizing a digital twin of a greenhouse facility, Source Cultivate is able to simulate plant biology and predict expected resource usage and yield for all weeks. This technology is also tailored to specific cultivars, allowing farmers and cultivators to make informed decisions and maximize their crop yields. The new funding will also help Source.ag expand its AI to support even more crop types and farming methods.</p><p>Rien Kamman, CEO and co-founder of Source.ag: “The global demand for greenhouse agriculture is rising, but its growth is being hindered by the shortage of experienced growers and unprecedented economic and climate-based challenges. We are proud to partner with Dutch master growers to create an AI platform that will empower growers globally and optimize their crops’ growth in the short and long term.”</p></div><div class="mst-content-marketing"><div class="wp-block-columns has-background is-layout-flex wp-container-core-columns-is-layout-8f761849 wp-block-columns-is-layout-flex" style="background-color: #46a2a354; padding: 24px; border-radius: 4px;"><div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow" style="flex-basis: 80%;"><h2 class="wp-block-heading has-text-align-left">Join 17,000+ subscribers</h2><p class="wp-block-paragraph">Subscribe to our newsletter to stay updated about all the need-to-know content in the agricultural sector, two times a week.</p> <script type="text/javascript">var gform;gform||(document.addEventListener("gform_main_scripts_loaded",function(){gform.scriptsLoaded=!0}),window.addEventListener("DOMContentLoaded",function(){gform.domLoaded=!0}),gform={domLoaded:!1,scriptsLoaded:!1,initializeOnLoaded:function(o){gform.domLoaded&&gform.scriptsLoaded?o():!gform.domLoaded&&gform.scriptsLoaded?window.addEventListener("DOMContentLoaded",o):document.addEventListener("gform_main_scripts_loaded",o)},hooks:{action:{},filter:{}},addAction:function(o,n,r,t){gform.addHook("action",o,n,r,t)},addFilter:function(o,n,r,t){gform.addHook("filter",o,n,r,t)},doAction:function(o){gform.doHook("action",o,arguments)},applyFilters:function(o){return gform.doHook("filter",o,arguments)},removeAction:function(o,n){gform.removeHook("action",o,n)},removeFilter:function(o,n,r){gform.removeHook("filter",o,n,r)},addHook:function(o,n,r,t,i){null==gform.hooks[o][n]&&(gform.hooks[o][n]=[]);var e=gform.hooks[o][n];null==i&&(i=n+"_"+e.length),gform.hooks[o][n].push({tag:i,callable:r,priority:t=null==t?10:t})},doHook:function(n,o,r){var t;if(r=Array.prototype.slice.call(r,1),null!=gform.hooks[n][o]&&((o=gform.hooks[n][o]).sort(function(o,n){return o.priority-n.priority}),o.forEach(function(o){"function"!=typeof(t=o.callable)&&(t=window[t]),"action"==n?t.apply(null,r):r[0]=t.apply(null,r)})),"filter"==n)return r[0]},removeHook:function(o,n,t,i){var r;null!=gform.hooks[o][n]&&(r=(r=gform.hooks[o][n]).filter(function(o,n,r){return!!(null!=i&&i!=o.tag||null!=t&&t!=o.priority)}),gform.hooks[o][n]=r)}});</script> <div class='gf_browser_chrome gform_wrapper gravity-theme gform-theme--no-framework newsletter_wrapper' data-form-theme='gravity-theme' data-form-index='0' id='gform_wrapper_4' ><div class='gform_heading'><p class='gform_description'></p><p class='gform_required_legend'>&quot;<span class="gfield_required gfield_required_asterisk">*</span>&quot; indicates required fields</p></div><form method='post' enctype='multipart/form-data'  id='gform_4' class='newsletter' action='/smart-farming/source-ag-receives-investment-to-support-growers-with-ai/' data-formid='4' novalidate><div class='gform-body gform_body'><div id='gform_fields_4' class='gform_fields top_label form_sublabel_below description_below validation_below'><div id="field_4_1" class="gfield gfield--type-email gfield_contains_required field_sublabel_below gfield--no-description field_description_below field_validation_below gfield_visibility_visible"  data-js-reload="field_4_1" ><label class='gfield_label gform-field-label' for='input_4_1'>Email<span class="gfield_required"><span class="gfield_required gfield_required_asterisk">*</span></span></label><div class='ginput_container ginput_container_email'> <input name='input_1' id='input_4_1' type='email' value='' class='large'    aria-required="true" aria-invalid="false"  /></div></div><div id="field_4_2" class="gfield gfield--type-text gfield_contains_required field_sublabel_below gfield--no-description field_description_below field_validation_below gfield_visibility_visible"  data-js-reload="field_4_2" ><label class='gfield_label gform-field-label' for='input_4_2'>First name<span class="gfield_required"><span class="gfield_required gfield_required_asterisk">*</span></span></label><div class='ginput_container ginput_container_text'><input name='input_2' id='input_4_2' type='text' value='' class='large'     aria-required="true" aria-invalid="false"   /></div></div><div id="field_4_3" class="gfield gfield--type-hidden gform_hidden field_sublabel_below gfield--no-description field_description_below field_validation_below gfield_visibility_visible"  data-js-reload="field_4_3" ><div class='ginput_container ginput_container_text'><input name='input_3' id='input_4_3' type='hidden' class='gform_hidden'  aria-invalid="false" value='04/11/2026' /></div></div><div id="field_4_4" class="gfield gfield--type-honeypot gform_validation_container field_sublabel_below gfield--has-description field_description_below field_validation_below gfield_visibility_visible"  data-js-reload="field_4_4" ><label class='gfield_label gform-field-label' for='input_4_4'>Phone</label><div class='ginput_container'><input name='input_4' id='input_4_4' type='text' value='' autocomplete='new-password'/></div><div class='gfield_description' id='gfield_description_4_4'>This field is for validation purposes and should be left unchanged.</div></div></div></div><div class='gform_footer top_label'> <input type='submit' id='gform_submit_button_4' class='gform_button button' value='Subscribe'  onclick='if(window["gf_submitting_4"]){return false;}  if( !jQuery("#gform_4")[0].checkValidity || jQuery("#gform_4")[0].checkValidity()){window["gf_submitting_4"]=true;}  ' onkeypress='if( event.keyCode == 13 ){ if(window["gf_submitting_4"]){return false;} if( !jQuery("#gform_4")[0].checkValidity || jQuery("#gform_4")[0].checkValidity()){window["gf_submitting_4"]=true;}  jQuery("#gform_4").trigger("submit",[true]); }' /> <input type='hidden' class='gform_hidden' name='is_submit_4' value='1' /> <input type='hidden' class='gform_hidden' name='gform_submit' value='4' /> <input type='hidden' class='gform_hidden' name='gform_unique_id' value='' /> <input type='hidden' class='gform_hidden' name='state_4' value='WyJbXSIsImY0NDc2OWMxZjRhZjVkYjZkNWE1MDg4YTliMzQ3OGRmIl0=' /> <input type='hidden' class='gform_hidden' name='gform_target_page_number_4' id='gform_target_page_number_4' value='0' /> <input type='hidden' class='gform_hidden' name='gform_source_page_number_4' id='gform_source_page_number_4' value='1' /> <input type='hidden' name='gform_field_values' value='' /></div></form></div><script>gform.initializeOnLoaded( function() {gformInitSpinner( 4, 'https://www.futurefarming.com/app/plugins/gravityforms/images/spinner.svg', true );jQuery('#gform_ajax_frame_4').on('load',function(){var contents = jQuery(this).contents().find('*').html();var is_postback = contents.indexOf('GF_AJAX_POSTBACK') >= 0;if(!is_postback){return;}var form_content = jQuery(this).contents().find('#gform_wrapper_4');var is_confirmation = jQuery(this).contents().find('#gform_confirmation_wrapper_4').length > 0;var is_redirect = contents.indexOf('gformRedirect(){') >= 0;var is_form = form_content.length > 0 && ! is_redirect && ! is_confirmation;var mt = parseInt(jQuery('html').css('margin-top'), 10) + parseInt(jQuery('body').css('margin-top'), 10) + 100;if(is_form){jQuery('#gform_wrapper_4').html(form_content.html());if(form_content.hasClass('gform_validation_error')){jQuery('#gform_wrapper_4').addClass('gform_validation_error');} else {jQuery('#gform_wrapper_4').removeClass('gform_validation_error');}setTimeout( function() { /* delay the scroll by 50 milliseconds to fix a bug in chrome */  }, 50 );if(window['gformInitDatepicker']) {gformInitDatepicker();}if(window['gformInitPriceFields']) {gformInitPriceFields();}var current_page = jQuery('#gform_source_page_number_4').val();gformInitSpinner( 4, 'https://www.futurefarming.com/app/plugins/gravityforms/images/spinner.svg', true );jQuery(document).trigger('gform_page_loaded', [4, current_page]);window['gf_submitting_4'] = false;}else if(!is_redirect){var confirmation_content = jQuery(this).contents().find('.GF_AJAX_POSTBACK').html();if(!confirmation_content){confirmation_content = contents;}jQuery('#gform_wrapper_4').replaceWith(confirmation_content);jQuery(document).trigger('gform_confirmation_loaded', [4]);window['gf_submitting_4'] = false;wp.a11y.speak(jQuery('#gform_confirmation_message_4').text());}else{jQuery('#gform_4').append(contents);if(window['gformRedirect']) {gformRedirect();}}jQuery(document).trigger("gform_pre_post_render", [{ formId: "4", currentPage: "current_page", abort: function() { this.preventDefault(); } }]);                if (event && event.defaultPrevented) {                return;         }        const gformWrapperDiv = document.getElementById( "gform_wrapper_4" );        if ( gformWrapperDiv ) {            const visibilitySpan = document.createElement( "span" );            visibilitySpan.id = "gform_visibility_test_4";            gformWrapperDiv.insertAdjacentElement( "afterend", visibilitySpan );        }        const visibilityTestDiv = document.getElementById( "gform_visibility_test_4" );        let postRenderFired = false;                function triggerPostRender() {            if ( postRenderFired ) {                return;            }            postRenderFired = true;            jQuery( document ).trigger( 'gform_post_render', [4, current_page] );            gform.utils.trigger( { event: 'gform/postRender', native: false, data: { formId: 4, currentPage: current_page } } );            if ( visibilityTestDiv ) {                visibilityTestDiv.parentNode.removeChild( visibilityTestDiv );            }        }        function debounce( func, wait, immediate ) {            var timeout;            return function() {                var context = this, args = arguments;                var later = function() {                    timeout = null;                    if ( !immediate ) func.apply( context, args );                };                var callNow = immediate && !timeout;                clearTimeout( timeout );                timeout = setTimeout( later, wait );                if ( callNow ) func.apply( context, args );            };        }        const debouncedTriggerPostRender = debounce( function() {            triggerPostRender();        }, 200 );        if ( visibilityTestDiv && visibilityTestDiv.offsetParent === null ) {            const observer = new MutationObserver( ( mutations ) => {                mutations.forEach( ( mutation ) => {                    if ( mutation.type === 'attributes' && visibilityTestDiv.offsetParent !== null ) {                        debouncedTriggerPostRender();                        observer.disconnect();                    }                });            });            observer.observe( document.body, {                attributes: true,                childList: false,                subtree: true,                attributeFilter: [ 'style', 'class' ],            });        } else {            triggerPostRender();        }    } );} );</script> </div></div></div><div class="addtoany_share_save_container addtoany_content addtoany_content_bottom"><div class="a2a_kit a2a_kit_size_32 addtoany_list" data-a2a-url="https://www.futurefarming.com/smart-farming/source-ag-receives-investment-to-support-growers-with-ai/" data-a2a-title="Source.ag receives investment to support growers with AI"><a class="a2a_button_linkedin" href="https://www.addtoany.com/add_to/linkedin?linkurl=https%3A%2F%2Fwww.futurefarming.com%2Fsmart-farming%2Fsource-ag-receives-investment-to-support-growers-with-ai%2F&amp;linkname=Source.ag%20receives%20investment%20to%20support%20growers%20with%20AI" title="LinkedIn" rel="nofollow noopener" target="_blank"></a><a class="a2a_button_facebook" href="https://www.addtoany.com/add_to/facebook?linkurl=https%3A%2F%2Fwww.futurefarming.com%2Fsmart-farming%2Fsource-ag-receives-investment-to-support-growers-with-ai%2F&amp;linkname=Source.ag%20receives%20investment%20to%20support%20growers%20with%20AI" title="Facebook" rel="nofollow noopener" target="_blank"></a><a class="a2a_button_x" href="https://www.addtoany.com/add_to/x?linkurl=https%3A%2F%2Fwww.futurefarming.com%2Fsmart-farming%2Fsource-ag-receives-investment-to-support-growers-with-ai%2F&amp;linkname=Source.ag%20receives%20investment%20to%20support%20growers%20with%20AI" title="X" rel="nofollow noopener" target="_blank"></a><a class="a2a_button_whatsapp" href="https://www.addtoany.com/add_to/whatsapp?linkurl=https%3A%2F%2Fwww.futurefarming.com%2Fsmart-farming%2Fsource-ag-receives-investment-to-support-growers-with-ai%2F&amp;linkname=Source.ag%20receives%20investment%20to%20support%20growers%20with%20AI" title="WhatsApp" rel="nofollow noopener" target="_blank"></a><a class="a2a_button_print" href="https://www.addtoany.com/add_to/print?linkurl=https%3A%2F%2Fwww.futurefarming.com%2Fsmart-farming%2Fsource-ag-receives-investment-to-support-growers-with-ai%2F&amp;linkname=Source.ag%20receives%20investment%20to%20support%20growers%20with%20AI" title="Print" rel="nofollow noopener" target="_blank"></a></div></div><div class="author-article flex-container align-middle"><div class="img-wrap"> <img width="120" height="120" src="https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_120,h_120/https://www.futurefarming.com/app/uploads/2023/04/EdAsscheman.jpg" class="attachment-image-1-1 size-image-1-1" alt="Asscheman" decoding="async" /></div><div class="author-d"> <a class="name" href="https://www.futurefarming.com/author/ed-asscheman/">Ed Asscheman</a> <span class="aout-author">Online editor Future Farming</span></div></div><div class="tags-wrap hide-for-print"><h6 class="tag-title">More about</h6><ul><li><a href="https://www.futurefarming.com/tag/ai/" rel="tag">ai</a></li></ul></div><div id="custom_html-22" class="widget_text widget_custom_html"><div class="textwidget custom-html-widget"><script type="text/javascript" src="https://rbas.bbvms.com/a/futurefarming_inarticle.js"></script></div></div><div class="grid-x hide-for-print"><div class="medium-12 cell mr-20"><div class="title-bar blue related text-center small-title-bar">Related articles</div></div></div><div class="grid-x grid-margin-x hide-for-print"><div class="medium-6 cell"><div class="text-grid grid-x regular"><div class="cell small-4"><figure><a class="position-relative" href="https://www.futurefarming.com/smart-farming/john-deere-introduces-ai-assistant/"><img width="389" height="260" src="https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_389,h_260/https://www.futurefarming.com/app/uploads/2026/09/vem406609-001-resize-2000-1024x684-resize-2000-389x260.jpeg" class="attachment-image-news size-image-news wp-post-image" alt="John Deere is introducing a new AI assistant in the Operations Center app. This assistant, called JD, can analyse data from the app and use it to create maintenance schedules or cost calculations. Photo: Michel Velderman" decoding="async" srcset="https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_389/https://www.futurefarming.com/app/uploads/2026/09/vem406609-001-resize-2000-1024x684-resize-2000-389x260.jpeg 389w, https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_300/https://www.futurefarming.com/app/uploads/2026/09/vem406609-001-resize-2000-1024x684-resize-2000-300x200.jpeg 300w, https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_768/https://www.futurefarming.com/app/uploads/2026/09/vem406609-001-resize-2000-1024x684-resize-2000-768x513.jpeg 768w, https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_848/https://www.futurefarming.com/app/uploads/2026/09/vem406609-001-resize-2000-1024x684-resize-2000-848x565.jpeg 848w, https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_414/https://www.futurefarming.com/app/uploads/2026/09/vem406609-001-resize-2000-1024x684-resize-2000-414x276.jpeg 414w, https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_288/https://www.futurefarming.com/app/uploads/2026/09/vem406609-001-resize-2000-1024x684-resize-2000-288x192.jpeg 288w, https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_1024/https://www.futurefarming.com/app/uploads/2026/09/vem406609-001-resize-2000-1024x684-resize-2000.jpeg 1024w" sizes="(max-width: 389px) 100vw, 389px" /></a></figure></div><div class="cell auto"><div class="text-wrap"><div class="meta-t"><span class="time">14-09</span> | 
+ News</div><h3><a href="https://www.futurefarming.com/smart-farming/john-deere-introduces-ai-assistant/">John Deere introduces AI assistant</a></h3></div></div></div></div><div class="medium-6 cell"><div class="text-grid grid-x regular"><div class="cell small-4"><figure><a class="position-relative" href="https://www.futurefarming.com/smart-farming/ullmanna-hoe-pays-for-itself-within-a-few-years/"><img width="389" height="260" src="https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_389,h_260/https://www.futurefarming.com/app/uploads/2026/08/Ulmanna-389x260.jpg" class="attachment-image-news size-image-news wp-post-image" alt="Ulmanna hoe" decoding="async" loading="lazy" srcset="https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_389/https://www.futurefarming.com/app/uploads/2026/08/Ulmanna-389x260.jpg 389w, https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_848/https://www.futurefarming.com/app/uploads/2026/08/Ulmanna-848x565.jpg 848w, https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_414/https://www.futurefarming.com/app/uploads/2026/08/Ulmanna-414x276.jpg 414w, https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_288/https://www.futurefarming.com/app/uploads/2026/08/Ulmanna-288x192.jpg 288w" sizes="auto, (max-width: 389px) 100vw, 389px" /><label class="premium position-absolute">Premium</label></a></figure></div><div class="cell auto"><div class="text-wrap"><div class="meta-t"><span class="time">13-08</span> | 
+ Article</div><h3><a href="https://www.futurefarming.com/smart-farming/ullmanna-hoe-pays-for-itself-within-a-few-years/">‘Ullmanna hoe pays for itself within a few years’</a></h3></div></div></div></div><div class="medium-6 cell"><div class="text-grid grid-x regular"><div class="cell small-4"><figure><a class="position-relative" href="https://www.futurefarming.com/news/homburg-says-goodbye-to-escarda/"><img width="389" height="260" src="https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_389,h_260/https://www.futurefarming.com/app/uploads/2026/08/Escarda-System-Feld-gross-clean-jpg-clean-jpg-1024x683-resize-2000-resize-2000-389x260.jpeg" class="attachment-image-news size-image-news wp-post-image" alt="Homburg tested the AI-controlled Escarda LaserWeeder for almost 2 years but ultimately decided against further cooperation with German manufacturer Escarda Technologies. Photo: Escarda Technologies" decoding="async" loading="lazy" srcset="https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_389/https://www.futurefarming.com/app/uploads/2026/08/Escarda-System-Feld-gross-clean-jpg-clean-jpg-1024x683-resize-2000-resize-2000-389x260.jpeg 389w, https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_300/https://www.futurefarming.com/app/uploads/2026/08/Escarda-System-Feld-gross-clean-jpg-clean-jpg-1024x683-resize-2000-resize-2000-300x200.jpeg 300w, https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_768/https://www.futurefarming.com/app/uploads/2026/08/Escarda-System-Feld-gross-clean-jpg-clean-jpg-1024x683-resize-2000-resize-2000-768x512.jpeg 768w, https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_848/https://www.futurefarming.com/app/uploads/2026/08/Escarda-System-Feld-gross-clean-jpg-clean-jpg-1024x683-resize-2000-resize-2000-848x565.jpeg 848w, https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_414/https://www.futurefarming.com/app/uploads/2026/08/Escarda-System-Feld-gross-clean-jpg-clean-jpg-1024x683-resize-2000-resize-2000-414x276.jpeg 414w, https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_288/https://www.futurefarming.com/app/uploads/2026/08/Escarda-System-Feld-gross-clean-jpg-clean-jpg-1024x683-resize-2000-resize-2000-288x192.jpeg 288w, https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_1024/https://www.futurefarming.com/app/uploads/2026/08/Escarda-System-Feld-gross-clean-jpg-clean-jpg-1024x683-resize-2000-resize-2000.jpeg 1024w" sizes="auto, (max-width: 389px) 100vw, 389px" /></a></figure></div><div class="cell auto"><div class="text-wrap"><div class="meta-t"><span class="time">03-08</span> | 
+ News</div><h3><a href="https://www.futurefarming.com/news/homburg-says-goodbye-to-escarda/">Homburg says goodbye to Escarda</a></h3></div></div></div></div><div class="medium-6 cell"><div class="text-grid grid-x regular"><div class="cell small-4"><figure><a class="position-relative" href="https://www.futurefarming.com/smart-farming/cropr-introduces-autonomous-laser-weeder/"><img width="389" height="260" src="https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_389,h_260/https://www.futurefarming.com/app/uploads/2026/05/Cropr-clean-jpeg-389x260.jpeg" class="attachment-image-news size-image-news wp-post-image" alt="The autonomous laser weeder developed by robot manufacturer Cropr is called the Cropr Weedr. From the end of May, the machine will be operating at several chicory growers in the Dutch province of Flevoland. Photo: Cropr" decoding="async" loading="lazy" srcset="https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_389/https://www.futurefarming.com/app/uploads/2026/05/Cropr-clean-jpeg-389x260.jpeg 389w, https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_300/https://www.futurefarming.com/app/uploads/2026/05/Cropr-clean-jpeg-300x200.jpeg 300w, https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_768/https://www.futurefarming.com/app/uploads/2026/05/Cropr-clean-jpeg-768x512.jpeg 768w, https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_848/https://www.futurefarming.com/app/uploads/2026/05/Cropr-clean-jpeg-848x565.jpeg 848w, https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_414/https://www.futurefarming.com/app/uploads/2026/05/Cropr-clean-jpeg-414x276.jpeg 414w, https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_288/https://www.futurefarming.com/app/uploads/2026/05/Cropr-clean-jpeg-288x192.jpeg 288w, https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_1024/https://www.futurefarming.com/app/uploads/2026/05/Cropr-clean-jpeg.jpeg 1024w" sizes="auto, (max-width: 389px) 100vw, 389px" /></a></figure></div><div class="cell auto"><div class="text-wrap"><div class="meta-t"><span class="time">26-05</span> | 
+ News</div><h3><a href="https://www.futurefarming.com/smart-farming/cropr-introduces-autonomous-laser-weeder/">Cropr introduces autonomous laser weeder</a></h3></div></div></div></div></div></div><div class="medium-4 cell hide-for-small-only"><div id="media_image-11" class="widget_media_image widget"><a href="https://www.linkedin.com/company/future-farming/"><img width="818" height="619" src="https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_818,h_619/https://www.futurefarming.com/app/uploads/2025/02/DG-Do-you-want-to-know-whats-happening-2.png" class="image wp-image-27721  attachment-full size-full" alt="" style="max-width: 100%; height: auto;" decoding="async" loading="lazy" srcset="https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_818/https://www.futurefarming.com/app/uploads/2025/02/DG-Do-you-want-to-know-whats-happening-2.png 818w, https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_300/https://www.futurefarming.com/app/uploads/2025/02/DG-Do-you-want-to-know-whats-happening-2-300x227.png 300w, https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_768/https://www.futurefarming.com/app/uploads/2025/02/DG-Do-you-want-to-know-whats-happening-2-768x581.png 768w" sizes="auto, (max-width: 818px) 100vw, 818px" /></a></div><div id="custom_html-36" class="widget_text widget_custom_html widget"><div class="textwidget custom-html-widget"><p></p></div></div><div id="custom_html-37" class="widget_text widget_custom_html widget"><div class="textwidget custom-html-widget"><p></p></div></div><div id="custom_html-34" class="widget_text widget_custom_html widget"><div class="textwidget custom-html-widget"><p></p></div></div><div id="custom_html-4" class="widget_text widget_custom_html widget"><div class="textwidget custom-html-widget"><br><center><div class="ad ad--rectangle"><div id="RectangleTop"> <script>displayGPT('RectangleTop');</script> </div></div></center> <br></div></div><div id="featured_item_widget-8" class="widget_featured_item_widget widget"><div class="grid-y"><div class="medium-12 cell"> <a target="_self" href="https://www.futurefarming.com/dossier/buyers-guides/"><div class="img-grid flex-container align-bottom small-imag-grid" style="background-image: url(https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img/https://www.futurefarming.com/app/uploads/2021/03/Naio-Dino-1024x683-1-389x260.jpg)"><div class="text-wrap"><h3>Buyers guides & Catalogues</h3></div></div> </a></div></div></div><div id="featured_item_widget-18" class="widget_featured_item_widget widget"><div class="grid-y"><div class="medium-12 cell"> <a target="_blank" href="https://www.youtube.com/channel/UCdpZF0O_HCrfo2YRb8crBEA"><div class="img-grid flex-container align-bottom small-imag-grid" style="background-image: url(https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img/https://www.futurefarming.com/app/uploads/2022/05/FF_youtube-2-389x260.jpg)"><div class="text-wrap"><h3>Subscribe to our YouTube channel</h3></div></div> </a></div></div></div><div id="logolinkwidget-2" class="widget_logolinkwidget widget"><div class="Widget"></div> <script>//sets used values
+        let divText = document.getElementsByClassName("logoLinkText");
+        let divParent = document.getElementsByClassName("logoLinkParent");
+        let linkBorder = document.getElementsByClassName("logoLinkBorder");
+
+        //loops through the amount of Text objects on the webpage
+        for (let i = 0; i < divText.length; i++) {
+            linkBorder[i].onmouseover = function () {
+                //only activates if a Text object's scrollheight is higher than 80
+                if (divText[i].scrollHeight >= 80) {
+                    linkBorder[i].addEventListener("mouseenter", (e) => {
+                        divText[i].style.marginTop = "-35px";
+                        divText[i].style.WebkitLineClamp = "4";
+                        divParent[i].style.height = "100px";
+                    });
+                    linkBorder[i].addEventListener("mouseleave", (e) => {
+                        divText[i].style.marginTop = "-15px";
+                        divText[i].style.WebkitLineClamp = "2";
+                        divParent[i].style.height = "60px";
+                    });
+                }
+                //only activates if a Text object's scrollheight is between 60 and 80
+                else if (divText[i].scrollHeight >= 60 && divText[i].scrollHeight <= 80) {
+                    linkBorder[i].addEventListener("mouseenter", (e) => {
+                        divText[i].style.marginTop = "-25px";
+                        divText[i].style.WebkitLineClamp = "3";
+                        divParent[i].style.height = "80px";
+                    });
+                    linkBorder[i].addEventListener("mouseleave", (e) => {
+                        divText[i].style.marginTop = "-15px";
+                        divText[i].style.WebkitLineClamp = "2";
+                        divParent[i].style.height = "60px";
+                    });
+                }
+            };
+        }</script> </div><div id="custom_html-13" class="widget_text widget_custom_html widget"><div class="textwidget custom-html-widget"><br><center><div class="ad ad--rectangle"><div id="Rectangle2nd"> <script>displayGPT('Rectangle2nd');</script> </div></div></center> <br></div></div></div></div></div></div></div><footer id="footer-wrap hide-for-print"><div class="top-footer"><div class="grid-container"><div class="grid-x grid-padding-x "><div class="footer-col cell"><div id="nav_menu-2" class="widget_nav_menu widget"><h5 class="widgettitle">Focus topics</h5><div class="menu-footer-1-focus-topics-container"><ul id="menu-footer-1-focus-topics" class="menu"><li id="menu-item-7089" class="menu-item menu-item-type-post_type menu-item-object-pillar-page menu-item-7089"><a href="https://www.futurefarming.com/dossier/buyers-guides/">Buyers guides</a></li><li id="menu-item-7090" class="menu-item menu-item-type-post_type menu-item-object-pillar-page menu-item-7090"><a href="https://www.futurefarming.com/dossier/field-robots-2/">Field robots</a></li><li id="menu-item-7091" class="menu-item menu-item-type-post_type menu-item-object-pillar-page menu-item-7091"><a href="https://www.futurefarming.com/dossier/drones/">Drones</a></li></ul></div></div></div><div class="footer-col cell"><div id="nav_menu-3" class="widget_nav_menu widget"><h5 class="widgettitle">Products</h5><div class="menu-footer-2-products-container"><ul id="menu-footer-2-products" class="menu"><li id="menu-item-212" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-212"><a href="https://www.futurefarming.com/newsletter/">Newsletter</a></li><li id="menu-item-3630" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3630"><a href="https://www.futurefarming.com/our-content-partners/">Our content partners</a></li></ul></div></div></div><div class="footer-col cell"><div id="nav_menu-4" class="widget_nav_menu widget"><h5 class="widgettitle">Social</h5><div class="menu-footer-3-social-container"><ul id="menu-footer-3-social" class="menu"><li id="menu-item-214" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-214"><a href="https://www.facebook.com/futurefarmingonline/">Facebook</a></li><li id="menu-item-215" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-215"><a href="https://www.linkedin.com/company/future-farming/">LinkedIn</a></li><li id="menu-item-216" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-216"><a href="https://twitter.com/futurefarming_">Twitter</a></li><li id="menu-item-217" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-217"><a href="https://www.youtube.com/channel/UCdpZF0O_HCrfo2YRb8crBEA">YouTube</a></li><li id="menu-item-12502" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-12502"><a href="https://instagram.com/futurefarmingmagazine">Instagram</a></li></ul></div></div></div><div class="footer-col cell"><div id="nav_menu-5" class="widget_nav_menu widget"><h5 class="widgettitle">Services</h5><div class="menu-footer-4-services-container"><ul id="menu-footer-4-services" class="menu"><li id="menu-item-7095" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7095"><a href="https://www.futurefarming.com/contact/">Contact</a></li><li id="menu-item-219" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-219"><a href="https://misset.com/advertising-at-misset-international-media-langen/?lang=en">Advertising</a></li><li id="menu-item-10512" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-10512"><a href="https://subscription.futurefarming.com/">Subscription</a></li></ul></div></div></div><div class="footer-col newslwtter cell"><div id="gform_widget-2" class="gform_widget widget"><h5 class="widgettitle">Newsletter</h5> <script id="wp-dom-ready-js" src="https://www.futurefarming.com/wp/wp-includes/js/dist/dom-ready.min.js"></script> <script id="wp-hooks-js" src="https://www.futurefarming.com/wp/wp-includes/js/dist/hooks.min.js"></script> <script id="wp-i18n-js" src="https://www.futurefarming.com/wp/wp-includes/js/dist/i18n.min.js"></script> <script id="wp-i18n-js-after">wp.i18n.setLocaleData( { 'text direction\u0004ltr': [ 'ltr' ] } );
+//# sourceURL=wp-i18n-js-after</script> <script id="wp-a11y-js" src="https://www.futurefarming.com/wp/wp-includes/js/dist/a11y.min.js"></script> <script id="gform_gravityforms-js-extra">var gform_i18n = {"datepicker":{"days":{"monday":"Mo","tuesday":"Tu","wednesday":"We","thursday":"Th","friday":"Fr","saturday":"Sa","sunday":"Su"},"months":{"january":"January","february":"February","march":"March","april":"April","may":"May","june":"June","july":"July","august":"August","september":"September","october":"October","november":"November","december":"December"},"firstDay":1,"iconText":"Select date"}};
+var gf_legacy_multi = [];
+var gform_gravityforms = {"strings":{"invalid_file_extension":"This type of file is not allowed. Must be one of the following:","delete_file":"Delete this file","in_progress":"in progress","file_exceeds_limit":"File exceeds size limit","illegal_extension":"This type of file is not allowed.","max_reached":"Maximum number of files reached","unknown_error":"There was a problem while saving the file on the server","currently_uploading":"Please wait for the uploading to complete","cancel":"Cancel","cancel_upload":"Cancel this upload","cancelled":"Cancelled"},"vars":{"images_url":"https://www.futurefarming.com/app/plugins/gravityforms/images"}};
+var gf_global = {"gf_currency_config":{"name":"Euro","symbol_left":"","symbol_right":"&#8364;","symbol_padding":" ","thousand_separator":".","decimal_separator":",","decimals":2,"code":"EUR"},"base_url":"https://www.futurefarming.com/app/plugins/gravityforms","number_formats":[],"spinnerUrl":"https://www.futurefarming.com/app/plugins/gravityforms/images/spinner.svg","version_hash":"aa0b536db434b3f434fffffdcc657407","strings":{"newRowAdded":"New row added.","rowRemoved":"Row removed","formSaved":"The form has been saved.  The content contains the link to return and complete the form."}};
+var gf_global = {"gf_currency_config":{"name":"Euro","symbol_left":"","symbol_right":"&#8364;","symbol_padding":" ","thousand_separator":".","decimal_separator":",","decimals":2,"code":"EUR"},"base_url":"https://www.futurefarming.com/app/plugins/gravityforms","number_formats":[],"spinnerUrl":"https://www.futurefarming.com/app/plugins/gravityforms/images/spinner.svg","version_hash":"aa0b536db434b3f434fffffdcc657407","strings":{"newRowAdded":"New row added.","rowRemoved":"Row removed","formSaved":"The form has been saved.  The content contains the link to return and complete the form."}};
+//# sourceURL=gform_gravityforms-js-extra</script> <div class='gf_browser_chrome gform_wrapper gravity-theme gform-theme--no-framework newsletter_wrapper' data-form-theme='gravity-theme' data-form-index='1' id='gform_wrapper_4' ><div class='gform_heading'><p class='gform_required_legend'>&quot;<span class="gfield_required gfield_required_asterisk">*</span>&quot; indicates required fields</p></div><form method='post' enctype='multipart/form-data'  id='gform_4' class='newsletter' action='/smart-farming/source-ag-receives-investment-to-support-growers-with-ai/' data-formid='4' novalidate><div class='gform-body gform_body'><div id='gform_fields_4' class='gform_fields top_label form_sublabel_below description_below validation_below'><div id="field_4_1" class="gfield gfield--type-email gfield_contains_required field_sublabel_below gfield--no-description field_description_below field_validation_below gfield_visibility_visible"  data-js-reload="field_4_1" ><label class='gfield_label gform-field-label' for='input_4_1'>Email<span class="gfield_required"><span class="gfield_required gfield_required_asterisk">*</span></span></label><div class='ginput_container ginput_container_email'> <input name='input_1' id='input_4_1' type='email' value='' class='large'    aria-required="true" aria-invalid="false"  /></div></div><div id="field_4_2" class="gfield gfield--type-text gfield_contains_required field_sublabel_below gfield--no-description field_description_below field_validation_below gfield_visibility_visible"  data-js-reload="field_4_2" ><label class='gfield_label gform-field-label' for='input_4_2'>First name<span class="gfield_required"><span class="gfield_required gfield_required_asterisk">*</span></span></label><div class='ginput_container ginput_container_text'><input name='input_2' id='input_4_2' type='text' value='' class='large'     aria-required="true" aria-invalid="false"   /></div></div><div id="field_4_3" class="gfield gfield--type-hidden gform_hidden field_sublabel_below gfield--no-description field_description_below field_validation_below gfield_visibility_visible"  data-js-reload="field_4_3" ><div class='ginput_container ginput_container_text'><input name='input_3' id='input_4_3' type='hidden' class='gform_hidden'  aria-invalid="false" value='04/11/2026' /></div></div><div id="field_4_4" class="gfield gfield--type-honeypot gform_validation_container field_sublabel_below gfield--has-description field_description_below field_validation_below gfield_visibility_visible"  data-js-reload="field_4_4" ><label class='gfield_label gform-field-label' for='input_4_4'>Name</label><div class='ginput_container'><input name='input_4' id='input_4_4' type='text' value='' autocomplete='new-password'/></div><div class='gfield_description' id='gfield_description_4_4'>This field is for validation purposes and should be left unchanged.</div></div></div></div><div class='gform_footer top_label'> <input type='submit' id='gform_submit_button_4' class='gform_button button' value='Subscribe'  onclick='if(window["gf_submitting_4"]){return false;}  if( !jQuery("#gform_4")[0].checkValidity || jQuery("#gform_4")[0].checkValidity()){window["gf_submitting_4"]=true;}  ' onkeypress='if( event.keyCode == 13 ){ if(window["gf_submitting_4"]){return false;} if( !jQuery("#gform_4")[0].checkValidity || jQuery("#gform_4")[0].checkValidity()){window["gf_submitting_4"]=true;}  jQuery("#gform_4").trigger("submit",[true]); }' /> <input type='hidden' class='gform_hidden' name='is_submit_4' value='1' /> <input type='hidden' class='gform_hidden' name='gform_submit' value='4' /> <input type='hidden' class='gform_hidden' name='gform_unique_id' value='' /> <input type='hidden' class='gform_hidden' name='state_4' value='WyJbXSIsImY0NDc2OWMxZjRhZjVkYjZkNWE1MDg4YTliMzQ3OGRmIl0=' /> <input type='hidden' class='gform_hidden' name='gform_target_page_number_4' id='gform_target_page_number_4' value='0' /> <input type='hidden' class='gform_hidden' name='gform_source_page_number_4' id='gform_source_page_number_4' value='1' /> <input type='hidden' name='gform_field_values' value='' /></div></form></div><script>gform.initializeOnLoaded( function() {gformInitSpinner( 4, 'https://www.futurefarming.com/app/plugins/gravityforms/images/spinner.svg', true );jQuery('#gform_ajax_frame_4').on('load',function(){var contents = jQuery(this).contents().find('*').html();var is_postback = contents.indexOf('GF_AJAX_POSTBACK') >= 0;if(!is_postback){return;}var form_content = jQuery(this).contents().find('#gform_wrapper_4');var is_confirmation = jQuery(this).contents().find('#gform_confirmation_wrapper_4').length > 0;var is_redirect = contents.indexOf('gformRedirect(){') >= 0;var is_form = form_content.length > 0 && ! is_redirect && ! is_confirmation;var mt = parseInt(jQuery('html').css('margin-top'), 10) + parseInt(jQuery('body').css('margin-top'), 10) + 100;if(is_form){jQuery('#gform_wrapper_4').html(form_content.html());if(form_content.hasClass('gform_validation_error')){jQuery('#gform_wrapper_4').addClass('gform_validation_error');} else {jQuery('#gform_wrapper_4').removeClass('gform_validation_error');}setTimeout( function() { /* delay the scroll by 50 milliseconds to fix a bug in chrome */  }, 50 );if(window['gformInitDatepicker']) {gformInitDatepicker();}if(window['gformInitPriceFields']) {gformInitPriceFields();}var current_page = jQuery('#gform_source_page_number_4').val();gformInitSpinner( 4, 'https://www.futurefarming.com/app/plugins/gravityforms/images/spinner.svg', true );jQuery(document).trigger('gform_page_loaded', [4, current_page]);window['gf_submitting_4'] = false;}else if(!is_redirect){var confirmation_content = jQuery(this).contents().find('.GF_AJAX_POSTBACK').html();if(!confirmation_content){confirmation_content = contents;}jQuery('#gform_wrapper_4').replaceWith(confirmation_content);jQuery(document).trigger('gform_confirmation_loaded', [4]);window['gf_submitting_4'] = false;wp.a11y.speak(jQuery('#gform_confirmation_message_4').text());}else{jQuery('#gform_4').append(contents);if(window['gformRedirect']) {gformRedirect();}}jQuery(document).trigger("gform_pre_post_render", [{ formId: "4", currentPage: "current_page", abort: function() { this.preventDefault(); } }]);                if (event && event.defaultPrevented) {                return;         }        const gformWrapperDiv = document.getElementById( "gform_wrapper_4" );        if ( gformWrapperDiv ) {            const visibilitySpan = document.createElement( "span" );            visibilitySpan.id = "gform_visibility_test_4";            gformWrapperDiv.insertAdjacentElement( "afterend", visibilitySpan );        }        const visibilityTestDiv = document.getElementById( "gform_visibility_test_4" );        let postRenderFired = false;                function triggerPostRender() {            if ( postRenderFired ) {                return;            }            postRenderFired = true;            jQuery( document ).trigger( 'gform_post_render', [4, current_page] );            gform.utils.trigger( { event: 'gform/postRender', native: false, data: { formId: 4, currentPage: current_page } } );            if ( visibilityTestDiv ) {                visibilityTestDiv.parentNode.removeChild( visibilityTestDiv );            }        }        function debounce( func, wait, immediate ) {            var timeout;            return function() {                var context = this, args = arguments;                var later = function() {                    timeout = null;                    if ( !immediate ) func.apply( context, args );                };                var callNow = immediate && !timeout;                clearTimeout( timeout );                timeout = setTimeout( later, wait );                if ( callNow ) func.apply( context, args );            };        }        const debouncedTriggerPostRender = debounce( function() {            triggerPostRender();        }, 200 );        if ( visibilityTestDiv && visibilityTestDiv.offsetParent === null ) {            const observer = new MutationObserver( ( mutations ) => {                mutations.forEach( ( mutation ) => {                    if ( mutation.type === 'attributes' && visibilityTestDiv.offsetParent !== null ) {                        debouncedTriggerPostRender();                        observer.disconnect();                    }                });            });            observer.observe( document.body, {                attributes: true,                childList: false,                subtree: true,                attributeFilter: [ 'style', 'class' ],            });        } else {            triggerPostRender();        }    } );} );</script> </div></div></div></div></div><div class="bottom-footer"><div class="grid-container"><div id="custom_html-6" class="widget_text widget_custom_html widget"><div class="textwidget custom-html-widget"><a href="https://www.misset.com/" target="_blank" >Misset Uitgeverij B.V.</a> Copyright reserved.<br/>The following rules apply to the use of this site: <a href="https://misset.com/terms-conditions/" target="_blank" >Terms of Use</a>, <a href="https://misset.com/privacy-en/" target="_blank" >Privacy Policy</a> and <a href="https://misset.com/cookies-en/" target="_blank" >Cookie Policy</a>.</div></div></div></div></footer> <script type="speculationrules">{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp/wp-*.php","/wp/wp-admin/*","/app/uploads/*","/app/*","/app/plugins/*","/app/themes/wp-lite-child/*","/app/themes/wp-lite/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}</script> <script>$( document ).ready(function() {
+            $(".article-page .intro").after("<div id=\"custom_html-27\" class=\"widget_text widget_custom_html widget\"><div class=\"textwidget custom-html-widget\"><br>\r\n<center>\r\n<div id=\"MobileAfterIntro\">\r\n<script>\r\n\tdisplayGPT('MobileAfterIntro');\r\n<\/script>\r\n<\/div>\r\n<\/center><\/div><\/div>");
+        });</script>  <script type='text/javascript'>document.addEventListener( 'wpcf7mailsent', function( event ) {
+        if( "fb_pxl_code" in event.detail.apiResponse){
+          eval(event.detail.apiResponse.fb_pxl_code);
+        }
+      }, false );</script> <div id='fb-pxl-ajax-code'></div> <script id="gform_gravityforms_theme-js-extra">var gform_theme_config = {"common":{"form":{"honeypot":{"version_hash":"aa0b536db434b3f434fffffdcc657407"}}},"hmr_dev":"","public_path":"https://www.futurefarming.com/app/plugins/gravityforms/assets/js/dist/"};
+//# sourceURL=gform_gravityforms_theme-js-extra</script> <script>gform.initializeOnLoaded( function() { jQuery(document).on('gform_post_render', function(event, formId, currentPage){if(formId == 4) {} } );jQuery(document).on('gform_post_conditional_logic', function(event, formId, fields, isInit){} ) } );</script> <script>gform.initializeOnLoaded( function() {jQuery(document).trigger("gform_pre_post_render", [{ formId: "4", currentPage: "1", abort: function() { this.preventDefault(); } }]);                if (event && event.defaultPrevented) {                return;         }        const gformWrapperDiv = document.getElementById( "gform_wrapper_4" );        if ( gformWrapperDiv ) {            const visibilitySpan = document.createElement( "span" );            visibilitySpan.id = "gform_visibility_test_4";            gformWrapperDiv.insertAdjacentElement( "afterend", visibilitySpan );        }        const visibilityTestDiv = document.getElementById( "gform_visibility_test_4" );        let postRenderFired = false;                function triggerPostRender() {            if ( postRenderFired ) {                return;            }            postRenderFired = true;            jQuery( document ).trigger( 'gform_post_render', [4, 1] );            gform.utils.trigger( { event: 'gform/postRender', native: false, data: { formId: 4, currentPage: 1 } } );            if ( visibilityTestDiv ) {                visibilityTestDiv.parentNode.removeChild( visibilityTestDiv );            }        }        function debounce( func, wait, immediate ) {            var timeout;            return function() {                var context = this, args = arguments;                var later = function() {                    timeout = null;                    if ( !immediate ) func.apply( context, args );                };                var callNow = immediate && !timeout;                clearTimeout( timeout );                timeout = setTimeout( later, wait );                if ( callNow ) func.apply( context, args );            };        }        const debouncedTriggerPostRender = debounce( function() {            triggerPostRender();        }, 200 );        if ( visibilityTestDiv && visibilityTestDiv.offsetParent === null ) {            const observer = new MutationObserver( ( mutations ) => {                mutations.forEach( ( mutation ) => {                    if ( mutation.type === 'attributes' && visibilityTestDiv.offsetParent !== null ) {                        debouncedTriggerPostRender();                        observer.disconnect();                    }                });            });            observer.observe( document.body, {                attributes: true,                childList: false,                subtree: true,                attributeFilter: [ 'style', 'class' ],            });        } else {            triggerPostRender();        }    } );</script> <script defer src="https://www.futurefarming.com/app/cache/autoptimize/js/autoptimize_5b1dd074b59a786e7bdfc033faf3a592.js"></script><script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a5557a15aa992dca',t:'MTc5MzgxNDc5Mg=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a5557a15aa992dca',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body></html> 

@@ -1,0 +1,516 @@
+=====PDFPAGE 1
+Please do not remove this page
+
+
+
+
+Solar greenhouse technology for food security: A
+case study from Humla District, NW Nepal
+Fuller, R.; Zahnd, A.
+https://researchportal.murdoch.edu.au/esploro/outputs/journalArticle/Solar-greenhouse-technology-for-food-security/991005540670407891/filesAnd
+Links?index=0
+
+
+
+
+Fuller, R., & Zahnd, A. (2012). Solar greenhouse technology for food security: A case study from Humla
+District, NW Nepal. Mountain Research and Development, 32(4), 411–419.
+https://doi.org/10.1659/MRD-JOURNAL-D-12-00057.1
+Document Version: Published (Version of Record)
+
+
+
+Published Version: https://doi.org/10.1659/MRD-JOURNAL-D-12-00057.1
+
+
+
+
+Research:Open
+© 2012 International Mountain Society.
+Downloaded On 2026/11/04 18:23:20 +0800
+=====PDFPAGE 2
+    Solar Greenhouse Technology for Food Security: A Case Study From Humla
+    District, NW Nepal
+    Author(s): Robert Fuller and Alex Zahnd
+    Source: Mountain Research and Development, 32(4):411-419. 2012.
+    Published By: International Mountain Society
+    DOI: http://dx.doi.org/10.1659/MRD-JOURNAL-D-12-00057.1
+    URL: http://www.bioone.org/doi/full/10.1659/MRD-JOURNAL-D-12-00057.1
+
+
+
+    BioOne (www.bioone.org) is a nonprofit, online aggregation of core research in the biological, ecological, and
+    environmental sciences. BioOne provides a sustainable online platform for over 170 journals and books published
+    by nonprofit societies, associations, museums, institutions, and presses.
+    Your use of this PDF, the BioOne Web site, and all posted and associated content indicates your acceptance of
+    BioOne’s Terms of Use, available at www.bioone.org/page/terms_of_use.
+    Usage of BioOne content is strictly limited to personal, educational, and non-commercial use. Commercial inquiries
+    or rights and permissions requests should be directed to the individual publisher as copyright holder.
+
+
+
+
+BioOne sees sustainable scholarly publishing as an inherently collaborative enterprise connecting authors, nonprofit publishers, academic institutions, research
+libraries, and research funders in the common goal of maximizing access to critical research.
+=====PDFPAGE 3
+Mountain Research and Development (MRD)                                      MountainDevelopment
+An international, peer-reviewed open access journal                          Transformation knowledge
+published by the International Mountain Society (IMS)
+www.mrd-journal.org
+
+
+
+
+Solar Greenhouse Technology for Food Security:
+A Case Study From Humla District, NW Nepal
+Robert Fuller1* and Alex Zahnd2
+* Corresponding author: rjfull@deakin.edu.au
+1
+  School of Architecture and Building, Deakin University, Geelong, Victoria 3217, Australia
+2
+  RIDS-Nepal Project Director and Murdoch University, Perth, Australia; Visiting Professor, Mechanical Engineering Department, Kathmandu
+  University, Nepal
+
+ Open access article: please credit the authors and the full source.
+
+
+                                     Food security is a                      This article describes the experiences of a nongovernmental
+                                     significant issue for many              organization that has been introducing community and family-
+                                     people who live in remote               owned solar greenhouses into the remote villages of Humla, a
+                                     mountain areas around                   mountainous district of northwest Nepal prone to food
+                                     the world. Most of these                insecurity. The overall result has been positive. Family-owned
+                                     people are also poor                    greenhouses, which avoid the issues of community ownership
+                                     because of the lack of                  and operation, have been more successful. A validated
+                                     opportunity to earn cash.               computer model based on the first solar greenhouse has been
+                                     Malnutrition is common                  used to predict the thermal performance of a new family-sized
+                                     because the harsh climate               design. Training and education are vital to the success of solar
+restricts production and access to fresh food. Simple                        greenhouse technology in remote mountain areas.
+conventional greenhouses can provide some improvement of
+growing conditions, but the benefits are limited because of the              Keywords: Greenhouse; mountains; solar energy; food
+high heat losses from these structures. Solar greenhouses,                   security; northwest Nepal.
+however, which are designed to store some of the heat
+generated within the structure can overcome these limitations.               Peer-reviewed: August 2012 Accepted: September 2012
+
+
+
+Introduction                                                                 reiterates the nexus between food shortage, health, and
+                                                                             poverty, and then outlines the social and climatic
+The 2011 Report of the Secretary General to the United                       conditions of Humla. The experiences with solar
+Nations (UN) Assembly acknowledges that many of the                          greenhouse technology in Humla are then described,
+world’s most impoverished people live in mountain                            illustrating the technical, economic, and social factors
+regions and that they are particularly vulnerable to food                    that can influence the success or failure of this
+shortages (UN 2011). Food security is defined as having                      technology.
+‘‘the physical, social and economic access to sufficient,
+safe and nutritious food at all times to meet the dietary                    Food security, health, and poverty
+needs and food preferences for an active and healthy life’’
+(FAO 2003: 28). One of the UN Assembly Report’s                              The links between food shortages, impoverishment, and
+recommendations is that strategies and programs for                          malnutrition have been established for some time (World
+food security in mountain areas be elaborated to protect                     Bank 1986). The connection between poverty and
+these vulnerable people from the effects of rising food                      extreme hunger was also emphasized by the Millennium
+prices and shortages caused by various factors, such as                      Development Goals. Despite a reduction in poverty over
+climate change, water shortages, loss of ecosystems, and                     the past 20 years, the UN acknowledges that progress in
+other environmental degradation. Solar greenhouses, that                     relieving food deprivation has either slowed or stalled in
+is, greenhouses that have been designed to maximize the                      many regions (UN 2012). This shortfall is reflected, for
+entry and storage of solar energy, have been shown to be a                   example, in the proportion of children under 5 years old
+viable technology for mountain regions, capable of                           who are underweight, which—although now lower—still
+extending food growing seasons, and even to permit year-                     remains at 18% in developing regions. Insufficient food
+round cropping, for example, in Bolivia (BAFI 2002) and                      leads to low energy levels, which, in turn, translates into
+Tibet (TVP 2012).                                                            an inability to work for the hours and/or at the intensity
+    This article describes the experiences of solar                          required for an active life, for example, to raise a family,
+greenhouse technology in the mountainous district of                         grow food, tend animals, collect firewood, and earn
+Humla, located between 29u359 and 30u709N; 81u189 and                        money. The areas of the world that have the lowest levels
+82u109E in northwest Nepal. This article initially                           of labor productivity are also those with the highest
+
+
+
+Mountain Research and Development   Vol 32 No 4 Nov 2012: 411–419      411       http://dx.doi.org/10.1659/MRD-JOURNAL-D-12-00057.1 ß 2012 by the authors
+=====PDFPAGE 4
+                                                                                    MountainDevelopment
+
+
+
+
+TABLE 1 Climatic, demographic and socioeconomic data for Humla. PPP,
+purchasing power parity. (Sources: 1Fuller et al 2009; 2Government of Nepal
+2011; 3UNDP 2004).
+                                                                                    and when using a ranking of 1 (best) to 75 (worst), Humla
+    Climatic1                                                                       was ranked at 73rd position in terms of poverty and
+      Mean solar radiation (MJ/d/m2)                               15.9
+                                                                                    deprivation (HDI 2012 [2003]). According to Roy et al
+                                                                                    (2009: 214), the livelihoods of Humli people have
+      Mean monthly maximum temperature (6C)                        18.6             ‘‘remained unchanged or actually worsened despite 3
+                                                                                    decades of project support by various donor agencies… ’’
+      Mean monthly minimum temperature (6C)                          6.7
+                                                                                    This stark reality led those researchers to develop the
+    Demographic    2                                                                concept of the ‘‘Humla Development Initiatives,’’ which
+                                                                                    aims to reduce the dependency of the Humli people on
+      Population                                              51,008
+                                                                                    external support by developing local resources. The main
+      Population density (person/km2)                                9              focus of the ‘‘Humla Development Initiatives’’ is food
+                                                                                    security.
+      Number of households                                      9494
+                       3
+    Socioeconomic                                                                   Solar greenhouses in remote mountain areas
+      Life expectancy (y)                                          58.4
+                                                                                    Greenhouses of all types are being used in remote
+      Adult literacy (%)                                           19.6             mountain areas for crop protection, season extension,
+      Income (PPP US$)                                          1014
+                                                                                    seedling production, and growth promotion. Most of
+                                                                                    these are basic constructions, similar to the plastic-
+      Clean water access (%)                                       35.8             covered tunnel structures used in temperate climates but
+                                                                                    often using local materials such as bamboo for the frame
+                                                                                    (Nieuhys 2003). The increased use of these greenhouses to
+proportion of people who are undernourished (UN 2012).                              improve dietary intake and even to provide early season
+Malnutrition from inadequate food is particularly                                   vegetables for sale in the high mountain areas of northern
+insidious. Often called the ‘‘hidden hunger,’’ it ‘‘afflicts a                      India has been observed by Dame and Nüsser (2011).
+far greater swath of humanity than insufficient calorie                                 Solar greenhouses, however, are much less common.
+intake’’ (Cohen et al 2008: 14). Deficiencies in vitamins                           These are structures designed to maximize the entry and
+and minerals can result in a susceptibility to disease and                          storage of solar energy to moderate excessive
+infection, mental impairment, and subnormal growth. For                             temperature swings, particularly through the use of
+example, according to Black et al (2008), maternal and                              thermal mass and night-time insulation. Solar
+child undernutrition is the underlying cause for 3.5                                greenhouses are being successfully demonstrated and
+million deaths and 35% of the disease burden in children                            disseminated in the cold regions of Asia. The
+under 5 years old.                                                                  nongovernmental organization (NGO) GERES-India has
+                                                                                    developed a solar greenhouse design that has proved to be
+Humla                                                                               particularly successful for vegetable production in
+                                                                                    Ladakh, India (Triquet undated). The basic greenhouse is
+Humla is a district of northwest Nepal adjacent to the                              4.5-m wide and 9.7-m long. The south-facing wall is glazed
+border with the Tibet Autonomous Region, which covers                               with ultraviolet (UV) resistant polyethylene sheets. It is
+an area of 5655 km2 at elevations between 1524 and                                  covered at night with straw mats to retain the heat within
+7031 m. Shown in Table 1 are some of the key climatic,                              the structure. In summer, glazing panels can be removed
+demographic, and socioeconomic data for the district;                               to exhaust excess heat through vents in the walls, which
+and the typical houses and terrain of Humla are                                     are made from 2 layers of mud brick and a straw-filled
+illustrated in Figure 1. Due to the climate, fresh food                             cavity to reduce heat losses. The rear and west-facing walls
+production outside is limited to just 3–4 months during                             are painted black to increase the heat absorption. The
+the year, and this has direct consequences on the health                            roof is constructed of native willow and poplar logs.
+and diet of the Humli people. For example, a survey by                              Although individual results vary, the performance of the
+Emeriau (2006) found that global acute and chronic                                  greenhouses has extended the growing season by a
+malnutrition rates were 12.3% and 63.9% in the children                             minimum of 4 months, with vegetables such as spinach,
+of Humla. Candy (2009) has analyzed the average per                                 coriander, and carrot being cultivated in the winter
+capita daily nutritional intake for a typical 5-person                              season. Inside the greenhouse, even when outside
+Humli family in terms of some key minerals and vitamins                             temperatures reach 220.0uC, the internal air temperature
+(Figure 2). In all cases, the daily intake is well below the                        has been maintained above freezing (Mansouri and
+recommended dietary intake.                                                         Guinebault 2005). An economic evaluation of these solar
+    It is not coincidental that Humla has been judged to                            greenhouses indicated that it was possible to earn US$ 50
+be one of the poorest districts of Nepal. Of 75 districts                           a month for 2 hours of work per day from the sale of
+
+
+
+Mountain Research and Development                                             412                        http://dx.doi.org/10.1659/MRD-JOURNAL-D-12-00057.1
+=====PDFPAGE 5
+                                                                                        MountainDevelopment
+
+
+
+
+FIGURE 1 Typical Humli houses and terrain. (Photo by Zahnd 2007)
+
+
+
+
+                                                                                        vegetables. More than 600 GERES-style greenhouses have
+                                                                                        been built around the world (solargreenhouse.org).
+FIGURE 2 Daily nutritional intake for a Humli family in winter as percentage of
+the recommended dietary intake (RDI). (Source: adapted from Candy 2009)
+                                                                                        Solar greenhouses in Humla
+
+                                                                                        RIDS-Nepal is an NGO that has been working in the
+                                                                                        Humla district since 2002 guided by a model of holistic
+                                                                                        community development. It now has multiple projects in
+                                                                                        13 villages (RIDS-Nepal 2012). Requests from villagers
+                                                                                        themselves are the basis for project selection, and the
+                                                                                        contribution of villages depends on the project. General
+                                                                                        labor and local materials are supplied by villagers. Most
+                                                                                        imported materials are beyond their financial capacity
+                                                                                        and thus highly subsidized.
+                                                                                             Before a project is implemented, a baseline survey in
+                                                                                        the village is conducted. Its core program is the ‘‘Family of
+                                                                                        4’’ in which basic indoor lighting systems (powered by
+                                                                                        renewable energy), smokeless metal stoves, pit latrines,
+                                                                                        and improved water supply are seen as complementary
+                                                                                        technologies. The success of this program has prompted
+
+
+
+Mountain Research and Development                                                 413                        http://dx.doi.org/10.1659/MRD-JOURNAL-D-12-00057.1
+=====PDFPAGE 6
+                                                                         MountainDevelopment
+
+
+
+
+FIGURE 3 External view of HARS Greenhouse. (Photo by Zahnd 2007)
+
+
+
+
+its expansion to the ‘‘Family of 4 PLUS,’’ which includes                development of a revised design that is more suitable for a
+health and food supply initiatives. As part of the latter,               single family. The plan view and E-W section of the
+RIDS-Nepal has constructed a number of greenhouses in                    greenhouse are shown in Figure 5. The final size of the
+Humla. Their first greenhouse, built in 2004, is located at              greenhouse is 6.6 3 4.5 m with a practical growing area of
+their High Altitude Research Station (HARS) in Simikot,                  approximately 18 m2.
+the main town of Humla (3000 m altitude).                                    Instead of double stone walls with insulation between
+    The HARS greenhouse has been built predominately                     the stone layers, only one layer of stone is used on the
+from local materials; the walls are constructed from stone               inside. Insulation is contained by half-round timbers. This
+and mud, and the timber roof frame is sourced from                       construction method is intended to speed up the building
+locally prepared beams, which are supported by vertical                  process and reduce costs. The inner layer of stone still
+posts. The double layer UV-stabilized polyethylene                       acts as thermal mass to absorb incident solar radiation
+glazing material, however, was imported from India. The                  and reduce excessive temperatures swings. The smaller
+overall size of the greenhouse is 10 m by 5 m, with a south-             structure also has reduced loads on the walls and the roof
+facing roof with a 15u slope (Figure 3). This inclination                timber spans are also smaller. Hinged insulated panels on
+was dictated by the site and proved to be inadequate to                  the south-facing wall are used to reduce heat losses at
+shed snow, which damaged both the glazing and roof                       night from the lower glazed section. This strategy has
+frame of the greenhouse.                                                 been successfully used to prevent the freezing of solar
+    Apart from this limitation, night-time internal                      water collectors in Simikot (Zahnd and Malla 2006). An
+temperatures were found to be too low (,5uC) in winter                   internal thermal blanket is drawn over the upper glazing
+mainly due to infiltration and lack of insulation. Overly                panels to complete the insulation process at night.
+large stone walls were also costly. Day-time temperatures                Although yet to be constructed, the thermal performance
+were conversely often too high (.30uC) in summer due to                  of the family-sized greenhouse has been evaluated with
+a lack of ventilation openings. In response, a second solar              the validated simulation model used to evaluate the HARS
+greenhouse was built by RIDS-Nepal at their field station                greenhouse, offering a significant potential improvement
+at Dharapori (2400 m altitude) in 2008 (Figure 4). The                   in the growing conditions in the smaller greenhouse (see
+greenhouse was based on the GERES design, although                       Technical Performance below).
+with some adaptation; double-layer rock walls with an
+insulated cavity were substituted for the mud bricks used                Technical performance
+in Ladakh. Corner flaps on the front face of the                         Fuller et al (2009) measured various indicators of the
+greenhouse and rear roof ventilators are opened to avoid                 thermal performance of the HARS greenhouse in the
+overheating.                                                             winter months (November 2006 to March 2007) and then
+    Although this greenhouse performs satisfactorily, its                used some of these data to validate a simulation model of
+size and cost are considered too great for a single Humli                the greenhouse. Measured hourly values of greenhouse
+family. There is also scope to improve its thermal                       soil temperature, internal air temperature, and relative
+performance. These factors have prompted the                             humidity were compared with model predictions, based
+
+
+
+Mountain Research and Development                                  414                       http://dx.doi.org/10.1659/MRD-JOURNAL-D-12-00057.1
+=====PDFPAGE 7
+                                                                             MountainDevelopment
+
+
+
+
+FIGURE 4 GERES-style greenhouse at Dharapori. (Photo by Fuller 2008)
+
+
+
+
+on measured hourly climatic data for 1 week in                               night-screen (or thermal blanket), improved wall
+November. The validated model was then used to                               insulation, and water-filled tubes (or solar sleeves) placed
+investigate options to improve the thermal performance                       on the ground between crop rows. Individually, each of
+of the greenhouse. The measurements showed that, in mid                      these strategies was found to raise the internal air
+January during the night time, the subsurface soil                           temperature of the greenhouse and, when used in
+temperatures within the greenhouse were approximately                        combination, the minimum overnight greenhouse air
+7–9uC warmer than at a similar soil level outside. At                        temperature was raised by 7.1uC. The average
+600 mm below the surface, the soil temperature in the                        greenhouse air temperature between 6 PM and 6 AM was
+greenhouse did not fall below 10.3uC. Air temperatures                       predicted to be 15.5uC during the week investigated (16–
+within the greenhouse in mid January were approximately                      22 November). Although this was not the coldest part
+7.5uC above the outside air temperature. Although not                        of the winter, the improvements in internal air
+ideal, the measurements over the winter months                               temperatures are indicative of what might be achieved in
+indicated that the growing conditions were certainly                         other months.
+suitable for some vegetable crops such as spinach, carrots,                      As mentioned above, the same simulation model was
+and beans.                                                                   used to investigate the thermal performance of the
+    The simulation model (TRNSYS) was used to                                smaller family-sized greenhouse shown in Figure 5. Direct
+investigate what improvements in growing conditions                          comparison with the measured performance of the HARS
+could be made with some simple energy conservation                           greenhouse in November indicated that the overnight
+strategies. These were the following: the installation of a                  average temperature would be 2.4uC warmer in the
+
+
+
+Mountain Research and Development                                      415                        http://dx.doi.org/10.1659/MRD-JOURNAL-D-12-00057.1
+=====PDFPAGE 8
+                                                                                 MountainDevelopment
+
+
+
+
+FIGURE 5 Floor plan (A) and East–West section (B) of proposed family-sized greenhouse. (Design by Sawyer and Fuller 2012)
+
+
+
+
+family-sized greenhouse. Predictions of the thermal                              including reducing infiltration by supersealing, the use of
+performance of this solar greenhouse have also been                              an internal night screen, and the use of external
+made on a monthly basis. Maximum and minimum                                     insulation shutters. Average overnight temperatures
+temperatures were predicted by using hourly climatic                             between 5 PM and 7 AM were raised to 16.1uC when all
+data (solar radiation and ambient temperatures),                                 these strategies were combined. Similarly, strategies to
+generated for Simikot by using NASA satellite data                               reduce overheating, that is, 30% shading and increased
+(Sawyer and Fuller 2012).                                                        ventilation (3 air changes per hour) were investigated
+   Despite the elevations at which these greenhouses are                         separately and in combination. In the latter case,
+constructed, overheating can occur if there is inadequate                        maximum daytime internal air temperatures of 31.5uC in
+ventilation. This problem is particularly likely to occur in                     summer were predicted. These simulations indicate that
+small greenhouses. Individual strategies to improve the                          good growing conditions could be expected in the small
+minimum overnight temperatures were investigated,                                family-sized greenhouse.
+
+
+
+Mountain Research and Development                                          416                            http://dx.doi.org/10.1659/MRD-JOURNAL-D-12-00057.1
+=====PDFPAGE 9
+                                                                       MountainDevelopment
+
+
+
+
+    In addition to the thermal conditions in the                       9 June 2012) per kg, whereas spices such as ginger and
+greenhouse, there are several other technical issues that              garlic are 2–3 times these prices.
+need to be considered when promoting greenhouses. One                      Most of the components for a family-sized greenhouse
+is their need for water because the lack of a reliable and             are locally sourced and often can be obtained for little or
+easily accessible source of water has been found to be one             no cost except for family labor. The skills (masonry and
+of the reasons that a greenhouse may not live up to its                carpentry) required for construction are both available
+potential or even fail completely. Although annual                     locally. The main component that must be imported to
+average rainfall in Simikot is approximately 800 mm                    these regions is the UV-stabilized polyethylene. The
+(DHM 2012), piped supply in Humli villages is virtually                current cost of the material used by RIDS-Nepal is 83 NRs
+nonexistent, and accessing water usually involves carrying             per m2. The cost of road transport to Nepalgunj and air
+it in containers. Therefore, a water supply system is                  freight to Simikot is 135 NRs per kg. Delivery to villages is
+crucial to make greenhouses sustainable and successful in              by animal or porter and is usually part of the villagers’
+the long term.                                                         voluntary participation. The material is UV stabilized,
+    RIDS-Nepal has found that its ‘‘Family of 4’’ strategy, of         strong (120 g/m2), and can last 6 years. A small family-sized
+which the water supply is an integral part, therefore                  greenhouse of the type shown in Figure 5 would use
+facilitates and complements the introduction of                        approximately 55 m2 of polyethylene, which costs
+greenhouses. Good seeds and soil are obviously also                    approximately 5456 NRs (,65 US$).
+essential for the long-term success of a greenhouse. Last                  Vegetable output (kg) will vary, dependent on a
+year, RIDS-Nepal witnessed the effect of several                       multitude of factors. However, these figures indicate that an
+greenhouses when using poor-quality seeds. The crop did                output of only 5–6 kg per year is required to achieve a
+not turn out to be as good as it could have been and                   payback of 4 years, similar to the greenhouses in Ladakh
+means that some investigation by the promoting NGO is                  (Triquet undated). In the HARS solar greenhouse in Simikot,
+needed to ensure that robust and appropriate seeds and                 experience has shown that more than 80 kg of vegetables can
+seedlings are used. Soil fertility must also be monitored,             be harvested each year. It is therefore estimated that a well-
+and the new users need to be educated about maintaining                kept and well-managed family-sized greenhouse in a village
+good soil conditions through composting.                               should be able to produce 30–40 kg per annum. The social
+                                                                       benefits of improved health and food security would
+Economic evaluation                                                    improve the economic viability of the investment.
+Although measurements and computer simulation enable
+a technical evaluation of prototype greenhouses,                       Community acceptance
+economic and social evaluations present a far greater                  RIDS-Nepal has built 42 greenhouses in 10 villages of
+challenge. Humla has no roads, and, therefore, villages                Humla over the past 7 years. Another six were
+can be accessed only on foot. Field visits involve walking             constructed in one village in Jumla, a neighboring district.
+for hours, or even days, on rocky mountain tracks.                     Approximately 25 of these are estimated to be still
+Meetings (community or individual) must be arranged on                 operating as intended. Another NGO has built some 20
+arrival because they cannot be set up in advance due to                more greenhouses based on the Dharapori design in 4
+the lack of electronic communications. Overnight stays                 villages in the upper Humla region. Most (36) of the RIDS-
+are usually mandatory as a result. Due to these difficult              Nepal greenhouses have been for individual use, the
+conditions, it was not possible to conduct an in-depth and             remainder being for community use with up to 10 families
+systematic socioeconomic evaluation. However, some of                  per community greenhouse. Due to the difficulties of
+the processes and challenges of introducing new                        conducting surveys in Humla, the following evaluation is
+technologies in Humla have been described by McKay                     based on the authors’ collected anecdotal data and
+et al (2007).                                                          observations in the villages, rather than a comprehensive
+    An economic evaluation of greenhouses in these areas               survey of users.
+is also difficult because of the lack of data and an accurate              A community greenhouse, as expected, is much harder to
+picture of alternatives, and because the rules of                      establish and keep functioning well, compared with a family
+conventional financial accounting do not hold in societies             unit. The mutual trust required to operate and to harvest
+where there is only a small reliance on cash for day-to-day            from the greenhouse is significant. It therefore usually takes
+living. When using 2012 data from Simikot, however,                    some time for a community greenhouse project to be
+some indication of the financial viability of a small family-          successful. If the tasks and benefits are not equally
+sized greenhouse can be demonstrated. In winter, fresh                 distributed, this will cause social tension and ultimately may
+vegetables, when they are available and can be delivered,              lead either to the collapse of the project or result in only one
+are air freighted to Simikot from the southern town of                 person doing all the work and receiving the benefits. This
+Nepalgunj near the Indian border. The price of vegetables              was the outcome of one community greenhouse project in
+such as cauliflower, carrots, beans, onions, garlic, and               the village of Sata. In general, therefore, individually owned
+tomatoes ranges from 150–350 NRs (1 US$ = 85 NRs as of                 and managed greenhouses work better in Humla. However,
+
+
+
+Mountain Research and Development                                417                         http://dx.doi.org/10.1659/MRD-JOURNAL-D-12-00057.1
+=====PDFPAGE 10
+                                                                                      MountainDevelopment
+
+
+
+
+despite this observation, some individual families have also                          Conclusion
+failed to recognize the long-term benefits and their
+greenhouse has not been successful.                                                   Solar greenhouses for community or family use offer a
+    In Humla, it has also been observed that sometimes                                real prospect for improved food security and nutrition,
+there is a relative lack of enthusiasm for a greenhouse                               and, in some cases, income generation, for people living
+project in the first year of operation. For example, in                               in remote mountain areas. The overall outcome of
+Chala village (located at 3800 m altitude) vegetables are                             introducing solar greenhouses into the isolated villages of
+never seen during the cold winter season. However, after                              Humla, a district of northwest Nepal, confirms the results
+the first winter when some vegetables were available                                  of other programs promoting this technology to people
+from the greenhouse, the villagers were much more                                     living in the mountainous regions of the developing
+enthusiastic. Thus, after the first winter experience with                            world. Solar greenhouses can be financially viable,
+2 greenhouses, the local people asked for more, and                                   assuming most of the materials can be obtained free of
+another NGO has now built a further 8 greenhouses.                                    charge or at very low cost, and the greenhouse is built in
+This illustrates that the initial hurdle of ‘‘disbelief,’’ and                        partnership with the owner or the community.
+at times hesitation and/or fear of new inventions, has                                    Although community-owned solar greenhouses can
+first to be overcome by results and once villagers have                               work successfully, the experience in Humla has been that
+seen and eaten the produce, their motivation and                                      family-owned greenhouses are more likely to succeed
+enthusiasm is much greater. In this example, the second                               because some of the problems associated with community
+batch of greenhouses is already operating more                                        ownership and operation are avoided. Appropriate and
+successfully than the first 2 greenhouses did initially. It is                        improved designs can be informed by computer modeling
+important that attention is given to factors such as                                  to predict general growing conditions in both winter and
+motivation, enthusiasm, the fear and/or hesitation about                              summer. Introducing solar greenhouse technology
+new developments, and more technical issues if                                        requires education, training, and long-term follow-up
+greenhouse technology is to be implemented                                            visits, and ideally should be part of a holistic approach to
+successfully.                                                                         community development. When this is done properly,
+    A long-term follow-up program to ensure that the                                  experience has shown that the owners of solar greenhouses
+greenhouse structure and the soil fertility are maintained                            are enthusiastic about the technology. One of the UN
+is also vital to maintain user satisfaction. As mentioned,                            Assembly Report’s recommendations was that strategies
+the ‘‘Family of 4 PLUS’’ program of RIDS-Nepal includes                               and programs be developed to enhance the food security of
+nonformal education and nutrition classes. These are                                  vulnerable mountain people. Solar greenhouses should be
+based on the projects being implemented to ensure that                                an integral part of such programs and be actively
+their benefits are maximized.                                                         promoted in these regions by policy-makers.
+
+
+ACKNOWLEDGMENTS
+
+Thanks to Don Cullen of The Tibetan Village Project Australia for sharing his
+experiences and information about greenhouses built and operating in Tibetan
+villages. Alex Zahnd acknowledges the support of Murdoch University via an
+overseas PhD scholarship for some of the work presented in this article.
+
+
+
+REFERENCES                                                                            Government of Nepal. http://www.dhm.gov.np/dpc/; accessed on 21
+                                                                                      September 2012.
+BAFI [Benson Agriculture & Food Institute]. 2002. Walipini Construction (The          Emeriau S. 2006. Nutritional Exploratory Mission. Humla and Mugu Districts.
+Underground Greenhouse). Provo, UT: Benson Agriculture & Food Institute               21st February to 10th March, 2006. [No place]: Action Contre La Faim (ACF)
+Publication, Brigham Young University.                                                International Network. http://www.un.org.np/node/10462; accessed on 21
+Black RE, Allen LH, Bhutta ZA, de Onis M, Mathers C, Rivera J. 2008.                  September 2012.
+Maternal and child undernutrition: Global and regional exposures and health           FAO [Food and Agriculture Organisation]. 2003. Trade Reforms and Food
+consequences. The Lancet 371:243–260.                                                 Security – Conceptualizing the Linkages. Rome, Italy: FAO.
+Candy S. 2009. Solar technology and food security in remote regions of Nepal.         Fuller RJ, Aye L, Zahnd A, Thakuri S. 2009. Thermal evaluation of a greenhouse
+University of Melbourne, Civil and Environmental Engineering Postgraduate             in a remote high altitude area of Nepal. International Energy Journal 10(2):71–80.
+Conference. http://people.eng.unimelb.edu.au/lua/Candy_Seona_Proc.pdf;                Government of Nepal. 2011. Preliminary Results of National Population
+accessed on 31 May 2012.                                                              Census. Kathmandu, Nepal: Central Bureau of Statistics.
+Cohen MJ, Tirado C, Aberman N-L, Thompson B. 2008. Impact of Climate                  HDI [Humla Development Initiative]. 2012. Remote Districts of Nepal.
+Change and Bioenergy on Nutrition. Rome, Italy: International Food Policy             [Ranking of districts based on weighted scores; based on 2003 data]. http://
+Research Institute, Food and Agriculture Organisation (FAO).                          www.hdihumla.org.np/remote-districts-of-nepal.htm; accessed 1 June 2012.
+Dame J, Nüsser M. 2011. Food security in high mountain regions: Agricultural         Mansouri T, Guinebault A. 2005. Passive solar architecture for mountain
+production and the impact of food subsidies in Ladakh, Northern India. Food           agriculture. LEISA Magazine March:22–23.
+Security 3(2):179–194.                                                                McKay KH, Zahnd A, Sanders C, Nepali G. 2007. Responses to innovation in
+DHM [Department of Hydrology and Meteorology]. 2012. Department of                    an insecure environment in rural Nepal. Mountain Research and Development
+Hydrology and Meteorology. Ministry of Environment, Science and Technology,           27(4):302–307.
+
+
+
+
+Mountain Research and Development                                               418                                http://dx.doi.org/10.1659/MRD-JOURNAL-D-12-00057.1
+=====PDFPAGE 11
+                                                                                        MountainDevelopment
+
+
+
+
+Nieuhys S. 2003. Construction Designs for Greenhouses in High Altitude Areas.           TVP [Tibetan Village Project]. 2012. Building Greenhouses in Tibet. Tibetan
+Kathmandu, Nepal: Netherlands Development Organisation (SNV)-Nepal.                     Village Project http://www.tibetanvillageproject.org/tvp/Blog/tabid/58/post/
+RIDS-Nepal [Rural Integrated Development Service-Nepal]. 2012. Rural                    building-greenhouses-in-tibet/Default.aspx; accessed on 21 September 2012.
+Integrated Development Service-Nepal. http://www.rids-nepal.org; accessed on            UN [United Nations]. 2011. Sustainable Mountain Development. Report of the
+9 September 2012.                                                                       Secretary-General. 66th Session, United Nations General Assembly, August.
+Roy R, Schmidt-Vogt D, Myrhot O. 2009. ‘‘Humla Development Initiatives’’ for            New York, NY: United Nations.
+better livelihoods in the face of isolation and conflict. Mountain Research and         UN [United Nations]. 2012. The Millenium Development Goals Report 2012.
+Development 29(3):211–219.                                                              New York, NY: United Nations.
+Sawyer A, Fuller R. 2012. A family-sized greenhouse for a remote mountain               UNDP [United Nations Development Program]. 2004. Empowerment and Poverty
+region of Nepal. Paper to be presented at the 50th Annual Conference of the             Reduction. Nepal Human Development Report. Kathmandu, Nepal: UNDP.
+Australian Solar Energy Society, Melbourne 6–7 December 2012. Available from            World Bank. 1986. Poverty and Hunger. Issues and Options for Food Security in
+corresponding author of this article.                                                   Developing Countries. Washington, DC: World Bank.
+Solargreenhouses.org. 2012. http://www.solargreenhouses.org; accessed on                Zahnd A, Malla A. 2006. High altitude solar water heater community bathing
+9 September 2012.                                                                       center: Renewable energy utilised for a remote and impoverished Himalayan
+Triquet M, Tashi T, Dorjai K, Stauffer V. [undated]. Passive Solar Greenhouse           village in Humla, Nepal. In: [Unknown], editor. Clean Energy? Can Do! :
+in Ladakh: A Path to Income Generation and Livelihood Improvement. http://              Proceedings of Solar 2006, 44th Annual Conference, Canberra, Australia, 13 to
+www.solargreenhouse.org/documentation.html; accessed on 7 September                     15 September 2006. New Zealand Solar Energy Society (ANZSES) Conference
+2012.                                                                                   2006. [Albert Park, Victoria]: ANZSES, [no page nunbers].
+
+
+
+
+Mountain Research and Development                                                 419                              http://dx.doi.org/10.1659/MRD-JOURNAL-D-12-00057.1
+

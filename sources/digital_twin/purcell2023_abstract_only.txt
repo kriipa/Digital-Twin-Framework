@@ -1,0 +1,69 @@
+Skip to main contentSkip to article
+￼
+	•	Journals & Books
+	•	Help  
+	•	Search
+My account
+Sign in
+
+
+
+
+
+	•	View PDF
+	•	Download full issue
+Search ScienceDirect
+
+
+
+￼
+Smart Agricultural Technology
+Volume 3, February 2023, 100094
+￼
+Digital Twins in Agriculture: A State-of-the-art review
+Author links open overlay panelWarren Purcell, Thomas Neubauer
+Show more
+Add to Mendeley
+Share
+Cite
+https://doi.org/10.1016/j.atech.2022.100094Get rights and content
+Under a Creative Commons license
+open access
+
+
+
+highlights
+	1	â€¢An overview of state-of-the-art research on the topic of Digital Twins in agriculture.
+	2	â€¢Machine learning enables Digital Twins to be developed for complex agricultural systems, utilizing large amounts of data collected from sensors.
+	3	â€¢Diverse applications and use-cases were identified, including aquaponic, robotic and greenhouse systems.
+	4	â€¢Examples of what-if simulation in agricultural Digital Twin applications remain limited
+Abstract
+The Digital Twin enables the distinctions between state sensing, entity understanding and physical automation to be eliminated, through high-fidelity modelling and bi-directional data streams. The concept of real-time virtual representation places the Digital Twin in a unique position to enable digitization in agriculture. The union of data, modelling and what-if simulation can provide an approach to overcome current limitations in decision-making support and automation, across a diverse range of agricultural enterprises. This paper conducts a Systematic Literature Review of Digital Twins in agriculture, identifying current trends and open questions with the goal of increasing awareness and understanding of the Digital Twin and its possibilities.
+	•	Previous article in issue
+	•	Next article in issue
+Keywords
+Digital Twin
+Agriculture
+Recommended articles
+
+
+
+Cited by (0)
+
+Â© 2022 The Author(s). Published by Elsevier B.V.
+Recommended articles
+No articles found.
+Article Metrics
+View article metrics
+￼
+	•	About ScienceDirect
+	•	Remote access
+	•	Shopping cart
+	•	Advertise
+	•	Contact and support
+	•	Terms and conditions
+	•	Privacy policy
+Cookies are used by this site. Cookie Settings
+All content on this site: Copyright Â© 2024 Elsevier B.V., its licensors, and contributors. All rights are reserved, including those for text and data mining, AI training, and similar technologies. For all open access content, the Creative Commons licensing terms apply.
+￼
+

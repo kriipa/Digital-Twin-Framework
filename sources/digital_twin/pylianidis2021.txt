@@ -1,0 +1,5106 @@
+Computers and Electronics in Agriculture 184 (2021) 105942
+
+Contents lists available at ScienceDirect
+
+Computers and Electronics in Agriculture
+journal homepage: www.elsevier.com/locate/compag
+
+Introducing digital twins to agriculture
+Christos Pylianidis *, Sjoukje Osinga , Ioannis N. Athanasiadis
+Wageningen University and Research, the Netherlands
+
+A R T I C L E I N F O
+
+A B S T R A C T
+
+Keywords:
+Digital twins
+Agriculture
+Research roadmap
+Review
+Added value
+
+Digital twins are being adopted by increasingly more industries, transforming them and bringing new opportunities. Digital twins provide previously unheard levels of control over physical entities and help to manage
+complex systems by integrating an array of technologies. Recently, agriculture has seen several technological
+advancements, but it is still unclear if this community is making an effort to adopt digital twins in its operations.
+In this work, we employ a mixed-method approach to investigate the added-value of digital twins for agriculture.
+We examine the extent of digital twin adoption in agriculture, shed light on the concept and the benefits it brings,
+and provide an application-based roadmap for a more extended adoption. We report a literature review of digital
+twins in agriculture, covering years 2017-2020. We identify 28 use cases, and compare them with use cases in
+other disciplines. We compare reported benefits, service categories, and technology readiness levels to assess the
+level of digital twin adoption in agriculture. We distill the digital twin characteristics that can provide addedvalue to agriculture from the examined digital twin applications in agriculture and in other disciplines. Then,
+inspired by digital twin applications in other disciplines, we propose a roadmap for digital twins in agriculture,
+consisting of examples of growing complexity. We conclude this paper by identifying the distinctive characteristics of agricultural digital twins.
+
+1. Introduction
+Digital twins (DT) are being increasingly adopted by several disciplines, including the manufacturing (Kritzinger et al., 2018), automotive
+(Caputo et al., 2019) and energy (Sivalingam et al., 2018) sectors, for
+addressing multidisciplinary problems. DT are digital replicas of actual
+physical systems (living or not), interweaving solutions of complex
+systems analysis, decision support and technology integration. DT have
+gained prominence, partially due to the uptake of Internet of Things
+technologies, that allow for the monitoring of physical twins at high
+spatial resolutions, almost in real-time, through both miniature devices
+and remote sensing, that produce ever-increasing data streams. DT have
+been useful for converging the physical and virtual spaces (Tao et al.,
+2018), guaranteeing information continuity through the system lifecycle
+(Haag and Anderl, 2018), system development and validation through
+simulation (Boschert and Rosen, 2016), and preventing undesirable
+system states (Grieves and Vickers, 2017).
+
+The DT concept was coined by M. Grieves in a white paper (Grieves,
+2014), as a unification of virtual and physical assets in product lifecycle
+management. Since then, several disciplines have adopted DT, each
+providing their own definition as there is no generally accepted definition of DT. A working definition for this study considers DT as “a dynamic virtual representation of a physical object or system, usually across
+multiple stages of its lifecycle, that uses real-world data, simulation, or machine learning models combined with data analysis to enable understanding,
+learning, and reasoning. DT can be used to answer what-if questions and
+should be able to present insights in an intuitive way” (Clark et al., 2019).
+The benefits of DT applications include reduced production times
+and costs, hiding the complexity of integrating heterogeneous technologies, creating safer working environments and establishing more
+environmentally sustainable operations. DT are utilized by several
+leading companies and organizations, including Siemens (Negri et al.,
+2017), General Electric, NASA, US Airforce (Mukherjee and DebRoy,
+2019), Oracle, ANSYS, SAP, and Altair (Qi et al., 2018). Furthermore,
+
+* Corresponding author.
+E-mail address: christos.pylianidis@wur.nl (C. Pylianidis).
+
+https://doi.org/10.1016/j.compag.2020.105942
+Received 15 July 2020; Received in revised form 9 October 2020; Accepted 4 December 2020
+Available online 15 March 2021
+0168-1699/© 2021 The Authors. Published by Elsevier B.V. This is an open access article under the CC BY license (http://creativecommons.org/licenses/by/4.0/).
+
+C. Pylianidis et al.
+
+Computers and Electronics in Agriculture 184 (2021) 105942
+
+the recent availability of commercial software tools to develop DT, like
+Predix1 and Simcenter 3d2 (Negri et al., 2017), is an evidence in itself of
+increased interest in DT applications.
+Information and communication technologies can be leveraged to
+design and implement the next generation of data, models, and decision
+support tools for agricultural production systems (Janssen et al., 2017).
+Today, technologies like artificial intelligence (Patricio and Rieder,
+2018), big data (Wolfert et al., 2017) and Internet of Things (Elijah et al.,
+2018) find their way in practice, and start to converge. Benefits of this
+convergence have been demonstrated in DT applications in other disciplines. However, DT are hardly utilized in agricultural applications,
+and their added value has not yet been discussed extensively. As a result,
+questions emerge regarding the benefits of DT for agriculture, the
+characteristics that differentiate them from current practices, and their
+design and implementation.
+The purpose of this work is to investigate the potential added-value
+of DT in agriculture. To achieve this goal, we will first research the
+extent to which DT have already been explicitly adopted in agricultural
+applications, and investigate their reported benefits. Second, we
+examine the similarities between DT applications in agriculture and
+other disciplines, to identify opportunities of potential added-value for
+agricultural DT. Our research questions are formulated as:
+
+their way into agriculture. To describe the purpose of DT on an operational level, we extracted the service type attribute. These services
+indicate the broader set of operations that DT perform. From the service
+type, we can understand the complexity of the DT operations, with
+higher complexity meaning potentially higher added value for the
+application domain. Also, the service category of DT in agriculture was
+compared with the service categories found in other disciplines to
+examine how advanced agricultural DT operations are. Next, to show
+what is the added-value of DT based on existing applications, we
+extracted the benefits attribute. Less materialized benefits from the applications indicate limitations for adoption. Below we describe step-bystep how the literature review was performed.
+First, we searched in scientific databases and subsequently extended
+our search to grey literature. We included grey literature because a preliterature search showed that the peer-reviewed corpus covering DT in
+agriculture is rather limited. By including grey literature, we also cover
+work in progress and commercial applications that have not been published in scientific literature.
+Second, we checked the corpus for relevance. In scientific publications, we read the abstracts to verify that the topic was about agriculture
+with references to DT. For the grey literature, we scanned the entire
+articles to see whether they connect DT to agriculture.
+Third, we read all the selected articles and extracted use cases of DT
+applications. References to similar DT applications between multiple
+articles were considered only once to avoid redundance. We identified
+each use case with a number, summarized it in a single paragraph
+describing its functionality, and extracted the reported benefits.
+Fourth, we identified the services offered by each DT use case. We
+used the service classification initially proposed in (Tao et al., 2018),
+and subsequently aggregated in (Cimino et al., 2019). The categories we
+used for classifying the use cases are presented in Table 1. We categorized the use cases in this way to identify the complexity of operations
+that DT performed as operation complexity is an indicator of the
+advancement of DT in agriculture. Also, this categorization helped us
+compare the types of operation offered by DT in agriculture and other
+disciplines, and determine any potential gaps to further assess their
+adoption in agriculture.
+Fifth, we categorized the use cases based on their technology readiness level (TRL) to examine whether they are in experimental stage, or
+if they have been used in production. We partitioned the European
+Union’s TRL scale (European Commission, 2014) into three generic
+levels shown in Table 2, and used them to tag the use cases. The first
+level represents DT which were still in a conceptual phase, the second
+consists of DT that had a working prototype even without the complete
+planned functionality, and the third level covers mature DT deployments in production.
+Sixth, we identified the physical twin, i.e. the physical system that
+was twinned in each use case. We classified them in the following categories: living plants or trees, animals, agricultural products, i.e. harvested fruits; agricultural fields, farms, landscapes, farm buildings, as
+barns, greenhouses or other agricultural buildings, agricultural machinery, including equipment and tractor appliances, and food supply
+chains and logistics.
+Finally, we summarized in a table all the identified use cases, their
+respective descriptions and the extracted three dimensions - service
+categories, TRL, and physical twin - to depict the breadth of the application of DT in agriculture. Fig. 1 summarizes the methodology for
+answering RQ1.
+To answer the second research question, ‘RQ2: What is a potential
+application-based roadmap for the adoption of digital twins in agriculture?’,
+we searched in literature for use cases aiming to identify the ways in
+which DT have been successfully applied in other disciplines. Again we
+aimed at identifying use cases, and extracted indicators of benefits,
+maturity, discipline, and service type to understand the operations in
+which DT are most effective and what problems they can solve. First, we
+searched for peer-reviewed review papers of general DT applications.
+
+• RQ1: To what extent have digital twins been applied in agriculture?
+• RQ2: What is a potential application-based roadmap for the adoption
+of digital twins in agriculture?
+To address these questions, we employed a mixed-method approach,
+as exploratory research suggested DT have not been extensively used in
+agriculture. Thus, a literature review alone would not suffice due to the
+limited number of reported cases in the literature. Our approach consists
+of a literature review of existing DT in agriculture, and a survey of case
+studies in other domains, the latter added to compare with the DT
+adoption level in agriculture and investigate potential future applications. We searched for DT use cases in agriculture, as well as in other
+disciplines to see how they employ DT. Note that we did not focus on
+identifying specific DT applications, rather we aimed at generalizing
+them into abstract, representative use cases. For the use cases identified,
+we explored the dimensions of maturity, service types and benefits
+offered. Our methodology is described in detail in Section 2 and the
+results are presented in Section 3. In Section 4, we discuss our findings
+concerning the current state of DT in agriculture, the added-value of DT,
+and we potential areas for future research. Section 5 concludes this
+work.
+2. Methodology
+To answer ‘RQ1: To what extent have digital twins been applied in
+agriculture?’, we identified existing DT use cases in agriculture and
+extracted attributes which helped us assess how advanced these applications were. To identify use cases, we performed a literature review for
+DT in agriculture and extracted indicators of maturity, service type and
+benefits. Maturity captures the development stage of the application (e.
+g., idea, lab, production). Limited use cases of production level DT is an
+indicator of less widespread use of DT. On the other hand, increased
+research and deployed applications indicate that DT are still finding
+
+1
+
+Predix is a software platform that facilitates data collection, processing and
+analytics for industrial applications. The product description can be found in
+https://www.predix.io/.
+2
+Simcenter 3d is a software environment that integrates 3d modeling,
+simulation and data management. It includes modules to capture the dynamics
+of fluids, composites, acoustics and others. The product description can be
+found in https://www.plm.automation.siemens.com/global/en/products/
+simcenter/simcenter-3d.html.
+2
+
+C. Pylianidis et al.
+
+Computers and Electronics in Agriculture 184 (2021) 105942
+
+Table 1
+The digital twin service categories used to classify the use cases identified by the literature review. The column Typical components lists the components that are usually
+needed to implement the corresponding services.
+Typical components
+Service Categories
+Real-time monitoring
+Energy consumption
+analysis
+System failure analysis
+and prediction
+Optimization/update
+Behaviour analysis/ user
+operation guide
+Technology integration
+Virtual maintenance
+
+Definition
+
+Monitoring
+
+Simulation
+
+Monitor and log the status of a system
+Analyze the energy consumption of the physical system and find
+ways to minimize it
+Analyze the data coming from a system to identify the source of
+failure or when the system is going to need maintenance
+Find the optimal parameters for the operation of a system and
+update it to run with those parameters
+Analyze human made operations and provide feedback
+
+x
+x
+
+x
+
+x
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+Bring together different already deployed technologies under the
+same umbrella to control and visualize operations more easily
+Allow users to virtually test different maintenance strategies to
+find the least intrusive one
+
+x
+
+concept
+prototype
+
+deployed
+
+Learning
+
+Actuator
+
+x
+x
+x
+
+x
+x
+
+x
+
+x
+
+x
+
+Analytics
+
+x
+x
+
+x
+
+x
+
+x
+x
+
+and identified potential benefits based on the use cases in other disciplines. Fig. 2 illustrates the methodology for answering RQ2.
+
+Table 2
+The European union TRL grouped into three general levels. Concept level includes European TRL 1–2, Prototype includes levels 3–6 and Deployed includes
+levels 7–9.
+Aggregated level
+
+x
+
+User
+interface
+
+3. Results
+
+European Union technology readiness levels
+
+3.1. Literature review of digital twins in agriculture
+
+1 Basic principles observed
+2 Technology concept formulated
+3 Experimental proof of concept
+4 Technology validated in lab
+5 Technology validated in relevant environment
+6 Technology demonstrated in relevant environment
+7 System prototype demonstration in operational environment
+8 System complete and qualified
+9 Actual system proven in operational environment
+
+For the literature review of DT in agriculture, we first searched in
+Web of Science (Web of Science) using the query "digital twin*"
+AND (agri* OR crop* OR farm* OR aqua* OR animal*). This query
+returned results which contain DT and derivatives of agri, crop, farm,
+aqua, or animal, to capture cases of DT in subfields of agriculture. The
+query returned seven results. After the relevance scan the results were
+reduced to four (Smith, 2018; Tagliavini et al., 2019; Paraforos et al.,
+2019; Tsolakis et al., 2019). We then extended the search to Google
+Scholar (Google Scholar) using the query "digital twin" agriculture. The query returned 947 results. We examined them until five
+consecutive results were irrelevant (24 results examined), and checked
+for duplicate results from the previous search in Web of Science, thus
+reducing the number of results to nine (Tan et al., 1094; Jo et al., 2018;
+Kampker et al., 2019; Moghadam et al., 2020; Qi et al., 2019; Machl
+et al., 2019; Verdouw and Kruize, 2017; Gomes Alves et al., 2019;
+Delgado et al., 2019). Extending to the Google search engine (Google),
+we used the query "digital twin" agriculture which returned
+143.000 results. We examined them until five consecutive results were
+
+Second, we scanned the full texts for occurrences of the string ’digital
+twin’, to check if the reviews were related to DT. If DT were briefly
+mentioned and not the main point of the review paper, we considered
+the reference irrelevant. Third, the remaining articles were examined in
+alphabetical order based on their title to extract use cases. Repeated
+mentions of similar use cases were not considered. Fourth, we extracted
+a short summary of the use cases, the reported benefits that they offered,
+the discipline, maturity and service categories using the same framework as for research question 1, and the publication and application
+years. Fifth, we proposed areas of potential application in agriculture,
+
+Fig. 1. The steps followed to search for use cases of digital twins in agriculture.
+
+Fig. 2. The steps we followed to find digital twin use cases in other disciplines so as to answer the second research question.
+3
+
+C. Pylianidis et al.
+
+Computers and Electronics in Agriculture 184 (2021) 105942
+
+irrelevant or referring to previously found applications (38 results
+examined). We then checked the extracted results for duplicates from
+our searches in Web of Science and Google Scholar, eventually reducing
+the results to nine (Monteiro et al., 2018; IBM Research, 2018; R&D
+WORLD, 2019; Collins, 2019; Barnard, 2019; Chiu et al., 2019; Mokal
+and Sharma, 2020; Ohnemus, 2020; Wageningen University & Research,
+2020). In total our search yielded 22 sources for DT applications in
+agriculture. From this result-set, we identified 28 use cases. Following
+the methodology described in Section 2, we summarized each use case
+and extracted data about the expected benefits, TRL, physical twin, and
+service category. The results are reported in Table 3.
+Our search yielded 14 scientific articles. Nine of which were published in journals and five in conference proceedings. Additionally, we
+identified eight website articles from the grey literature search. Publication outlets, titles and year of publication are summarized in Table 4.
+We observe that the first published references to DT in agriculture date
+back to 2017, and most of our sources are from 2019 onward.
+The use cases reside in different sub-fields of agriculture: In dairy
+farming we found DT for the detection of mastitis in cows. Related to
+apiculture, we found a DT of bee colonies aiming to control their welfare
+and honey production. In plant production, a DT of tomato crops in a
+greenhouse aimed to control the growing environment. In agricultural
+machinery, a DT of tractors was used to emulate their performance prior
+to purchasing. Other DT included orchards, pig farms and aquaponics
+production units. We noticed that DT of animals and fields, farms and
+landscapes are reported with less technical detail. In contrast, DT of
+agricultural machinery and food supply chains and logistics were often
+described with more details about their design and operation.
+The reported benefits varied, depending on the physical twins. For
+twins of living systems, like plants and animals, the benefits included
+early disease identification, production optimization and identification
+of factors that could degrade their welfare. For agricultural products the
+benefits were cost savings and improved product quality. Support in
+crop management decisions allowing for faster action was reported for
+agricultural fields and farms. Twins of agricultural buildings reported
+benefits related to growing conditions management and production increase. Lastly, DT in agricultural supply chains and logistics reported
+benefits included cost savings and more environmentally friendly operations (Table 3).
+Physical twins include both non-living subjects, like farm buildings
+such as farm bins or livestock barns, and living subjects, such as arable
+farms or individual animals. Most of the DT were found for physical
+twins of agricultural fields, farms, landscapes and buildings. Fewer were
+found for living plants and animals or agricultural products and the food
+supply chain. Fig. 3 illustrates the types of physical twins identified
+together with the maturity of the use cases as TRL level.
+Regarding the TRL, most DT identified in this study were on the
+conceptual level. In Fig. 3 we observe that DT of agricultural fields,
+farms and landscapes are mostly on the concept level. We also notice
+that DT in the food supply chain and agricultural machinery have surpassed the concept level stage. Besides, none of the identified agricultural products DT have reached the deployment stage.
+Regarding the service categories, the identified use cases of agricultural DT perform energy consumption analysis, real-time monitoring,
+system failure analysis and prediction, optimization/update, and technology integration. The majority of the DT perform monitoring and
+optimization operations (Fig. 4). We do not observe any pattern of the
+TRL levels across the service categories.
+
+for the word review because some review papers are not always not
+explicitly tagged as such in Web of Science, or sometimes they miss the
+word review from their title. The query returned 37 results. After
+scanning the articles for relevance, the results were reduced to 23
+(Kaewunruen et al., 2018; Patterson and Whelan, 2017; Fraga-Lamas
+and Fernández-Caramés, 2019; Zheng et al., 2019; Tilbury, 2019;
+Dewitt et al., 2018; Bolton et al., 2018; Dong et al., 2019; Cohen et al.,
+2019; Tomiyama et al., 2019; Qi and Tao, 2018; Tao et al., 2019; Lu
+et al., 2020; Raman and Hassanaly, 2019; Yi Wang et al., 2019; Paraforos et al., 2019; Pizzolato et al., 2019; Mabkhot et al., 2018; Cimino
+et al., 2019; Gupta and Basu, 2019; Ghobakhloo, 2018; Kim and Kim,
+2017; Longo et al., 2019). Following the methodology of Section 2, we
+identified 68 use cases, and extracted a short summary, benefits,
+maturity level, discipline, service categories, year of publication and
+year of application for each case, reported in Table 5.
+We observed that DT in other disciplines performed energy consumption analysis, real-time monitoring, system failure analysis and
+prediction, optimization/update, technology integration and virtual
+maintenance. Most of them performed monitoring and system failure
+analysis operations (Fig. 5). The TRL varied by the year. The earliest
+documented DT application (2011) was that of an aircraft, which was
+used in production. From 2011 to 2016, new use cases were scarce. After
+2016, many DT applications emerged at the concept and prototype
+levels, as well as some deployed ones. Applications in the concept stage
+were more frequent than the ones at the prototype and deployed stages.
+The reported benefits included cost reductions, energy savings, reduced
+equipment downtime, quantification of system reliability and safer
+working environments for personnel.
+3.3. Threats to validity
+The results of the literature review for DT in agriculture showed that
+there are only a few DT use cases reported in scientific literature.
+Moreover, 13 (Table 3, uc. 11–16, 20–26) out of 28 DT use cases were
+used in the commercial sector and 7 (Table 3, uc. 20–26) out of those 13
+were documented only in non-scientific literature. This may imply that
+the industry is ahead of academia in the development of DT.
+Also, we limited our search to Google Scholar and Google to applications up to 5 consecutive irrelevant or duplicate results. More DT
+could potentially be found if we examined more results or additional
+sources.
+Another factor that the literature review of this work does not
+consider is the existence of agricultural applications which are not
+defined as DT in literature. There are potentially applications that are
+used as DT but for unknown reasons they were not tagged as such and as
+a result they were not included in our results.
+Besides, in our literature review we included conceptual level DT
+applications, which means that they are not established applications,
+but work in progress.
+4. Discussion
+4.1. Current state of DT in agriculture
+In this section, we investigate the state of DT in agriculture by
+comparing it to the state of DT in other disciplines. The results of the
+literature review in agriculture show that the available literature is
+limited. Considering the year of publication, DT have been discussed in
+other disciplines since 2011 (Table 5, uc. 54), while in agriculture the
+first references occurred in 2017. Our interpretation for this delay to
+investigate DT, is that agricultural researchers are more risk-averse than
+in other disciplines. A reason may be that in agricultural applications,
+firms are often small and medium farms. Such farms can bear less risk
+than bigger companies in other industries, who can afford to experiment
+and innovate, and thus pioneered DT. Also, DT in other domains are
+mostly concerned with non-living physical twins, as complex industrial
+
+3.2. Digital twins in other disciplines
+For the examination of DT in other disciplines we searched in Web of
+Science using the query TS="digital twin*" AND ALL=review.
+This query returned results that had DT mentioned in the title, abstract,
+or keywords and had the word review mentioned somewhere in the text.
+Instead of filtering the type of results to reviews only, we chose to search
+4
+
+C. Pylianidis et al.
+
+Computers and Electronics in Agriculture 184 (2021) 105942
+
+Table 3
+The use cases of agricultural DT. Use cases are referred as “uc” and their corresponding numbers in the text. The numbering of the use cases continues for the use cases
+in other disciplines.
+Service category
+Use
+case
+No.
+
+A digital twin:
+
+Benefits
+
+Physical
+twin
+
+Technology
+readiness
+level
+
+Real-time
+monitoring
+
+System
+failure
+analysis
+
+1
+
+of a cow having
+access to historical
+and real-time data,
+able to predict the
+probability of
+developing mastitis
+as a function of
+various
+management and
+treatment
+decisions.
+of picked mango
+fruit that captures
+its temperature
+variability and
+biochemical
+response
+throughout the
+cold chain, to
+evaluate quality
+losses along the
+cold chain like
+firmness and
+vitamin content.
+of a field using data
+coming from
+ISOBUS sensors,
+other field related
+data, human
+expertise and
+machine learning
+to provide better
+field prognostics
+and act faster in the
+presence of
+predicted
+deviations.
+to emulate the use
+of unmanned
+ground vehicles in
+fields. It accepts the
+actual landscape of
+a field as input by
+utilizing digital
+elevation models
+retrieved from
+Open Street Maps.
+It recreates the 3D
+model of the field
+along with possible
+additions like trees
+and static objects.
+It contains a
+predefined
+selection of
+commercially
+available
+unmanned ground
+vehicles which a
+farmer can test on
+the virtual field to
+find the most
+efficient for their
+case.
+of a self-contained
+aquaponics
+production unit.
+The purpose of this
+digital twin is to
+balance the fish
+
+a data
+organization
+system for each
+entity
+individually
+which is also
+queryable and
+identifies the best
+response to each
+query
+
+animal
+
+concept
+
+x
+
+x
+
+Smith (2018)
+
+insight into the
+remaining quality
+attributes of
+picked mango
+fruit
+
+agricultural
+product
+
+concept
+
+x
+
+x
+
+Tagliavini
+et al. (2019)
+
+continuous
+detailed crop and
+soil information
+that allows for
+faster actions
+when anomalies
+occur
+
+agricultural
+field, farm,
+landscape
+
+concept
+
+x
+
+x
+
+Paraforos
+et al. (2019)
+
+economic and
+environmental
+benefits for the
+farmers since they
+can choose the
+optimal machine
+for their specific
+field
+
+agricultural
+machinery
+
+prototype
+
+production
+maximization,
+waste
+minimization,
+water
+
+agricultural
+building/
+agricultural
+machinery
+
+prototype
+
+2
+
+3
+
+4
+
+5
+
+Optimization
+/ update
+
+x
+
+x
+
+x
+
+x
+
+Technology
+integration
+tool
+
+Energy
+consumption
+analysis
+
+x
+
+Citation
+
+Tsolakis
+et al. (2019)
+
+x
+
+Tan et al.
+(1094)
+
+(continued on next page)
+
+5
+
+C. Pylianidis et al.
+
+Computers and Electronics in Agriculture 184 (2021) 105942
+
+Table 3 (continued )
+Service category
+Use
+case
+No.
+
+6
+
+A digital twin:
+
+Benefits
+
+stock and plants in
+the unit by
+monitoring them
+and controlling the
+unit automatically.
+The digital twin
+uses temperature,
+light intensity,
+water flow, pH and
+dissolved salts
+sensed data. The
+virtual unit
+performs
+simulations of fish
+feed, fish weight
+gain, pH, nitrates
+and plant growth as
+what if scenarios to
+find optimizations
+on the behavior of
+the whole system.
+It does this for
+production
+maximization,
+waste
+minimization,
+water
+conservation, meet
+quality standards
+and other
+production goals.
+of a pig farm to
+monitor pig health
+status and prevent
+diseases. The
+digital twin
+operates by
+deciding which of
+the sensed data are
+useful, performing
+simulation to find
+the optimal
+working conditions
+of the farm, a
+control system gets
+the results of the
+simulations to
+apply them to the
+physical system.
+The digital twin
+consists of a layer
+handling the
+connectivity
+between the
+sensors and their
+configuration, and
+a layer analyzing
+the given
+conditions in the
+farm, performing
+simulations, data
+handling and
+visualization. The
+analysis includes
+machine/ deep
+learning methods,
+the results of the
+simulations are
+used to control the
+farm and are
+presented in an
+intuitive interface.
+
+conservation,
+quality standards
+
+improved animal
+welfare, disease
+cost reduction
+
+Physical
+twin
+
+animal/
+agricultural
+building
+
+Technology
+readiness
+level
+
+Real-time
+monitoring
+
+System
+failure
+analysis
+
+concept
+
+x
+
+x
+
+Optimization
+/ update
+
+Technology
+integration
+tool
+
+Energy
+consumption
+analysis
+
+Citation
+
+Jo et al.
+(2018)
+
+(continued on next page)
+
+6
+
+C. Pylianidis et al.
+
+Computers and Electronics in Agriculture 184 (2021) 105942
+
+Table 3 (continued )
+Service category
+Use
+case
+No.
+
+A digital twin:
+
+Benefits
+
+Physical
+twin
+
+Technology
+readiness
+level
+
+Real-time
+monitoring
+
+7
+
+of a harvested
+potato to gain
+insight into
+harvester damage
+to potatoes. During
+harvesting shocks
+have the greatest
+economic impact
+and potential
+damage to
+potatoes. The
+digital twin of the
+potato is a plastic
+object with the
+weight and size of a
+real potato,
+equipped with
+sensors to detect
+impacts and
+rotations. The data
+is analysed in real
+time on the
+harvester and
+presented to the
+machine user.
+of a tree and its
+surrounding in an
+orchard. The
+authors created a
+system that can
+create a digital
+twin for every tree
+in an orchard by
+using spinning 3D
+cameras. These
+cameras monitor
+the condition of
+every plant in 3D
+by capturing
+indicators that
+show their health,
+structure, and fruit
+quality among
+others. These
+digital twins allow
+the continuous
+monitoring of
+orchard production
+systems to predict
+stress, disease and
+crop losses, and
+develop a selflearning system.
+This self-learning
+system can be
+queried
+automatically to
+analyse varying
+scenarios based on
+environmental and
+management
+parameters.
+of any agricultural
+entity, using
+holographic
+devices,
+augmenting the
+world with camerabased imaging,
+placing 2D or 3D
+content in the real
+world, simulating
+
+less damage to
+potatoes and
+higher profits for
+the farmers
+
+agricultural
+product
+
+prototype
+
+x
+
+discovery of
+higher orchard
+density layouts,
+detection of plant
+degrading
+indicators
+
+living plant
+or tree
+
+prototype
+
+x
+
+enables the users
+to see the
+complete picture
+of a system
+leading in
+improved
+decision making
+
+agricultural
+field, farm,
+landscape
+
+concept
+
+x
+
+8
+
+9
+
+System
+failure
+analysis
+
+Optimization
+/ update
+
+Technology
+integration
+tool
+
+Energy
+consumption
+analysis
+
+Citation
+
+Kampker
+et al. (2019)
+
+x
+
+x
+
+x
+
+Moghadam
+et al. (2020)
+
+x
+
+x
+
+Qi et al.
+(2019)
+
+(continued on next page)
+
+7
+
+C. Pylianidis et al.
+
+Computers and Electronics in Agriculture 184 (2021) 105942
+
+Table 3 (continued )
+Service category
+Use
+case
+No.
+
+10
+
+11
+
+12
+
+A digital twin:
+
+them, and creating
+logs and
+maintenance
+events.
+of the cultivated
+landscape for
+supporting
+planners in
+designing
+agricultural road
+networks. The
+digital twin finds
+the road network
+segments with high
+relevance for
+agricultural
+transportation
+helping planners to
+modernize these
+segments
+according to the
+agricultural needs.
+The digital twin
+creates an
+information model
+(described as a
+UML class) by
+coupling
+spatiotemporal
+information of the
+cultivated
+landscape with
+complex analytical
+methods.
+of a cow that makes
+predictions for
+heat, estrus and
+health according to
+its behaviour. It is
+working based on
+data from a
+pedometer
+attached to the cow
+as well as company
+provided location
+services that
+accurately detect
+the cow’s
+movement.
+of feed silos for
+livestock to
+monitor their
+status. It works by
+placing an IoT
+device on top of the
+silos and a cloud
+platform that
+allows the
+stakeholders to
+access the silo’s
+status through
+various apps. When
+the silo stock
+reaches a certain
+threshold an alarm
+is send to the
+stakeholders
+phones. It also
+provides the ability
+to organize the
+stock
+
+Benefits
+
+Physical
+twin
+
+Technology
+readiness
+level
+
+Real-time
+monitoring
+
+optimal
+agricultural road
+planning, a
+landscape
+representation
+model of high
+quality that can be
+reused for other
+causes
+
+food supply
+chain and
+logistics
+
+prototype
+
+animal health
+analysis and
+prevention of
+diseases
+
+animal
+
+deployed
+
+x
+
+supply
+replenishment
+optimization, cost
+saving by
+reducing labour
+and transport
+costs, reduction of
+CO2 from
+transport
+emissions by 25%
+
+food supply
+chain and
+logistics
+
+deployed
+
+x
+
+System
+failure
+analysis
+
+Optimization
+/ update
+
+Technology
+integration
+tool
+
+x
+
+x
+
+x
+
+x
+
+Energy
+consumption
+analysis
+
+Citation
+
+Machl et al.
+(2019)
+
+Kruize
+(2018)
+
+x
+
+Kruize
+(2018)
+
+(continued on next page)
+
+8
+
+C. Pylianidis et al.
+
+Computers and Electronics in Agriculture 184 (2021) 105942
+
+Table 3 (continued )
+Service category
+Use
+case
+No.
+
+13
+
+14
+
+15
+
+16
+
+A digital twin:
+
+replenishment with
+a simple action.
+that allows users to
+identify pest and
+diseases in plants.
+It is based on a
+mobile app with an
+on-the-field and
+on-the-fly systems
+for fast
+identification. The
+user takes photos of
+the plant and
+describes the
+problem, those two
+constitute the
+digital twin of the
+plant. Based on this
+digital twin a
+community of
+experts supports
+with their opinions
+to help identify the
+disease.
+of a field and its
+machinery. It
+provides online
+visualization of the
+current position of
+any machine in the
+field along with
+historical
+movement data. It
+allows the realtime monitoring of
+machines and their
+energy
+consumption and
+evaluation of the
+economic
+efficiency of the
+crop management
+treatment.
+of olive trees to
+monitor olive fly
+occurrence. The
+digital twin is
+accompanied by an
+application which
+uses automated
+real-time imaging
+to capture images
+of pest traps that
+are then
+transferred to the
+digital twin twin.
+Olive growers can
+monitor the crop
+status remotely
+through the
+application.
+of bee colonies. The
+digital twin is
+created based on a
+GPS tracking
+system along with
+sensors for
+humidity, exterior
+& interior apiary
+temperature, brood
+temperature and
+weight. It provides
+
+Benefits
+
+Physical
+twin
+
+Technology
+readiness
+level
+
+Real-time
+monitoring
+
+fast identification
+of pest and
+diseases in plants
+based on expert
+opinions
+
+living plant
+or tree
+
+deployed
+
+x
+
+insight into how
+the use of
+machinery for
+cropping affects a
+farmer’s
+economics
+
+agricultural
+field, farm,
+machinery/
+agricultural
+machinery
+
+deployed
+
+x
+
+allows for timely
+reactions to save
+the crop and
+product quality,
+reduce pesticide
+and labour cost
+
+living plant
+or tree
+
+deployed
+
+x
+
+maintain healthy
+bee colony
+population,
+prevent pests,
+nectar flow
+monitoring
+
+animal/
+agricultural
+building
+
+deployed
+
+x
+
+System
+failure
+analysis
+
+Optimization
+/ update
+
+Technology
+integration
+tool
+
+Energy
+consumption
+analysis
+
+Citation
+
+Kruize
+(2018)
+
+x
+
+x
+
+Kruize
+(2018)
+
+Kruize
+(2018)
+
+x
+
+x
+
+Kruize
+(2018)
+
+(continued on next page)
+
+9
+
+C. Pylianidis et al.
+
+Computers and Electronics in Agriculture 184 (2021) 105942
+
+Table 3 (continued )
+Service category
+Use
+case
+No.
+
+17
+
+18
+
+A digital twin:
+
+real-time
+continuous apiary
+monitoring that
+enables beekeepers
+to remotely control
+them and make
+management
+decision that
+interact with the
+bees as little as
+possible. It allows
+the beekeepers to
+manage the food
+storage reserves, to
+identify disease
+and pest infections,
+to inspect if
+queenless and
+swarming states
+exist, it provides an
+anti-theft
+mechanism, and
+insight into the
+colony status and
+hygiene.
+of a smart farm.
+The digital twin is
+built around small
+services and
+connects them
+together. These
+services provide
+information of
+particular systems
+such as the
+irrigation and
+seeding systems.
+The services use
+sensed data from
+soil probes,
+weather stations,
+irrigation systems
+and equipment
+analyzing and
+storing them using
+cloud services. The
+digital twin then
+uses these data for
+visualizations and
+for decision making
+actions which are
+then applied to the
+physical system
+through
+programmable
+logic controllers
+(PLAs).
+of the globe’s
+agricultural
+systems using the
+WebGIS framework
+as an organizing
+principle that
+connects local, sitespecific data
+generators to a
+regional and global
+view of agriculture
+using technologies
+like AI, IoT, drones,
+robots and Big
+Data, to aid in the
+
+Benefits
+
+Physical
+twin
+
+Technology
+readiness
+level
+
+Real-time
+monitoring
+
+sustainable
+development,
+insight into farm
+operations
+
+supports
+agricultural
+industry and
+government
+policy makers,
+increases incomes
+and global
+sustainability of
+agricultural
+systems
+
+System
+failure
+analysis
+
+Optimization
+/ update
+
+agricultural
+field, farm,
+landscape
+
+concept
+
+x
+
+x
+
+agricultural
+field, farm,
+landscape
+
+concept
+
+x
+
+x
+
+Technology
+integration
+tool
+
+Energy
+consumption
+analysis
+
+Citation
+
+Gomes Alves
+et al. (2019)
+
+x
+
+x
+
+Delgado
+et al. (2019)
+
+(continued on next page)
+
+10
+
+C. Pylianidis et al.
+
+Computers and Electronics in Agriculture 184 (2021) 105942
+
+Table 3 (continued )
+Service category
+Use
+case
+No.
+
+19
+
+20
+
+21
+
+A digital twin:
+
+development of
+site-specific
+conservation and
+management
+practices.
+of a vertical farm.
+The virtual and
+physical
+components are
+interconnected
+through sensors
+embedded in the
+materials of the
+farm structure that
+monitor
+temperature,
+humidity,
+luminosity and
+CO2. Embedding
+the sensors to the
+materials allows
+the digital twin to
+weight the data
+closest to the point
+of interest and
+establish an ideal
+value and
+variations for it. If
+the measured value
+is not in the
+expected range the
+digital twin
+controls actuators
+like air
+conditioning, air
+extraction, lighting
+and misting
+system. The data
+gathered by the
+sensors are
+analysed in the
+cloud and provide
+recommendations
+to producers to
+improve their
+production process.
+of the world’s
+agricultural
+resources. The
+digital twin will
+give instant access
+to critical data on
+the world’s
+farmland. It will
+allow to share
+insights, materials
+and connection
+with the food
+supply chain.
+of a greenhouse
+which aids in
+decision making. It
+monitors the status
+of the greenhouse’s
+fans, windows,
+sprayers and
+shading net as well
+as environmental
+factors like CO2,
+temperature, pH
+and solar radiation
+to analyze them
+
+Benefits
+
+Physical
+twin
+
+Technology
+readiness
+level
+
+Real-time
+monitoring
+
+System
+failure
+analysis
+
+Optimization
+/ update
+
+structure
+sustainability,
+decision support,
+more profitable
+vertical farming
+
+agricultural
+building
+
+prototype
+
+x
+
+x
+
+x
+
+data
+democratization,
+more equitable
+farming economy,
+more food at
+lower cost
+
+agricultural
+field, farm,
+landscape
+
+prototype
+
+decision support
+
+agricultural
+building
+
+concept
+
+x
+
+x
+
+x
+
+Technology
+integration
+tool
+
+x
+
+Energy
+consumption
+analysis
+
+Citation
+
+x
+
+Monteiro
+et al. (2018)
+
+IBM
+Research
+(2018)
+
+R&D
+WORLD
+(2019)
+
+(continued on next page)
+
+11
+
+C. Pylianidis et al.
+
+Computers and Electronics in Agriculture 184 (2021) 105942
+
+Table 3 (continued )
+Service category
+Use
+case
+No.
+
+22
+
+23
+
+24
+
+25
+
+A digital twin:
+
+and simulate
+different scenarios
+of decisions. It then
+visualizes the
+results to help the
+user take the
+optimal decision.
+of a parch of land.
+It makes multiple
+high resolution
+simulations of the
+cultivation
+procedure in
+parallel, taking into
+account
+information from
+many different
+sources. It does that
+continuously to
+account for several
+inputs, actions and
+stresses.
+of an indoor garden
+that calculates the
+ideal conditions for
+plants to grow. It
+uses the data
+gathered by a
+gardening robot
+such as humidity
+and nutrient
+content of the soil
+as well as
+simulations to
+determine what the
+robot has to do to
+ensure that each
+plant gets exactly
+the right quantity
+of nutrients and
+water it needs for
+ideal growth. The
+data gathered, the
+algorithms and the
+digital twin itself
+are saved in the
+cloud.
+for aquaculture
+combining human
+intelligence and
+artificial
+intelligence to help
+fishermen develop
+accurate digital
+decision-making
+process for
+production
+management.
+for livestock that
+uses a computer
+vision system
+installed on the
+dairy farm along
+with deep learning
+to monitor animal
+behavior and farm
+operations. It
+monitors the cows
+24/7, sends
+notifications to the
+farmer’s phone
+about event in the
+
+Benefits
+
+Physical
+twin
+
+Technology
+readiness
+level
+
+Real-time
+monitoring
+
+best response
+identification
+
+System
+failure
+analysis
+
+Optimization
+/ update
+
+Technology
+integration
+tool
+
+Energy
+consumption
+analysis
+
+Citation
+
+agricultural
+field, farm,
+landscape
+
+concept
+
+x
+
+x
+
+Collins
+(2019)
+
+ideal plant
+growing
+conditions
+
+agricultural
+building
+
+prototype
+
+x
+
+x
+
+Barnard
+(2019)
+
+productivity
+increase, cost
+reductions
+
+agricultural
+building
+
+prototype
+
+x
+
+x
+
+x
+
+Chiu et al.
+(2019)
+
+constant cattle
+monitoring,
+shows where
+there is room for
+improvement,
+improved milk
+production and
+animal well-being
+
+animal/
+agricultural
+building
+
+deployed
+
+x
+
+x
+
+x
+
+Mokal and
+Sharma
+(2020)
+
+(continued on next page)
+
+12
+
+C. Pylianidis et al.
+
+Computers and Electronics in Agriculture 184 (2021) 105942
+
+Table 3 (continued )
+Service category
+Use
+case
+No.
+
+26
+
+27
+
+28
+
+A digital twin:
+
+farm, and provides
+interpretations
+using analytic
+techniques to point
+which operations
+can be optimized.
+of tractors. Tractors
+are fitted with IoT
+sensors that
+monitor how they
+operate in real-time
+and proactively
+prevent
+malfunctions.
+of tomato crops.
+The digital twin
+consists of a 3D
+simulation model
+fed with real-time
+sensor data from a
+greenhouse. The
+interactions of the
+crop variety, the
+environmental
+factors and crop
+management are
+simulated in the
+virtual model.
+of an arable or
+dairy farm to
+monitor the
+existing nitrogen
+cycle. The digital
+twin consists of
+crop growth
+models, soil models
+and business
+management
+systems which are
+linked with a
+variety of data like
+company, weather
+and sensor data.
+
+Benefits
+
+Physical
+twin
+
+Technology
+readiness
+level
+
+Real-time
+monitoring
+
+prevent
+equipment
+malfunctions,
+improve asset
+uptime
+
+agricultural
+machinery
+
+deployed
+
+prediction
+refinement to
+make better
+choices for the
+real crop
+
+living plant
+or tree
+
+improved
+decisions on
+whether to
+supplement
+nitrogen or to
+prevent losses
+
+agricultural
+field, farm,
+landscape
+
+Optimization
+/ update
+
+Technology
+integration
+tool
+
+x
+
+x
+
+x
+
+concept
+
+x
+
+x
+
+concept
+
+x
+
+and manufacturing applications. In agriculture, even the non-living
+physical twins, as those of agricultural buildings, still indirectly
+interact with plants or animals. The direct or indirect interactions with
+living systems introduce more challenges for DT in agriculture.
+We identified only two overlapping use cases between our searches
+for agricultural DT, and DT in other disciplines. Use cases (uc. 83, 84)
+correspond to (uc. 6, 3). We expected a larger number of overlapping use
+cases, especially as our search of DT in other disciplines did not exclude
+agriculture-related use cases. This may be an indication that agricultural
+DT have not been adopted extensively, as they are not selected as
+representative use cases in DT reviews.
+The benefits of the applications mentioned in the agricultural use
+cases include cost reductions (uc. 6), more detailed information (uc. 3),
+catastrophe prevention (uc. 15), positive economic impacts (uc. 7), aid in
+decision making (uc. 4) and more efficient management operations (uc.
+12). Looking at the benefits of DT in other disciplines, we observe that
+they have a broader range. They also include safer human-machine
+interaction (uc. 58), building cost and energy efficiency estimation (uc.
+35), and insights into complex multidisciplinary systems (uc. 94). DT in
+agriculture have not yet reached the point to demonstrate similar
+benefits.
+Regarding the TRL, we were initially surprised to see that all levels
+are approximately equally represented. This large number of field-
+
+System
+failure
+analysis
+
+x
+
+x
+
+Energy
+consumption
+analysis
+
+Citation
+
+Ohnemus
+(2020)
+
+Wageningen
+University &
+Research
+(2020)
+
+x
+
+Wageningen
+University &
+Research
+(2020)
+
+deployed or production-level DT could indicate a high adoption level
+in agriculture. However, upon closer inspection, we noticed that 6 out of
+8 deployed DT were extracted from a single article (Verdouw and Kruize, 2017), reporting on the results of the FIWARE Accelerator Programme (FIWARE Foundation, 2020), whose purpose was to create
+applications using the FIWARE platform.3 Apart from the DT deployed
+by the FIWARE program, we observe that there has been little progress
+in advancing DT beyond the concept and prototype levels to the production level, where they can be used in real-world conditions. A reason
+for this may be that in other disciplines there are greater financial incentives, and larger research capacity to try out new technologies, or
+report their findings at earlier stages. Also, some applications on the
+conceptual level were described abstractly without any detailed technical design reporting, i.e. uc. 1, 3, 9. To our knowledge, Wageningen
+University and Research has recently introduced an investment theme
+on Digital Twins, developing twins of tomato crops and arable and dairy
+farms, but they are still on a conceptual stage (uc. 27, 28).
+Another interesting finding from Fig. 3 was that the supply chain and
+logistics and agricultural machinery twins were the only ones that did
+
+3
+A framework of open source components to develop applications for the
+Internet of Things.
+
+13
+
+C. Pylianidis et al.
+
+Computers and Electronics in Agriculture 184 (2021) 105942
+
+Table 4
+The source, article type and publication year of the use cases for the literature
+review in agriculture.
+Citation
+
+Use case
+No.
+
+Source
+
+Article
+type
+
+Year
+
+Title
+
+Smith (2018)
+
+1
+
+Web of
+Science
+
+journal
+
+2018
+
+Tagliavini
+et al.
+(2019)
+
+2
+
+Web of
+Science
+
+journal
+
+2019
+
+Getting value
+from artificial
+intelligence in
+agriculture
+Multiphysics
+modeling of
+convective
+cooling of nonspherical, multimaterial fruit to
+unveil its quality
+evolution
+throughout the
+cold chain
+ISO 11783compatible
+industrial sensor
+and control
+systems and
+related research:
+A review
+AgROS: A Robot
+Operating System
+Based Emulation
+Tool for
+Agricultural
+Robotics
+Digital Twin
+Technology for
+Aquaponics:
+Towards
+Optimizing Food
+Production with
+Dynamic Data
+Driven
+Application
+Systems
+Smart Livestock
+Farms Using
+Digital Twin:
+Feasibility Study
+Business Models
+for Industrial
+Smart Services The Example of a
+Digital Twin for a
+Product-ServiceSystem for Potato
+Harvesting
+Digital Twin for
+the Future of
+Orchard
+Production
+Systems
+Enabling
+technologies and
+tools for digital
+twin
+Planning
+Agricultural Core
+Road Networks
+Based on a Digital
+Twin of the
+Cultivated
+Landscape
+Digital twins in
+farm
+management:
+illustrations from
+the FIWARE
+accelerators
+
+Paraforos
+et al.
+(2019)
+
+Tsolakis et al.
+(2019)
+
+Tan et al.
+(1094)
+
+3
+
+4
+
+5
+
+Web of
+Science
+
+Web of
+Science
+
+Google
+Scholar
+
+journal
+
+journal
+
+journal
+
+2019
+
+2019
+
+2019
+
+Jo et al.
+(2018)
+
+6
+
+Google
+Scholar
+
+conference
+
+2018
+
+Kampker
+et al.
+(2019)
+
+7
+
+Google
+Scholar
+
+conference
+
+2019
+
+Moghadam
+et al.
+(2020)
+
+8
+
+Google
+Scholar
+
+journal
+
+2020
+
+Qi et al.
+(2019)
+
+9
+
+Google
+Scholar
+
+journal
+
+2019
+
+Machl et al.
+(2019)
+
+10
+
+Google
+Scholar
+
+journal
+
+2019
+
+Kruize (2018)
+
+[11–16]
+
+Google
+Scholar
+
+conference
+
+2017
+
+Table 4 (continued )
+Citation
+
+Use case
+No.
+
+Source
+
+Article
+type
+
+Year
+
+Gomes Alves
+et al.
+(2019)
+Delgado et al.
+(2019)
+
+17
+
+Google
+Scholar
+
+conference
+
+2019
+
+18
+
+Google
+Scholar
+
+journal
+
+2019
+
+Monteiro
+et al.
+(2018)
+
+19
+
+Google
+
+conference
+
+2018
+
+IBM Research
+(2018)
+
+20
+
+Google
+
+website
+
+2018
+
+R&D WORLD
+(2019)
+
+21
+
+Google
+
+website
+
+2019
+
+Collins (2019)
+
+22
+
+Google
+
+website
+
+2019
+
+Barnard
+(2019)
+Chiu et al.
+(2019)
+
+23
+
+Google
+
+website
+
+2019
+
+24
+
+Google
+
+website
+
+2019
+
+Mokal and
+Sharma
+(2020)
+Ohnemus
+(2020)
+
+25
+
+Google
+
+website
+
+2020
+
+26
+
+Google
+
+website
+
+2018
+
+Wageningen
+University
+& Research
+(2020)
+
+27, 28
+
+Google
+
+website
+
+2020
+
+Title
+SmartAgriFood
+and Fractals
+A digital twin for
+smart farming
+Big Data Analysis
+for sustainable
+Agriculture on a
+Geospatial Cloud
+Framework
+Towards
+Sustainable
+Digital Twins for
+Vertical Farming
+#twinning:
+Farming’s digital
+doubles will help
+feed a growing
+population using
+less resources
+Digital Twin
+Solutions for
+Smart Farming
+Agility in Digital
+Farming
+In the digital
+indoor garden
+”Digital Twin
+Solutions for
+Smart Farming”,
+the III
+Development AI
++ HI Total
+Solution,
+Awarded R&D
+100.
+Use Cases: Digital
+Twin in Livestock
+Farming
+Digital Twin
+Excellence: Two
+Shining Examples
+WUR is working
+on Digital Twins
+for tomatoes, food
+and farming
+
+not have any use cases on the conceptual level. While this could be
+circumstantial, it may also indicate that agricultural DT targeting these
+sectors are more mature than others. As DT of agricultural supply chains
+and logistics build upon relatively similar deployments in other supply
+chains and manufacturing, this could explain their relatively higher
+level of maturity. However, we did not check thoroughly to what extent
+DT of agricultural supply chains are concerned with perishables. This
+argument also pinpoints a significant challenge of DT in agriculture:
+Most agricultural operations have to do with living subjects, like animals
+and plants or perishable products, and creating DT for such systems is
+harder than for non-living human-made systems.
+Another reason why most DT are on concept and prototype level
+might be that agriculture is a slow adopter of technology, partly due to
+the growing complexity of information technology (Delgado et al.,
+2019). To successfully develop DT, the community must become
+familiar with a variety of related technologies including Internet of
+Things, machine learning and big data. Most of these technologies are
+still considered new fields of experimentation in agriculture (Basso and
+Antle, 2020), and once the community gains confidence around them
+and adopt best practices for their application, we are likely to see more
+DT emerging in prototype and deployed levels.
+Considering the service categories, most of the agricultural DT offer
+monitoring and optimization services. Other service categories reported
+14
+
+C. Pylianidis et al.
+
+Computers and Electronics in Agriculture 184 (2021) 105942
+
+Fig. 3. Classification of physical twins in agriculture. The colors indicate the maturity level of the DT.
+
+Fig. 4. Service categories of DT use cases in agriculture. The colors show the maturity level based on TRL.
+
+were related to energy consumption analysis, and a few of the DT acted
+as technology integration tools. In other disciplines, we also came across
+the virtual maintenance category which was absent in agricultural DT. A
+reason for this gap could be that implementing an advanced technology
+like DT with more complex operations can be expensive (Delgado et al.,
+2019), at least in the early experimental phase of its adoption. Applications of DT performing virtual maintenance could be useful for
+determining the optimal repair/maintenance strategy of agricultural
+machinery before laying hands on it, similar to repairing subsea
+equipment in (uc. 75).
+Regarding the variety of the applications, from Fig. 3 we observe that
+a variety of applications like livestock farming (uc. 6), cropping (uc. 4)
+
+and apiculture (uc. 16) are encompassed. Yet, we believe that there is
+more room for DT to grow in each subfield. In our view, one of the
+reasons for not having a wider range of applications is the added
+complexity of the systems that DT pursuit to digitize, especially as this
+domain is lagging in digitization. Many agricultural systems are living
+systems, comprising of complex processes, which are harder to model
+than DT of products or human-made systems. This is in agreement with
+our findings related to DT in healthcare, another domain that also has to
+do with living physical twins: Only two use cases were identified related
+to healthcare (uc. 22, 46). Challenges related to living physical twins
+include capturing underlying processes that are still not wellunderstood, and accurately monitoring certain processes, for example
+15
+
+Service category
+A digital twin:
+
+Benefits
+
+Technology
+readiness
+level
+
+Discipline
+
+Real-time
+monitoring
+
+System
+failure
+analysis
+and
+prediction
+
+Optimization
+/ update
+
+29
+
+as an installer base
+management system
+to manage machines
+
+prototype
+
+manufacturing
+
+x
+
+x
+
+30
+
+for the organization of
+the production line
+
+prototype
+
+manufacturing
+
+x
+
+31
+
+for machine
+reconditioning
+performing machine
+optimization in the
+design phase
+monitoring the
+interaction of humans
+and machines to
+prevent accidents
+for workplace
+redesign
+
+assist in data
+structuring and
+management of
+machines
+handle
+flexibility of
+production
+system
+machine
+reconditioning
+–
+
+prototype
+
+manufacturing
+
+x
+
+prototype
+
+manufacturing
+
+x
+
+human safety
+in workplace
+
+prototype
+
+manufacturing
+
+x
+
+improved
+working
+conditions,
+improved
+productivity
+building cost
+and energy
+consumption
+estimation,
+discovery of
+technical issues
+that may arise
+provide a
+traceable route
+to model
+credibility and
+acceptance
+monitor
+current state,
+recreate past
+and future
+
+prototype
+
+industry
+
+x
+
+prototype
+
+construction
+
+concept
+
+biology
+
+prototype
+
+automotive industry
+
+concept
+
+manufacturing
+
+x
+
+concept
+
+manufacturing
+
+x
+
+concept
+
+business
+
+x
+
+32
+33
+
+34
+
+16
+35
+
+of a building
+providing ways to
+make it more energy
+efficient
+
+36
+
+simulating different
+scenarios of a biology
+model to verify its
+credibility
+
+37
+
+of a vehicle providing
+historical information
+and recreating past
+states and estimating
+future states
+for the optimal
+organization of a shop
+floor
+of the production
+process performing
+simulations to find the
+optimal parameters of
+the production process
+for product service
+systems calculating
+the optimal
+
+38
+39
+
+40
+
+improved
+resource
+management
+trace process
+performance,
+find potential
+improvement
+autonomous
+interaction and
+further
+
+Technology
+integration
+tool
+
+Energy
+consumption
+analysis
+
+Citation
+
+Publication
+year
+
+Application
+Year
+
+x
+
+Cimino et al.
+(2019)
+
+2019
+
+2019
+
+x
+
+Cimino et al.
+(2019)
+
+2019
+
+2018
+
+Cimino et al.
+(2019)
+Cimino et al.
+(2019)
+
+2019
+
+2018
+
+2020
+
+2018
+
+Cimino et al.
+(2019)
+
+2019
+
+2019
+
+Cimino et al.
+(2019)
+
+2019
+
+2019
+
+Kaewunruen
+et al. (2018)
+
+2018
+
+2018
+
+Patterson
+and Whelan
+(2017)
+
+2017
+
+2017
+
+Fraga-Lamas
+and
+FernándezCaramés
+(2019)
+Zheng et al.
+(2019)
+
+2019
+
+2017
+
+2019
+
+2017
+
+Zheng et al.
+(2019)
+
+2019
+
+2017
+
+Zheng et al.
+(2019)
+
+2019
+
+2018
+
+x
+
+x
+
+x
+
+x
+
+x
+
+Virtual
+maintenance
+
+(continued on next page)
+
+Computers and Electronics in Agriculture 184 (2021) 105942
+
+Use
+case
+No.
+
+C. Pylianidis et al.
+
+Table 5
+The use cases of DT in all disciplines. Use cases are referred as “uc” and their corresponding numbers in the text. The numbering of the use cases continues from the use cases in agriculture.
+
+Service category
+Use
+case
+No.
+
+A digital twin:
+
+Benefits
+
+parameters for the
+system
+
+optimization of
+the
+components
+improve
+visibility of
+real-time
+operations,
+faster and more
+accurate
+identification
+of anomalies
+optimal
+assembly
+schedules
+–
+
+41
+
+for the monitoring of a
+shop floor and the
+identification of
+anomalies
+
+42
+
+calculating optimal
+assembly schedules
+
+43
+
+for the product design
+stage
+for 3D printing
+monoliths
+
+44
+
+45
+
+17
+46
+
+47
+
+49
+
+of a smart product
+monitoring its status
+
+50
+
+to represent an array
+of contributors and
+verify the reliability of
+their operations
+
+51
+
+Discipline
+
+Real-time
+monitoring
+
+System
+failure
+analysis
+and
+prediction
+
+deployed
+
+manufacturing
+
+x
+
+x
+
+concept
+
+manufacturing
+
+x
+
+prototype
+
+manufacturing
+
+concept
+
+biomolecular
+engineering
+
+concept
+
+shipping
+
+concept
+
+management
+
+lower power
+consumption
+
+prototype
+
+telecommunications
+
+improved
+detection
+surface
+anomalies
+monitoring
+through
+product
+lifecycle, aid in
+decision
+making for
+maintenance
+and end of
+product life
+reliability
+verification
+
+concept
+
+manufacturing
+
+x
+
+concept
+
+manufacturing
+
+x
+
+concept
+
+manufacturing
+
+x
+
+concept
+
+manufacturing
+
+insight into
+heat and mass
+transfer during
+solidification
+virtually assess
+the safety and
+performance of
+vessels
+–
+
+Optimization
+/ update
+
+Technology
+integration
+tool
+
+Energy
+consumption
+analysis
+
+Virtual
+maintenance
+
+Citation
+
+Publication
+year
+
+Application
+Year
+
+Tilbury
+(2019)
+
+2019
+
+2017
+
+x
+
+Tilbury
+(2019)
+
+2019
+
+2018
+
+x
+
+Tilbury
+(2019)
+Dewitt et al.
+(2018)
+
+2019
+
+2017
+
+2018
+
+2017
+
+Bolton et al.
+(2018)
+
+2018
+
+2017
+
+Bolton et al.
+(2018)
+
+2018
+
+2017
+
+Dong et al.
+(2019)
+
+2019
+
+2019
+
+Cohen et al.
+(2019)
+
+2019
+
+2019
+
+Tomiyama
+et al. (2019)
+
+2019
+
+2019
+
+Tomiyama
+et al. (2019)
+
+2019
+
+2019
+
+2018
+
+2017
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+(continued on next page)
+
+Computers and Electronics in Agriculture 184 (2021) 105942
+
+48
+
+of a ship that allows
+for the assessment of
+the vessel before its
+construction
+of a country that helps
+bring together
+different aspects of
+management and take
+optimal decisions
+of a mobile network
+that finds the optimal
+parameters to reduce
+energy consumption
+of a manufactured
+product detecting
+surface anomalies
+
+Technology
+readiness
+level
+
+C. Pylianidis et al.
+
+Table 5 (continued )
+
+Service category
+Use
+case
+No.
+
+52
+
+53
+
+54
+
+55
+
+18
+
+A digital twin:
+
+Benefits
+
+for the product design
+phase that helps tot
+optimize product
+parameters and
+identify potential
+flaws
+for the monitoring of a
+manufactured product
+for the assessment of
+its performance and
+identification of flaws
+to proactively
+maintain aircraft
+structure and virtually
+diagnose problems
+for the monitoring of
+the aircraft structure
+and the prediction of
+its service life
+for monitoring the
+degradation of
+machine equipment
+
+optimize
+design scheme,
+forecast and
+verify product
+functions
+
+for the organization of
+the production line
+
+57
+
+analyzing aircraft
+wing structural
+damage
+bringing many aspects
+of the manufacturing
+process under the
+same umbrella for
+optimization
+optimizing parameters
+for a magnet insertion
+process
+for geometry
+assurance of
+manufactured
+products
+to reduce material
+waste and prolong
+machine lifetime
+
+58
+
+59
+60
+
+61
+
+62
+
+monitoring the
+operational state of
+wings
+
+Discipline
+
+Real-time
+monitoring
+
+System
+failure
+analysis
+and
+prediction
+
+Optimization
+/ update
+
+Technology
+integration
+tool
+
+Energy
+consumption
+analysis
+
+Virtual
+maintenance
+
+Citation
+
+Publication
+year
+
+Application
+Year
+
+Qi and Tao
+(2018)
+
+predict
+lifetime,
+performance,
+faults
+
+concept
+
+manufacturing
+
+x
+
+x
+
+Qi and Tao
+(2018)
+
+2018
+
+2017
+
+reduce cost,
+improve
+reliability
+
+prototype
+
+aerospace
+engineering
+
+x
+
+x
+
+Qi and Tao
+(2018)
+
+2018
+
+2012
+
+facilitate the
+management of
+aircraft service
+life
+monitor
+machine
+operation and
+predict surface
+roughness
+more reliable,
+flexible,
+predictable
+production
+process
+predict fatigue
+cracks in wings
+
+deployed
+
+aerospace
+engineering
+
+x
+
+x
+
+Tao et al.
+(2019)
+
+2019
+
+2011
+
+prototype
+
+manufacturing
+
+x
+
+x
+
+Tao et al.
+(2019)
+
+2019
+
+2017
+
+concept
+
+manufacturing
+
+Tao et al.
+(2019)
+
+2019
+
+2016
+
+prototype
+
+aerospace
+engineering
+
+Tao et al.
+(2019)
+
+2019
+
+2015
+
+concept
+
+manufacturing
+
+x
+
+Tao et al.
+(2019)
+
+2019
+
+2017
+
+prototype
+
+manufacturing
+
+x
+
+Tao et al.
+(2019)
+
+2019
+
+2017
+
+–
+
+concept
+
+manufacturing
+
+x
+
+x
+
+Tao et al.
+(2019)
+
+2019
+
+2017
+
+reduce material
+waste, prolong
+machine
+lifetime
+
+concept
+
+manufacturing
+
+x
+
+x
+
+Tao et al.
+(2019)
+
+2019
+
+2017
+
+prototype
+
+aerospace
+engineering
+
+x
+
+x
+
+Tao et al.
+(2019)
+
+2019
+
+2017
+
+smooth
+interactions
+among human,
+machine,
+product
+production
+optimization
+
+x
+
+x
+
+x
+
+(continued on next page)
+
+Computers and Electronics in Agriculture 184 (2021) 105942
+
+56
+
+Technology
+readiness
+level
+
+C. Pylianidis et al.
+
+Table 5 (continued )
+
+Service category
+A digital twin:
+
+Benefits
+
+Technology
+readiness
+level
+
+Discipline
+
+Real-time
+monitoring
+
+System
+failure
+analysis
+and
+prediction
+
+63
+
+predicting the time of
+failure for aircraft tires
+
+prototype
+
+aerospace
+engineering
+
+x
+
+x
+
+64
+
+for predicting
+manufacturing
+parameters
+
+deployed
+
+additive
+manufacturing
+
+65
+
+for a driver assistance
+system
+
+concept
+
+automotive industry
+
+66
+
+a system to control
+multiple digital twins
+of wind turbines
+to control the cooling
+of a power system
+simulating different
+scenarios for the
+construction of a
+power system
+
+improved
+prediction of
+probability of
+failure of tire
+more accurate
+predictions
+than classic
+models
+reduce
+complexity,
+increase
+flexibility
+–
+
+concept
+
+renewable energy
+
+x
+
+–
+
+prototype
+
+renewable energy
+
+x
+
+x
+
+automation,
+data
+visualization,
+decision
+making
+energy saving,
+forecast faults
+
+deployed
+
+power systems
+
+x
+
+x
+
+deployed
+
+wastewater plant
+
+x
+
+operation
+efficiency
+increase by
+20%
+
+prototype
+
+renewable energy
+
+timely
+operation
+optimization
+
+deployed
+
+rail industry
+
+–
+
+deployed
+
+healthcare
+
+improve
+reliability of oil
+facility
+optimize
+operation
+efficiency
+cost
+effectiveness,
+security of
+equipment
+
+deployed
+
+oil industry
+
+concept
+
+manufacturing
+
+concept
+
+subsea cable
+
+prototype
+
+automotive industry
+
+67
+68
+
+19
+
+69
+
+70
+
+71
+
+72
+73
+74
+75
+
+76
+
+for the monitoring and
+energy efficient use of
+the pipes of a
+wastewater treatment
+plant
+optimizing the
+operations of a wind
+farm
+of a locomotive form
+its design to its end of
+life for monitoring and
+optimization of its
+parameters
+of a hospital used for
+bed planning and
+work allocation
+for maintaining oil/
+gas facilities in remote
+areas
+for the optimization of
+an aircraft assembly
+line
+producing prognostics
+for subsea equipment
+
+x
+
+x
+
+Optimization
+/ update
+
+Technology
+integration
+tool
+
+Energy
+consumption
+analysis
+
+Virtual
+maintenance
+
+Citation
+
+Publication
+year
+
+Application
+Year
+
+Tao et al.
+(2019)
+
+2019
+
+2017
+
+x
+
+Tao et al.
+(2019)
+
+2019
+
+2017
+
+x
+
+Tao et al.
+(2019)
+
+2019
+
+2017
+
+Tao et al.
+(2019)
+
+2019
+
+2018
+
+Tao et al.
+(2019)
+Tao et al.
+(2019)
+
+2019
+
+2018
+
+2019
+
+2017
+
+Tao et al.
+(2019)
+
+2019
+
+2018
+
+x
+
+Tao et al.
+(2019)
+
+2019
+
+–
+
+x
+
+Tao et al.
+(2019)
+
+2019
+
+2016
+
+x
+
+Tao et al.
+(2019)
+
+2019
+
+–
+
+Tao et al.
+(2019)
+
+2019
+
+2018
+
+Tao et al.
+(2019)
+
+2019
+
+2017
+
+Tao et al.
+(2019)
+
+2019
+
+2017
+
+2019
+
+–
+
+x
+
+x
+
+x
+x
+x
+
+x
+
+x
+
+x
+
+(continued on next page)
+
+Computers and Electronics in Agriculture 184 (2021) 105942
+
+Use
+case
+No.
+
+C. Pylianidis et al.
+
+Table 5 (continued )
+
+Service category
+Use
+case
+No.
+
+77
+
+78
+
+79
+
+A digital twin:
+
+Benefits
+
+to analyze engine
+speed, oil pressure and
+other parameters to
+prevent vehicle
+breakdowns
+to monitor equipment
+status
+
+prevent
+breakdowns,
+more efficient
+engine
+development
+enhance
+operation
+resilience and
+flexibility
+worker health,
+production
+performance
+
+of human workers to
+monitor their health
+and working
+conditions and
+provide productivity
+optimizations
+of a factory
+
+20
+
+providing insight into
+production network
+operations
+
+81
+
+to monitor a gas
+turbine, detect
+anomalies and
+perform what-if
+scenarios
+
+82
+
+for material
+fabrication
+
+83
+
+to monitor pig health
+and prevent diseases
+using ISOBUS sensors
+to provide better field
+prognostics
+
+84
+
+85
+
+86
+
+of a
+neuromusculoskeletal
+system to estimate
+optimal muscle
+activation patterns
+to easily reconfigure
+production lines
+
+–
+
+Discipline
+
+Real-time
+monitoring
+
+System
+failure
+analysis
+and
+prediction
+
+Optimization
+/ update
+
+Technology
+integration
+tool
+
+Energy
+consumption
+analysis
+
+Virtual
+maintenance
+
+Citation
+
+Publication
+year
+
+Application
+Year
+
+Lu et al.
+(2020)
+
+2020
+
+2020
+
+Tao et al.
+(2019)
+
+concept
+
+manufacturing
+
+x
+
+concept
+
+manufacturing
+
+x
+
+Lu et al.
+(2020)
+
+2020
+
+2020
+
+concept
+
+manufacturing
+
+x
+
+Lu et al.
+(2020)
+
+2020
+
+2020
+
+concept
+
+manufacturing
+
+x
+
+Lu et al.
+(2020)
+
+2020
+
+2020
+
+concept
+
+chemical
+engineering
+
+x
+
+Raman and
+Hassanaly
+(2019)
+
+2019
+
+2019
+
+concept
+
+material science
+
+Yi Wang
+et al. (2019)
+
+2019
+
+2019
+
+concept
+
+agriculture
+
+x
+
+x
+
+2019
+
+2018
+
+concept
+
+agriculture
+
+x
+
+x
+
+Paraforos
+et al. (2019)
+Paraforos
+et al. (2019)
+
+2019
+
+2018
+
+concept
+
+neurorobotics
+
+concept
+
+manufacturing
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+Pizzolato
+et al. (2019)
+
+2019
+
+2019
+
+x
+
+Mabkhot
+et al. (2018)
+
+2018
+
+2017
+
+(continued on next page)
+
+Computers and Electronics in Agriculture 184 (2021) 105942
+
+80
+
+creation of self
+organizing
+factories, with
+complete
+operational
+visibility,
+flexibility
+unprecedented
+visibility into
+operation
+performance,
+predict future
+needs in the
+network
+real-time
+monitoring, indepth analysis
+of deviation,
+scenario
+assessment
+growth of
+material
+knowledge
+reduced animal
+disease costs
+continuous
+detailed crop
+and soil
+information
+estimate
+optimal muscle
+activation
+patterns
+
+Technology
+readiness
+level
+
+C. Pylianidis et al.
+
+Table 5 (continued )
+
+Service category
+A digital twin:
+
+Benefits
+
+Technology
+readiness
+level
+
+Discipline
+
+87
+
+as a test bench for a
+benching beam
+to monitor the
+production line
+
+–
+
+prototype
+
+manufacturing
+
+x
+
+trace process
+performance,
+find potential
+improvement
+trace process
+performance,
+find potential
+improvement
+avoid sudden
+downtime
+
+prototype
+
+manufacturing
+
+x
+
+prototype
+
+manufacturing
+
+x
+
+prototype
+
+manufacturing
+
+prototype
+
+manufacturing
+
+x
+
+concept
+
+manufacturing
+
+x
+
+concept
+
+manufacturing
+
+concept
+
+management
+
+concept
+
+management
+
+prototype
+
+manufacturing
+
+88
+
+89
+
+to easily reconfigure
+production lines
+
+90
+
+of a vertical milling
+machine monitoring
+its health status
+of an aluminium
+smelter
+
+91
+
+21
+
+92
+
+for the optimization of
+the production line
+
+93
+
+for the monitoring and
+evaluation of a
+product during its
+lifetime
+
+94
+
+of a city to manage it
+based on lifestyle and
+prevent disasters
+
+95
+
+of tourism
+destinations to assess
+different parameters
+
+96
+
+serving detailed
+information about the
+whole production
+process
+
+energy
+reduction,
+insight into
+performance
+and deviations
+from target
+optimize
+production line
+functionality
+status of
+product
+through its
+lifecycle for
+consumers.
+Evaluation of
+product for
+companies
+forecast issues
+related to
+lifestyle and
+disasters
+assess positive
+and negative
+impact of
+tourism, also in
+sustainability
+reduced
+downtime,
+reduced
+maintenance
+costs, machine
+setup time
+reduction
+
+Real-time
+monitoring
+
+x
+
+System
+failure
+analysis
+and
+prediction
+
+Optimization
+/ update
+
+Technology
+integration
+tool
+
+Energy
+consumption
+analysis
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+Virtual
+maintenance
+
+Citation
+
+Publication
+year
+
+Application
+Year
+
+Mabkhot
+et al. (2018)
+Mabkhot
+et al. (2018)
+
+2018
+
+2018
+
+2018
+
+2017
+
+Mabkhot
+et al. (2018)
+
+2018
+
+2018
+
+Mabkhot
+et al. (2018)
+
+2018
+
+2017
+
+Gupta and
+Basu (2019)
+
+2019
+
+2019
+
+Ghobakhloo
+(2018)
+
+2018
+
+2018
+
+Ghobakhloo
+(2018)
+
+2018
+
+2018
+
+Kim and Kim
+(2017)
+
+2017
+
+2017
+
+Kim and Kim
+(2017)
+
+2017
+
+2017
+
+Longo et al.
+(2019)
+
+2019
+
+2019
+
+Computers and Electronics in Agriculture 184 (2021) 105942
+
+Use
+case
+No.
+
+C. Pylianidis et al.
+
+Table 5 (continued )
+
+C. Pylianidis et al.
+
+Computers and Electronics in Agriculture 184 (2021) 105942
+
+Fig. 5. The DT service categories for DT in other disciplines. The majority of the proposed DT perform monitoring, optimization and system failure analysis operations.
+
+nitrogen leaching in crop systems. In agricultural systems, it is also
+common that certain processes are not digitized because there are no
+financial incentives for doing so.
+Another aspect affecting the adoption of DT in agriculture is that the
+community has to build trust in the interplay of the DT components for
+its correctness. This trust is essential to create DT that can accurately
+represent the inner workings of a system, propose maintenance strategies and alternative ways of management. Yet, building this trust in
+agriculture is difficult, because many decisions affect living systems
+where, unlike in other disciplines, consequences can be hard to reverse.
+The lack of data culture also slows the adoption of DT in agriculture.
+DT require large amounts of data to operate, and the expected benefits
+are not eminent in small-scale deployments. In this respect, the lack of a
+data culture (Jones et al., 2017) and compartmentalization of agricultural systems understanding inhibits DT development and decreases
+potential for adoption. As a last note, integrating DT components and
+updating them in real-time can be daunting. For a community that is
+highly interdisciplinary and less information technology-oriented
+(Brown et al., 2019), this is a major turnoff.
+
+agriculture. The characteristics can be seen in Fig. 6.
+The vision behind DT is to offer personalized curation of complex
+systems. This means that DT can account for local system idiosyncrasies, that are often too complex to be accounted for in a generic
+model. DT adapt to local conditions in each individual physical twin, by
+fusing data and learning from them. DT are customized to mimic the
+individual characteristics of each system instance and deployment, and
+expose the system under different perspectives like system health,
+operation effectiveness, and profitability.
+Streamlining of operations is another characteristic of DT. They
+offer an automated pipeline of operations like data acquisition from
+sensors, performing simulations, creating reports and controlling actuators. These operations are executed continuously, without requiring the
+attention, time and expertise of the users. DT bring together operations
+that previously were offered by a range of tools, hide their complexity,
+save time and remove context switching obstacles for the users. In this
+way, DT democratize technology and make it available to a wider range
+of stakeholders.
+A key aspect of DT is information fusion, as they integrate and
+enrich information originating from several heterogeneous sources. DT
+observe physical twins from different perspectives by using multiple
+sources of data and assessing possible outcomes of actions. Information
+fusion combined with the continuous nature of operations depicts the
+complete picture of the past and current state of the system, and allows
+to estimate future states.
+Uncertainty quantification is another characteristic of DT. DT can
+take into account the cumulative effect of the involved uncertainties
+since they observe systems from different angles. This information can
+then be customized and communicated to the stakeholders according to
+their expertise.
+DT often embed permission level controls. The type of reports and
+controlling mechanisms can vary, based on the user of the application.
+This makes it possible to create different levels of transparency,
+depending on the sensitivity of the handled data and the importance of
+the operations taking place.
+Finally, DT may demonstrate human-centered intelligence to
+control mechanisms for aspects that were neglected in the past, like
+human-machine interaction for safer working environments.
+
+4.2. The added-value of digital twins
+This review identified few applications of DT in agriculture, with
+several of them being only superficially described in the corresponding
+articles. This suggests that DT benefits have not been clearly communicated to the agricultural community yet. Consequently, the community has not yet had the chance to investigate how they could utilize
+them and include them in their current practices. In this section, we
+pinpoint in the form of characteristics the benefits that DT can bring to
+
+4.3. The future of digital twins in agriculture
+The added value of DT has not yet materialized in agricultural applications. DT could be used pervasively, on different spatial and temporal scales and with varying levels of complexity, depending on their
+
+Fig. 6. The characteristics of DT that can benefit agricultural applications.
+22
+
+C. Pylianidis et al.
+
+Computers and Electronics in Agriculture 184 (2021) 105942
+
+components and the desired functionality. We expect that the future of
+DT will evolve from simpler cases, exhibiting fewer components, to
+more sophisticated ones. We propose a roadmap for the development of
+DT in agriculture, starting from simple DT applications, with fewer
+components and simpler functionality, gradually adding components
+and functionality, to demonstrate the full potential of DT.
+On a fundamental level, a DT will include monitoring, user interface
+and analytic components. These components are the first step towards
+empowering a DT to monitor and analyze agricultural systems and offer
+a continuous stream of operations. An example DT with these components could be deployed to monitor the microclimate of a greenhouse
+and provide insights for its management. In this case, the DT would
+monitor environmental conditions, like solar radiation, humidity and
+CO2 , analyze them according to user-defined thresholds and report its
+findings, similar to the use case (uc. 21).
+A slightly enhanced DT could include actuator components to control
+fans and windows in a greenhouse. The monitoring and control operations would be performed continuously, notifying different stakeholders
+with information that is relevant to them. For instance, in the case of
+consecutive stormy days, the DT would notify the farmer that it closed
+the windows because the temperature dropped, and notify the supply
+chain stakeholders that the production will be delayed because the
+plants cannot grow fast enough with the current weather. Also, the DT
+will report which indicators surpassed certain thresholds, thus taking
+specific actions using its actuators, and consequently assuring the
+stakeholders of its correct operation. Similar twins could be deployed to
+food silos (uc. 12) to keep track of their stock and autonomously organize their proactive replenishment, notifying the supply chain stakeholders and farmers respectively, and to livestock farms to keep track of
+environmental indicators that are known to affect animal welfare (uc.
+25).
+Further enhancing DT with simulation components is necessary for
+them to support decision-making based on past and future predicted
+states of the physical twin. A dairy farm DT could use simulation to
+forecast the occurrence of mastitis due to intensive milking for each
+individual cow. Utilizing this DT, a farmer could evaluate multiple
+milking scenarios and choose the one that strains the cow the least (uc.
+1). Data analysis and simulation would happen in local or guaranteed
+cloud infrastructure to ensure data privacy. More advanced, simulations
+could investigate factors that have already lead to the appearance of
+mastitis, and result in improved breeding decisions. On an agricultural
+farm, DT of fields could use simulation to approximate the behavior of
+equipment in local conditions (uc. 4). Utilizing such a DT, a farmer could
+test a harvester, before purchasing it, on her local field with different
+weather scenarios to measure fuel consumption and plant damage.
+Incorporating a learning component brings agricultural DT to the
+next level. A learning component may allow DT to assist in management
+operations for systems where the underlying mechanisms are unclear. In
+the case of a livestock farm, a DT with learning capabilities would be
+able to find patterns in real-time and in historical environmental data
+that could facilitate the onset and spread of diseases like swine fever.
+This would help stakeholders to take proactive measures to prevent not
+only the spread but also the appearance of diseases (uc. 6). Additionally,
+the DT would identify the most important variables shaping these patterns, estimate related risks, and clearly communicate the involved
+uncertainties, by presenting probability metrics for example.
+Towards Digital Earth (Goodchild et al., 2012), a large-scale DT of an
+agricultural landscape, may consist of multiple DT of individual farms,
+each with several learning components. Such a DT will be able to
+consider the inter-field dynamics regarding water flow, fertilizer
+dispersion and nutrient leaching. It would provide variable fertilizer
+rates, based on site-specific intelligence, for example what amount can
+be absorbed by each field without being dispersed to other fields, and
+how much each field should be irrigated considering groundwater
+levels, and the availability of irrigation infrastructure. This would
+happen by learning from historical data about how the amount of
+
+fertilizer and irrigation affected the crop yield and depleted the nutrients
+of each field in the past. Ultimately, the DT would constantly improve
+itself in defining the acceptable fertilizer amounts and irrigation through
+continuous learning, also learning from the past decisions of the individual farmer. Besides, capitalizing on this information would lead to
+the creation of better cropping patterns, using different constraints like
+weather, profitability and field nutrient replenishment rate.
+Further improving agricultural twins with a human-machine interface component would allow the establishment of safer working environments. A DT of a harvester with a human-machine interface
+component could trace the position of the workers and their actions to
+ensure that the machine is distant enough to avoid injuries (uc. 33). Also,
+a DT of grain bins could detect human presence inside the bin with
+cameras, and stop the procedures that cause grain movement to prevent
+entrapment. This is crucial as a large number of injuries occur every year
+with agricultural equipment due to the lack of safety measures (Jadhav
+et al., 2016).
+Overall, DT can be applied to several agricultural subfields like plant
+and animal breeding, aquaponics, vertical farming, cropping systems
+and livestock farming. Adopting DT can start with simple setups, that
+can be gradually enhanced with more components to make them more
+intelligent and autonomous.
+4.4. Considerations regarding the application of DT in agriculture
+The application of DT in agriculture also involves potential pitfalls.
+As mentioned in (Smith, 2018), controlling physical twins through their
+virtual counterparts may lead to a lack of attention to the real-world
+systems. In agriculture, such neglect could cause irreversible damage,
+as DT are applied to living physical twins, among other things.
+There are also cases where DT are not yet feasible, due to the large
+amount of resources they require to be developed, and the high
+complexity of the physical twins (West and Blackburn, 2017). This could
+be the case of some agricultural system interactions that cannot be
+accurately quantified yet. There are also concerns about the technology
+skills required to create DT (Lohtander et al., 2018). DT development
+requires specialized knowledge from several technology domains, which
+can be a serious threat in an already multidisciplinary domain like
+agriculture.
+Synchronization between the physical and virtual twins is another
+target that is difficult to achieve (Talkhestani et al., 2018). In agriculture, human-made systems like agricultural equipment could be easier
+to synchronize with the virtual system, unlike natural systems such as
+animals or land parcels.
+Also, the integration of DT components can be difficult (Kurth et al.,
+2019). In agriculture, this could be the case for combining the simulation and monitoring components for crops, as they rely on different infrastructures, software and end-users.
+Last but not least, the widespread success of DT in agricultural applications does not only depend on technology, skills, or data infrastructures and availability but the involved business aspect. As with
+any new technology that is to be introduced in a farm, DT need to
+demonstrate their added value and the return on investment.
+5. Conclusion
+Returning to our first research question, we found that there are
+already a few applications of DT in agriculture. However, they are in
+primary stages and are not designed thoroughly enough to offer the
+benefits that other disciplines enjoy. Exceptions included some deployed
+applications that were part of a European Union-funded program. We
+believe that there is still a long way to go before the agricultural community can fully seize the benefits of DT. Agricultural researchers and
+stakeholders should make an effort to stay up-to-date with technological
+advancements and seek to find links between agricultural problems, and
+problems that are solved with DT in other disciplines.
+23
+
+Computers and Electronics in Agriculture 184 (2021) 105942
+
+C. Pylianidis et al.
+
+Regarding the second research question, we proposed a roadmap of
+applications, starting from DT with simpler functionality, incrementally
+adding components to gradually demonstrate the benefits that are
+already present in other disciplines. As for the twins themselves, we
+foresee that there will be some confusion in the coming years about what
+a DT is and when a technology can be considered a DT. Research has
+been done to classify technologies based on how close they are to
+becoming DT (Kritzinger et al., 2018), but it is still difficult to identify
+when a system can be called a DT. For the needs of most agricultural
+applications, we suggest that a DT should have at least the monitoring,
+interface and analytic components.
+We identified two distinctive characteristics of DT in agriculture
+while reviewing the use cases and proposing our application roadmap.
+The first difference is that many agricultural DT involve directly or
+indirectly living systems and perishable products. While DT are ideal to
+provide insights into such complex systems and incorporate nondeterministic processes, their integration with the physical twin can
+be difficult. This is further amplified due to the idiosyncrasies of living
+physical twins. The second difference lies in the spatio-temporal
+dimension of their operation. DT in other disciplines range between
+the size of an airplane to that of a factory. Agricultural DT range from
+individual plants and animals to twins of land parcels, farms, or regions.
+As such, one may need to consider effects across these scales. On the
+temporal dimension, agricultural DT differ due to the slower response
+rates of their physical twins. Agricultural processes like the growing of
+plants tend to evolve relatively slow, so at least initially there is no need
+for high-frequency interactions between physical and digital twins.
+These two characteristics of agricultural DT need to be considered when
+developing DT inspired by DT in other disciplines.
+As a final note, given the potential for the adoption and the benefits
+of applying DT in agriculture, we strongly believe that they have the
+prospect to bring a technological breakthrough in the near future.
+
+Boschert, S., Rosen, R., 2016. Digital Twin-The Simulation Aspect. In:
+Peter, Hehenberger, Bradley, D. (Eds.), Mechatronic Futures: Challenges and
+Solutions for Mechatronic Systems and their Designers. Springer International
+Publishing, Cham, pp. 59–74. https://doi.org/10.1007/978-3-319-32156-1_5.
+Brown, P., Daigneault, A., Dawson, J., 2019. Age, values, farming objectives, past
+management decisions, and future intentions in New Zealand agriculture. J. Environ.
+Manage. 231, 110–120. https://doi.org/10.1016/j.jenvman.2018.10.018. ISSN
+10958630.
+Caputo, F., Greco, A., Fera, M., Macchiaroli, R., 2019. Digital twins to enhance the
+integration of ergonomics in the workplace design. Int. J. Ind. Ergon. 71, 20–31.
+https://doi.org/10.1016/j.ergon.2019.02.001. ISSN 18728219.
+Chiu, J.M., Yen, J., Shen, Y., 2019. Digital Twin Solutions for Smart Farming, the III
+Development AI+HI Total Solution, Awarded R&D 100. https://web.iii.org.tw/Press
+/NewsDtl.aspx?nsp_sqno=269&fm_sqno=14.
+Cimino, C., Negri, E., Fumagalli, L., 2019. Review of digital twin applications in
+manufacturing. Comput. Ind. 113 https://doi.org/10.1016/j.compind.2019.103130.
+ISSN 01663615.
+Clark, A.S., Schultz, E.F., Harris, M., 2019. What are digital twins? Technical report, IBM.
+URL https://developer.ibm.com/articles/what-are-digital-twins/.
+Cohen, Y., Faccio, M., Pilati, F., Yao, X., 2019. Design and management of digital
+manufacturing and assembly systems in the Industry 4.0 era, 12 2019. ISSN
+14333015.
+Collins, M.R., 2019. Agility in Digital Farming. URL https://www.precisionag.com/di
+gital-farming/agility-in-digital-farming/.
+Delgado, J.A., Short, N.M., Roberts, D.P., Vandenberg, B., 2019. Big Data Analysis for
+Sustainable Agriculture on a Geospatial Cloud Framework. Front. Sustain. Food Syst.
+3, 54. https://doi.org/10.3389/fsufs.2019.00054. https://www.frontiersin.org/art
+icle/10.3389/fsufs.2019.00054.
+Dewitt, S.J.A., Sinha, A., Kalyanaraman, J., Zhang, F., Realff, M.J., Lively, R.P., 2018.
+Critical Comparison of Structured Contactors for Adsorption-Based Gas Separations.
+Ann. Rev. Chem. Biomol. Eng. 9 (1), 129–152. https://doi.org/10.1146/annurevchembioeng-.
+Dong, R., She, C., Hardjawana, W., Li, Y., Vucetic, B., 2019. Deep Learning for Hybrid 5G
+Services in Mobile Edge Computing Systems: Learn from a Digital Twin. IEEE Trans.
+Wireless Commun. 18 (10), 4692–4707. https://doi.org/10.1109/
+TWC.2019.2927312. ISSN 15582248.
+Elijah, O., Rahman, T.A., Orikumhi, I., Leow, C.Y., Hindia, M.H.D.N., 2018. An Overview
+of Internet of Things (IoT) and Data Analytics in Agriculture: Benefits and
+Challenges. IEEE Internet Things J. 5 (5), 3758–3773. https://doi.org/10.1109/
+JIOT.2018.2844296. ISSN 2327-4662.
+European Commission, 2014. Technology readiness levels (TRL); Extract from Part 19 Commission Decision C(2014)4995. Technical report. European Commission. URL
+https://ec.europa.eu/research/participants/data/ref/h2020/wp/2014_2015/
+annexes/h2020-wp1415-annex-g-trl_en.pdf.
+FIWARE Foundation, 2020. FIWARE Accelarator Programme. https://www.fiware.org/c
+ommunity/fiware-accelerator-programme/.
+Fraga-Lamas, P., Fernández-Caramés, T.M., 2019. A Review on Blockchain Technologies
+for an Advanced and Cyber-Resilient Automotive Industry. IEEE Access 7,
+17578–17598. https://doi.org/10.1109/ACCESS.2019.2895302. ISSN 21693536.
+Ghobakhloo, M., 2018. The future of manufacturing industry: a strategic roadmap
+toward Industry 4.0. J. Manuf. Technol. Manage. 29(6), 910–936. doi: 10.1108/
+JMTM-02-2018-0057. ISSN 1741038X.
+Gomes Alves, R., Souza, G., Filev Maia, R., Lan Ho Tran, A., Kamienski, C., Soininen, J.P., Thomaz Aquino-Jr, P., Lima, F., 2019. A digital twin for smart farming. In: IEEE
+Global Humanitarian Technology Conference, Seattle.
+Goodchild, M.F., Guo, H., Annoni, A., Bian, L., de Bie, K., Campbell, F., Craglia, M.,
+Ehlers, M., van Genderen, J., Jackson, D., Lewis, A.J., Pesaresi, M., RemeteyFülöpp, G., Simpson, R., Skidmore, A., Wang, C., Woodgate, P., 2012. Nextgeneration Digital Earth. Proc. Natil. Acad. Sci. USA 109 (28), 11088–11094.
+https://doi.org/10.1073/pnas.1202383109. http://www.ncbi.nlm.nih.gov/pubmed
+/22723346. http://www.pubmedcentral.nih.gov/articlerender.fcgi?artid=P
+MC3396470. ISSN 1091-6490.
+Google Scholar. https://scholar.google.com/.
+Google. https://www.google.com/.
+Grieves, M., 2014. Digital Twin: Manufacturing Excellence through Virtual Factory
+Replication. Technical report. Florida Institute of Technology.
+Grieves, M., Vickers, J., 2017. Digital Twin: Mitigating Unpredictable, Undesirable
+Emergent Behavior in Complex Systems. In: Franz-Josef, Kahlen, Flumerfelt, S.,
+Anabela, Alves (Eds.), Transdisciplinary Perspectives on Complex Systems: New
+Findings and Approaches. Springer International Publishing, Cham, pp. 85–113.
+https://doi.org/10.1007/978-3-319-38756-7_4.
+Gupta, A., Basu, B., 2019. Sustainable Primary Aluminium Production: Technology
+Status and Future Opportunities. Trans. Indian Inst. Met. 72 (8), 2135–2150. https://
+doi.org/10.1007/s12666-019-01699-9. ISSN 09751645.
+Haag, S., Anderl, R., 2018. Digital twin – Proof of concept. Manuf. Lett. 15 (February),
+64–66. https://doi.org/10.1016/j.mfglet.2018.02.006 https://linkinghub.elsevier.
+com/retrieve/pii/S2213846318300208. ISSN 22138463.
+IBM Research, 2018. #twinning: Farming’s digital doubles will help feed a growing
+population using less resources. https://www.research.ibm.com/5-in-5/seed/.
+Jadhav, R., Achutan, C., Haynatzki, G., Rajaram, S., Rautiainen, R., 2016. Review and
+Meta-analysis of Emerging Risk Factors for Agricultural Injury. J. Agromed. 21 (3),
+284–297. https://doi.org/10.1080/1059924X.2016.1179611.
+Janssen, S.J., Porter, C.H., Moore, A.D., Athanasiadis, I.N., Foster, I., Jones, J.W.,
+Antle, J.M., 2017. Towards a new generation of agricultural system data, models and
+knowledge products: Information and communication technology. Agric. Syst. 155,
+
+CRediT authorship contribution statement
+Christos Pylianidis: Conceptualization, Methodology, Validation,
+Investigation, Data curation, Visualization, Writing - original draft,
+Writing - review & editing. Sjoukje Osinga: Conceptualization, Methodology, Validation, Writing - review & editing, Supervision. Ioannis N.
+Athanasiadis: Conceptualization, Methodology, Validation, Writing review & editing, Supervision, Project administration, Funding
+acquisition.
+Declaration of Competing Interest
+The authors declare that they have no known competing financial
+interests or personal relationships that could have appeared to influence
+the work reported in this paper.
+Acknowledgements
+This work has been partially supported by the Wageningen University and Research Investment Programme “Digital Twins”, and the European Union Horizon 2020 Research and Innovation programme
+(Grant #810775, Dragon).
+References
+Barnard, A., 2019. In the digital indoor garden. URL https://new.siemens.com/global/e
+n/company/stories/research-technologies/digitaltwin/digital-indoor-garden.html.
+Basso, B., Antle, J., 2020. Digital agriculture to design sustainable agricultural systems.
+Nat. Sustain. 3 (4), 254–256. https://doi.org/10.1038/s41893-020-0510-0. ISSN
+2398-9629.
+Bolton, R.N., McColl-Kennedy, J.R., Cheung, L., Gallan, A., Orsingher, C., Witell, L.,
+Zaki, M., 2018. Customer experience challenges: bringing together digital, physical
+and social realms. J. Serv. Manage. 29 (5), 776–808. https://doi.org/10.1108/
+JOSM-04-2018-0113. ISSN 17575818.
+
+24
+
+C. Pylianidis et al.
+
+Computers and Electronics in Agriculture 184 (2021) 105942
+
+200–212. https://doi.org/10.1016/j.agsy.2016.09.017 https://linkinghub.elsevier.
+com/retrieve/pii/S0308521X16305637. ISSN 0308521X.
+Jo, S.-K., Park, D.-H., Park, H., Kim, S.-H., 2018. Smart Livestock Farms Using Digital
+Twin: Feasibility Study. In: 2018 International Conference on Information and
+Communication Technology Convergence (ICTC). IEEE, pp. 1461–1463. https://doi.
+org/10.1109/ICTC.2018.8539516. URL https://ieeexplore.ieee.org/document
+/8539516/.
+Jo, S.-K., Park, D.-H., Park, H., Kim, S.-H., 2018. Smart Livestock Farms Using Digital
+Twin: Feasibility Study. In: International Conference on ICT Convergence: ICT
+Convergence Powered by Smart Intelligence, Jeju Island, 2018. ISBN
+9781538650417.
+Jones, J.W., Antle, J.M., Basso, B., Boote, K.J., Conant, R.T., Foster, I., Godfray, H.C.J.,
+Herrero, M., Howitt, R.E., Janssen, S., Keating, B.A., Munoz-Carpena, R., Porter, C.
+H., Rosenzweig, C., Wheeler, T.R., 2017. Toward a new generation of agricultural
+system data, models, and knowledge products: State of agricultural systems science.
+Agric. Syst. 155, 269–288. https://doi.org/10.1016/j.agsy.2016.09.021. ISSN
+0308521X.
+Kaewunruen, S., Rungskunroch, P., Welsh, J., 2018. A Digital-Twin Evaluation of Net
+Zero Energy Building for Existing Buildings. Sustainability 11 (1), 159. https://doi.
+org/10.3390/su11010159 http://www.mdpi.com/2071-1050/11/1/159. ISSN
+2071-1050.
+Kampker, A., Stich, V., Jussen, P., Moser, B., Kuntz, J., 2019. Business models for
+industrial smart services - the example of a digital twin for a product-service-system
+for potato harvesting. In: Procedia CIRP, vol. 83. Elsevier B.V., pp. 534–540. doi:
+10.1016/j.procir.2019.04.114.
+Kim, D., Kim, S., 2017. The role of mobile technology in tourism: Patents, articles, news,
+and mobile tour app reviews. Sustainability (Switzerland) 9(11), doi:10.3390/
+su9112082. ISSN 20711050.
+Kritzinger, W., Karner, M., Traar, G., Henjes, J., Sihn, W., 2018. Digital Twin in
+manufacturing: A categorical literature review and classification. IFACPapersOnLine 51 (11), 1016–1022. https://doi.org/10.1016/j.ifacol.2018.08.474
+https://linkinghub.elsevier.com/retrieve/pii/S2405896318316021. ISSN
+24058963.
+Verdouw, Cor, Kruize, J.W., 2017. Digital twins in farm management: illustrations from
+the FIWARE accelerators SmartAgriFood and Fractals. In: 7th Asian-Australasian
+Conference on Precision Agriculture. doi: 10.5281/zenodo.893662. https://www.
+researchgate.net/publication/322886729.
+Kurth, R., Tehel, R., Päßler, T., Putz, M., Wehmeyer, K., Kraft, C., Schwarze, H., 2019.
+Forming 4.0: Smart machine components applied as a hybrid plain bearing and a
+tool clamping system. Procedia Manuf. 27, 65–71. doi: 10.1016/j.
+promfg.2018.12.045. ISSN 23519789.
+Lohtander, M., Garcia, E., Lanz, M., Volotinen, J., Ratava, J., Kaakkunen, J., 2018. Micro
+Manufacturing Unit - Creating Digital Twin Objects with Common Engineering
+Software. In: Procedia Manufacturing, vol. 17. Elsevier B.V., pp. 468–475. doi:
+10.1016/j.promfg.2018.10.071.
+Longo, F., Nicoletti, L., Padovano, A., 2019. Ubiquitous knowledge empowers the Smart
+Factory: The impacts of a Service-oriented Digital Twin on enterprises’ performance.
+Ann. Rev. Control 47, 221–236. https://doi.org/10.1016/j.arcontrol.2019.01.001.
+ISSN 13675788.
+Lu, Y., Liu, C., Wang, K.I., Huang, H., Xu, X., 2020. Digital Twin-driven smart
+manufacturing: Connotation, reference model, applications and research issues. ISSN
+07365845.
+Mabkhot, M.M., Al-Ahmari, A.M., Salah, B., Alkhalefah, H., 2018. Requirements of the
+smart factory system: A survey and perspective. ISSN 20751702.
+Machl, T., Donaubauer, A., Kolbe, T.H., 2019. Planning Agricultural Core Road Networks
+Based on a Digital Twin of the Cultivated Landscape. In: Full Paper Journal of Digital
+Landscape Architecture, Dessau-Roßlau, pp. 316–327. doi: 10.14627/537663034.
+ISBN 978-3-87907-663-5.
+Moghadam, P., Lowe, T., Edwards, E.J., 2020. Digital Twin for the Future of Orchard
+Production Systems. Proceedings, 36(1), 92. doi: 10.3390/proceedings2019036092.
+https://www.mdpi.com/2504-3900/36/1/92.
+Mokal, B., Sharma, A., 2020. Use Cases: Digital Twin in Livestock Farming. URL https:
+//www.aranca.com/knowledge-library/articles/ip-research/use-cases-digitaltwin-in-livestock-farming.
+Monteiro, J., Barata, J., Veloso, M., Veloso, L., Nunes, J., 2018. Towards Sustainable
+Digital Twins for Vertical Farming. In: Thirteenth International Conference on
+Digital Information Mangement (ICDIM 2018), Berlin, pp. 234–239. ISBN
+9781538652442.
+Mukherjee, T., DebRoy, T., 2019. A digital twin for rapid qualification of 3D printed
+metallic components. Appl. Mater. Today 14, 59–65. https://doi.org/10.1016/j.
+apmt.2018.11.003. ISSN 23529407.
+Negri, E., Fumagalli, L., Macchi, M., 2017. A Review of the Roles of Digital Twin in CPSbased Production Systems. Procedia Manuf. 11 (June), 939–948. https://doi.org/
+10.1016/j.promfg.2017.07.198. https://linkinghub.elsevier.com/retrieve/pii
+/S2351978917304067. ISSN 23519789.
+Ohnemus, T., 2020. Digital Twin Excellence: Two Shining Examples. URL https://www.
+digitalistmag.com/iot/2018/06/14/digital-twin-excellence-2-shining-examples-061
+75901.
+Paraforos, D.S., Sharipov, G.M., Griepentrog, H.W., 2019. ISO 11783-compatible
+industrial sensor and control systems and related research: A review. Comput.
+Electron. Agric. 163 (June), 104863. https://doi.org/10.1016/j.
+
+compag.2019.104863. https://linkinghub.elsevier.com/retrieve/pii/S0168169919
+304636. ISSN 01681699.
+Paraforos, D.S., Sharipov, G.M., Griepentrog, H.W., 2019. ISO 11783-compatible
+industrial sensor and control systems and related research: A review. ISSN
+01681699.
+Patricio, D.I., Rieder, R., 2018. Computer vision and artificial intelligence in precision
+agriculture for grain crops: A systematic review. Comput. Electron. Agric. 153,
+69–81. https://doi.org/10.1016/j.compag.2018.08.001. ISSN 0168-1699.
+Patterson, E.A., Whelan, M.P., 2017. A framework to establish credibility of
+computational models in biology. ISSN 00796107.
+Pizzolato, C., Saxby, D.J., Palipana, D., Diamond, L.E., Barrett, R.S., Teng, Y.D., Lloyd, D.
+G., 2019. Neuromusculoskeletal modeling-based prostheses for recovery after spinal
+cord injury. Front. Neurorobot. 13. doi: 10.3389/fnbot.2019.00097. ISSN 16625218.
+Qi, Q., Tao, F., 2018. Digital Twin and Big Data Towards Smart Manufacturing and
+Industry 4.0: 360 Degree Comparison. IEEE Access 6, 3585–3593. doi: 10.1109/
+ACCESS.2018.2793265. ISSN 21693536.
+Qi, Q., Tao, F., Zuo, Y., Zhao, D., 2018. Digital Twin Service towards Smart
+Manufacturing. In: Procedia CIRP, vol. 72. Elsevier B.V., pp. 237–242. doi: 10.1016/
+j.procir.2018.03.103.
+Qi, Q., Tao, F., Hu, T., Anwer, N., Liu, A., Wei, Y., Wang, L., Nee, A.Y., 2019. Enabling
+technologies and tools for digital twin. J. Manuf. Syst. https://doi.org/10.1016/j.
+jmsy.2019.10.001. ISSN 02786125.
+R&D WORLD, 2019. Digital Twin Solutions for Smart Farming. URL https://www.rdworl
+donline.com/rd100/digital-twin-solutions-for-smart-farming/.
+Raman, V., Hassanaly, M., 2019. Emerging trends in numerical simulations of
+combustion systems. Proc. Combust. Inst. 37 (2), 2073–2089. https://doi.org/
+10.1016/j.proci.2018.07.121. ISSN 15407489.
+Sivalingam, K., Sepulveda, M., Spring, M., Davies, P., 2018. A Review and Methodology
+Development for Remaining Useful Life Prediction of Offshore Fixed and Floating
+Wind turbine Power Converter with Digital Twin Technology Perspective. In: 2018
+2nd International Conference on Green Energy and Applications (ICGEA). IEEE,
+pp. 197–204. https://doi.org/10.1109/ICGEA.2018.8356292. URL https://ieeexplor
+e.ieee.org/document/8356292/. ISBN 978-1-5386-5234-3.
+Smith, M.J., 2018. Getting value from artificial intelligence in agriculture. Anim. Prod.
+Sci. https://doi.org/10.1071/AN18522. http://www.publish.csiro.au/?pap
+er=AN18522. ISSN 1836-0939.
+Tagliavini, G., Defraeye, T., Carmeliet, J., 2019. Multiphysics modeling of convective
+cooling of non-spherical, multi-material fruit to unveil its quality evolution
+throughout the cold chain. Food Bioprod. Process. 117, 310–320. https://doi.org/
+10.1016/j.fbp.2019.07.013. ISSN 09603085.
+Talkhestani, B.A., Jazdi, N., Schlögl, W., Weyrich, M., 2018. A concept in
+synchronization of virtual production system with real factory based on anchor-point
+method. In: Procedia CIRP, vol. 67. Elsevier B.V., pp. 13–17. doi: 10.1016/j.
+procir.2017.12.168.
+Tan, G., Lehmann, A., Teo, Y.M., Cai, W. (Eds.), 2019. Methods and Applications for
+Modeling and Simulation of Complex Systems. Communications in Computer and
+Information Science, vol. 1094. Springer Singapore, Singapore. doi: 10.1007/978981-15-1078-6. http://link.springer.com/10.1007/978-981-15-1078-6. ISBN 978981-15-1077-9.
+Tao, F., Cheng, J., Qi, Q., Zhang, M., Zhang, H., Sui, F., 2018. Digital twin-driven product
+design, manufacturing and service with big data. Int. J. Adv. Manuf. Technol. 94
+(9–12), 3563–3576. https://doi.org/10.1007/s00170-017-0233-1. http://link.
+springer.com/10.1007/s00170-017-0233-1. ISSN 0268-3768.
+Tao, F., Zhang, H., Liu, A., Nee, A.Y., 2019. Digital Twin in Industry: State-of-the-Art.
+IEEE Trans. Industr. Inf. 15 (4), 2405–2415. https://doi.org/10.1109/
+TII.2018.2873186. ISSN 15513203.
+Tilbury, D.M., 2019. Annual Review of Control, Robotics, and Autonomous Systems
+Cyber-Physical Manufacturing Systems. Annu. Rev. Control Robot. Auton. Syst 2,
+427–443. https://doi.org/10.1146/annurev-control-053018-.
+Tomiyama, T., Lutters, E., Stark, R., Abramovici, M., 2019. Development capabilities for
+smart products. CIRP Ann. 68 (2), 727–750. https://doi.org/10.1016/j.
+cirp.2019.05.010. ISSN 17260604.
+Tsolakis, N., Bechtsis, D., Bochtis, D., 2019. Agros: A robot operating system based
+emulation tool for agricultural robotics. Agronomy 9 (7). https://doi.org/10.3390/
+agronomy9070403. ISSN 20734395.
+Wageningen University & Research, 2020. WUR is working on Digital Twins for
+tomatoes, food and farming. URL https://www.wur.nl/en/newsarticle/WUR-is-wo
+rking-on-Digital-Twins-for-tomatoes-food-and-farming.htm.
+Web of Science. https://clarivate.com/webofsciencegroup/solutions/web-of-science/.
+West, T.D., Blackburn, M., 2017. Is Digital Thread/Digital Twin Affordable? A Systemic
+Assessment of the Cost of DoD’s Latest Manhattan Project. In: Procedia Computer
+Science, vol. 114. Elsevier B.V., pp. 47–56. doi: 10.1016/j.procs.2017.09.003.
+Wolfert, S., Ge, L., Verdouw, C., Bogaardt, M.-J., 2017. Big Data in Smart Farming - A
+review. Agricu. Syst. 153, 69–80. https://doi.org/10.1016/j.agsy.2017.01.023. ISSN
+0308-521X.
+Yi Wang, W., Li, J., Liu, W., Liu, Z.K., 2019. Integrated computational materials
+engineering for advanced materials: A brief review. Comput. Mater. Sci. 158, 42–48.
+doi: 10.1016/j.commatsci.2018.11.001. ISSN 09270256.
+Zheng, P., Wang, Z., Chen, C.H., Pheng KhooL., 2019. A survey of smart product-service
+systems: Key aspects, challenges and future perspectives. ISSN 14740346.
+
+25
+
+

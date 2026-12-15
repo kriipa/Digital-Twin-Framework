@@ -1,0 +1,18 @@
+{
+  "params": {
+    "cover_transmittance": 0.6948460397744086,
+    "cover_area": 51.72964575964051,
+    "leakage_ach": 4.619392747180898,
+    "wall_u": 1.9315609255560617,
+    "far_ground_offset": 2.9999999678174656,
+    "deep_to_far_conductance": 49.13540275587671,
+    "vent_area": 0.6266637060612427
+  },
+  "behaviour": {
+    "air_excess": 8.450272964279824,
+    "deep_soil_min": 8.932672817126056,
+    "jan_night_min": 0.19275075112098897,
+    "summer_hot_day_max": 28.811804065085287
+  },
+  "loss": 12.996386624687055
+}

@@ -1,0 +1,756 @@
+AI & SOCIETY
+https://doi.org/10.1007/s00146-021-01377-9
+
+    ORIGINAL PAPER
+
+
+
+The social and ethical impacts of artificial intelligence in agriculture:
+mapping the agricultural AI literature
+Mark Ryan1
+
+Received: 6 August 2021 / Accepted: 8 December 2021
+© The Author(s) 2022
+
+
+Abstract
+This paper will examine the social and ethical impacts of using artificial intelligence (AI) in the agricultural sector. It will
+identify what are some of the most prevalent challenges and impacts identified in the literature, how this correlates with
+those discussed in the domain of AI ethics, and are being implemented into AI ethics guidelines. This will be achieved by
+examining published articles and conference proceedings that focus on societal or ethical impacts of AI in the agri-food
+sector, through a thematic analysis of the literature. The thematic analysis will be divided based on the classifications out-
+lined through 11 overarching principles, from an established lexicon (transparency, justice and fairness, non-maleficence,
+responsibility, privacy, beneficence, freedom and autonomy, trust, dignity, sustainability, and solidarity). While research on
+AI agriculture is still relatively new, this paper aims to map the debate and illustrate what the literature says in the context
+of social and ethical impacts. It aim is to analyse these impacts, based on these 11 principles. This research will contrast
+which impacts are not being discussed in agricultural AI and which issues are not being discussed in AI ethics guidelines,
+but which are discussed in relation to agricultural AI. The aim of this is to identify gaps within the agricultural literature,
+and gaps in AI ethics guidelines, that may need to be addressed.
+
+Keywords AI ethics · Artificial intelligence · Digital farming · Agricultural robots
+
+
+1 Introduction                                                       While there are many social and ethical issues that
+                                                                  will be relevant for all applications of AI, there are also
+Artificial intelligence (AI) is a term that is frequently being   many unique and varied impacts and concerns for different
+used, often with a degree of confusion about what it means.       domains, types of AI being used, and applications of AI.
+In popular culture, we are met with visions of Skynet, ter-       For example, the use of AI to detect cancerous tumours will
+minator-style scenarios of when AI goes wrong, or utopian         have many health-related impacts, responsibility-allocation
+futures where AI takes away all of the dirty, dangerous, and      issues, and decision-making concerns, and will be somewhat
+dull jobs that we are faced with. These are the most extreme      different from the impacts faced in areas, such as logistics
+versions of the tale, with many film-makers, authors, and         or marketing, for example. Therefore, the work being con-
+scientists, providing insights of the in-between, and more        ducted in AI ethics is significant, but it is also important to
+likely, nuanced versions of AI—those that provide benefits        evaluate the nuances and challenges that are unique to dif-
+but also raise a number of concerns, challenges, and issues       ferent domains and sectors.
+that we must address head-on. Questions about the future of          This paper will examine one of those domains, namely
+AI are certainly not limited. In fact, an entire field (AI eth-   agriculture, to identify what are some of the most prevalent
+ics) has emerged to tackle these issues.                          challenges and impacts identified in the literature, how this
+                                                                  correlates with those discussed in the domain of AI eth-
+                                                                  ics, and are being implemented into AI ethics guidelines.
+                                                                  Agricultural AI refers to both AI software, which often
+* Mark Ryan
+  mark.ryan@wur.nl                                                provides information, recommendations, and data; and
+                                                                  also, AI robots. The former type of AI involves retrieving
+1
+     Wageningen University & Research, Wageningen Economic        an abundance of data from the farm, local climate, data
+     Research, Droevendaalsesteeg 4, 6708 PB Wageningen,
+     The Netherlands
+
+
+                                                                                                                        1  3
+                                                                                                                 Vol.:(0123456789)
+                                                                                                                                       AI & SOCIETY
+
+
+from machinery, and so forth, and integration AI methods                            AI first emerged in the 1950s through a group of com-
+(machine learning, deep learning, and reinforcement learn-                       puter scientists working in the field, developing very primi-
+ing) to forecast and prescribe recommendations for the                           tive (compared to modern standards) neural networks. Their
+farmer about when to seed, harvest, and sell their crops; the                    early work in the field spawned what is nowadays called
+health and behaviour patterns of their livestock; and image                      AI. The term was first coined at a conference at Dartmouth
+recognition to detect plant disease (to list only a few exam-                    College in 1956, by John McCarthy (MIT). AI is typically
+ples). Whereas, AI robots work (relatively) autonomously                         understood to be a system, or systems, that can display intel-
+on the farm to harvest fruit and vegetables (such as peppers                     ligent behaviour through the analysis of their environment
+in the SWEEPER project), garden, scrape manure (LELY                             and take actions, with relative autonomy, to achieve specific
+Robot), weeding robots (the Weed Wacker robot), drones to                        goals (European Commission 2018). AI can perform many
+spray weeds and pesticides (ecorobotix), and robots that hoe                     complex tasks that were previously done by humans, ‘such
+and harvest (NAIO technologies’ robots), and to measure                          as image recognition (vision), speech recognition (hearing),
+crop health (agribotix) (examples taken from (Ryan et al.                        and natural language generation (speaking). AI is artificial
+2021).1                                                                          mimicry of tasks and functions that would otherwise require
+   This paper will examine published articles and confer-                        human intelligence’ (Ryan 2020).
+ence proceedings that focus on societal or ethical impacts                          AI can typically take on the form of software/program-
+of AI in the agri-food sector, through a thematic analysis of                    ming or embodied in physical structures (such as humanoid
+the literature. The thematic analysis will be divided based                      robots, drones, self-driving vehicles, or medical devices).
+on the classifications outlined in Jobin et al. (2019). They                     However, not all robots have AI. There are many non-AI
+provide 11 overarching principles, which they found in their                     robots that may be hand-controlled by a human or have a
+analysis of 84 AI ethics guidelines. While research on AI                        very limited range of autonomous skills. These are often
+agriculture is still relatively new, this paper aims to map the                  referred to as industrial robots within the robotics commu-
+debate and illustrate what the literature says in the context of                 nity, as opposed to advanced robots, which use AI. The use
+social and ethical impacts. It aims to analyse these impacts,                    of AI robots within popular culture often gives the impres-
+based on the principles outlined in Jobin et al. (2019). This                    sion that AI has reached a level where it can feel, understand,
+research will contrast which impacts are not being discussed                     and rationalise in the same way as human beings can, or
+in agricultural AI and which issues are not being discussed                      at least, that this is something that will happen soon. This
+in AI ethics guidelines, but which are discussed in relation                     is one reason that the analysis of robot rights, superintel-
+to agricultural AI. The aim of this is to identify gaps within                   ligence, and AI singularity, have become so popularised
+the agricultural literature, and gaps in AI ethics guidelines,                   within the literature. However, many of these topics are still
+that may need to be addressed.                                                   very speculative and some claim that they veer away from
+                                                                                 more pressing, urgent, matters related to AI (Birhane and
+                                                                                 van Dijk 2020). For example, human rights infringements
+2 Artificial intelligence, ethics,                                              caused by AI use, harmful biases based on discriminatory
+   and agriculture                                                               data, analysis, and interpretation; predictive policing algo-
+                                                                                 rithms to over-police historically disadvantaged areas; and
+Artificial intelligence (AI) is often a contested term in the                    the use of AI in warfare, which further dehumanises combat-
+literature, but it is typically associated with the many tech-                   ants and bystanders.
+niques employed within it (e.g., deep learning, reinforcement                       General AI refers to AI that has the ability to perform
+learning, or machine-learning). Many things get bundled                          a wide range of tasks that would have normally been done
+into the category of AI as it is has become a very profitable                    by human beings. While narrow AI focuses on specific and
+industry. A recent study showed that over 40% of “AI start-                      limited tasks, general AI has the capacity to perform a wide
+ups” are not in fact even using AI (Vincent 2019). Compa-                        diversity of these tasks and has human-level (or beyond)
+nies want to jump on the bandwagon and there is a lot of                         intelligence. General AI does not (yet) exist, so it is still very
+conflation of AI with other technologies that are not neces-                     speculative, and will not be discussed in this paper (Rus-
+sarily AI. Therefore, outlining, defining, and distinguishing                    sell 2021). The main focus is to identify ethical and social
+AI, is an important first step for analysing its impact in the                   issues pertaining to narrow AI found in the agricultural sec-
+agricultural sector.                                                             tor. However, first, it is important to give a bit of background
+                                                                                 about the types of social and ethical impacts being discussed
+1
+                                                                                 in the AI literature and how these may relate to the agricul-
+  Some of these projects can be found at the following links: http://​
+                                                                                 tural sector.
+www.​sweep​er-​robot.​eu/;        http://​trimb​ot2020.​webho​sting.​rug.​nl/;
+https://​www.​lely.​com/​solut​ions/​housi​ng-​and-​caring/​disco​very-​colle​
+ctor/.
+
+
+13
+AI & SOCIETY
+
+
+2.1 Artificial intelligence applications in agriculture                    farmers to determine the health, or illness, of a particular
+                                                                            plant or crop and to provide recommendations about what
+As discussed in the previous section, sometimes it may be                   they should do (Ryan 2019). Some AI maps the life-stages
+easier to split AI into two types of applications: AI software              and growth of plants, how this will change throughout its
+and AI robots. AI software is required for the functioning                  cycle, and what actions should be taken by the farmer (Ryan
+of AI robots, but AI robots are not (necessarily) required for              2019). AI is replacing many of the tasks typically designated
+the functioning of AI software. The purpose of this division                to the agronomists and is also allowing farmers to streamline
+is to clearly demonstrate the two most significant types of                 their documentation and administrative burdens. Companies,
+AI applications within the agricultural sector.2                            such as BASF, Monsanto, Bayer, Pioneer, and John Deere,
+    The use of (non-AI) robots in agriculture has been                      are using the data retrieved from farms to provide tailored
+around for quite some time, with robot milking being used                   insights and recommendations to farmers, with the assis-
+for almost two decades now. However, the use of agricul-                    tance of AI technologies. However, this is not new and is
+tural AI robots is still relatively new. Agricultural robots are            typically referred to as ‘precision agriculture’, which is ‘a
+being used in a wide variety of ways: crop scouting, pest and               management strategy that gathers, processes and analyzes
+weed control, harvesting, spraying, pruning, milking, phe-                  temporal, spatial and individual data and combines it with
+notyping, and sorting (Shamshiri et al. 2018). These types                  other information to support management decisions accord-
+of robots must be able to adapt to their environment and                    ing to estimated variability for improved resource use effi-
+navigate their way through farmland. Most AI robots are still               ciency, productivity, quality, profitability and sustainability
+in the early stages of development, with many taking shape                  of agricultural production’ (taken from the Precision Agri-
+in testing facilities, research projects, and research centres.             culture journal: https://​www.​sprin​ger.​com/​journ​al/​11119).
+There are very few that have reached a commercial scale,                    However, what is new about agricultural AI are the tools
+and most cannot compete with the speed of their human                       and types of innovation being used to achieve these goals.
+counterparts to fulfil their activities (e.g., weeding and har-             Overall, AI is providing insights into what a farmer should
+vesting robots) (Shamshiri et al. 2018).                                    do, when, how, and to what extent, on their farm. Thus, it is
+    AI is also being deployed in other types of robots, such                important to bear in mind these different applications of AI
+as drones and self-driving tractors. Drones are being used to               in agriculture for the purpose of this paper.
+spray fields with water, pesticides, herbicides, and so forth.
+They are also being used to take aerial photographs and
+images of the farm and its surrounds. Drones are providing                  3 Methodology
+insights and mapping of the farm, which would not have
+been otherwise possible. Whereas self-driving tractors hold                 The purpose of this paper is to evaluate current ethical and
+great potential for farmers to be able to do other activities.              social challenges of AI in the agricultural sector. Ethical and
+However, self-driving tractors are still in very early stages               social discussions stem back over 2000 years, with a long
+of development and have not been deployed in a commercial                   heritage of analysing what it means to live a good life, how
+setting, yet. Similarly, to other self-driving vehicles, there              to live a good life, and why we should even care about it to
+are a lot of safety and security factors that must be consid-               begin with. In its broadest interpretation, it means distin-
+ered before they can be integrated.                                         guishing between right and wrong, and determining ways
+    In addition, AI is also being used in apps, recommenda-                 one should behave in particular circumstances and contexts.
+tion systems, and software. Image recognition is allowing                   It has materialised in many different frameworks, such as
+                                                                            identifying what a virtuous person would do in a particular
+                                                                            situation (virtue ethics), following distinctive ethical rules
+                                                                            of what is right and wrong (deontology), or acting based on
+2
+   Of course, AI software benefits from the use of hardware on the          what will result in the best outcome for the most amount of
+farm, through the uses of sensors and monitors, which retrieve data to
+train AI; however, typically, these sensors are devoid of AI. While AI      people (utilitarianism).
+robots may be integrated with, and use, sensors; they are much more            This paper will not adopt any single ethical framework to
+integrated within the overall functioning of the robot, as opposed to       guide this research, instead focusing on what are the most
+the much more distant and detached sensors used for improving               prevalent and significant issues, values, and morals, being
+AI software. Of course, this distinction is somewhat arbitrary, and
+one could also make the claim that non-AI sensors that are used to          discussed in the AI agricultural literature. It will examine
+improve AI software should be considered part of the AI system as a         the current landscape of ethical and social impacts of AI
+whole; that the distance or level of detachment should not matter. This     and will offer insights into the most commonly discussed
+paper will take the former approach, but does not rule out the latter       principles in the debate, while analysing how they may
+option. Regardless, this will not impact the position of the paper or the
+analysis of discussions of agricultural AI found in the literature.         be different from other industries. It will do this using the
+                                                                            11 thematic principles outlined in Jobin et al. (2019) (see
+
+
+                                                                                                                                 13
+                                                                                                                                     AI & SOCIETY
+
+Table 1  Principles and constituent ethical issues or guidance of 84 ethics guidelines, as outlined by Jobin et al. (2019), and visualised by Ryan
+and Stahl (2020)
+Principle                   Constituent ethical issues or guidance
+
+Transparency                Transparency                             Explainability                    Explicability      Understandability
+                            Interpretability                         Communication                     Disclosure         Showing
+Justice and fairness        Justice                                  Fairness                          Consistency        Inclusion
+                            Equality                                 Equity                            Non-bias           Non-discrimination
+                            Diversity                                Plurality                         Accessibility      Reversibility
+                            Remedy                                   Redress                           Challenge          Access and distribution
+Non-maleficence             Non-maleficence                          Security                          Safety
+                            Protection non-subversion                Precaution                        Prevention         Integrity
+Responsibility              Responsibility                           Accountability                    Liability          Acting with integrity
+Privacy                     Privacy                                  Personal or private information
+Beneficence                 Benefits social good                     Beneficence common good           Well-being         Peace
+Freedom and autonomy        Freedom                                  Autonomy                          Consent            Choice
+Trust                       Self-determination trustworthiness       Liberty                           Empowerment
+Sustainability dignity      Sustainability dignity                   Environment (nature)              Energy             Resources (energy)
+Solidarity                  Solidarity                               Social security                   Cohesion
+
+
+
+Table 1).3 Choosing any specific lexicon will have an ele-                  was limited in the fact that some of the themes emerging
+ment of arbitrariness attached, but this lexicon was chosen                 within the agricultural AI ethics literature did not accurately
+because it represents the most comprehensive mapping of                     fit within these categorisations.
+AI ethics guidelines at present, and thus, works as a way to                    For the purpose of this paper, we conducted a system-
+represent most of the principles that are important around                  atic literature review of available English-language texts
+the topic of AI. ‘Eleven overarching ethical values and prin-               covering the broad topic of ethical and social impacts of
+ciples have emerged from our content analysis. These are,                   agricultural AI. Systematic literature reviews aim to provide
+by frequency of the number of sources in which they were                    insights and added information about the current state of
+featured: transparency, justice and fairness, non-maleficence,              research in a particular area and to map correlations, simi-
+responsibility, privacy, beneficence, freedom and autonomy,                 larities, and divergences within the literature. It is also used
+trust, dignity, sustainability, and solidarity’ (Jobin et al.               to identify potential gaps in that literature, which require fur-
+2019, p. 391) (see Table 1).                                                ther research. To identify the ethical and social dimensions
+   It must be noted here that the 11 principles outlined in                 of agricultural AI, a systematic review of the literature was
+Jobin et al. (2019), are simply used to structure the top-                  conducted to identify papers, books, chapters, and confer-
+ics and principles that arise within the systematic literature              ence proceedings.
+analysis. The analysis of ethical themes outlined in Jobin                      The methodology employed to find relevant literature
+et al. (2019) will be identified, but the literature analysis will          was through Scopus and Google Scholar searches. First, the
+not be confined to these themes, as will become evident in                  following search query was used in Scopus: “TITLE-ABS-
+the discussion section of this paper, where additional ethical              KEY (ethics OR society OR moral OR norm OR ethical
+topics are discovered in the literature (that do not necessar-              AND agriculture OR farm OR farms OR farming OR agri-
+ily fit within the 11 categories of Jobin et al. 2019). While               cultural AND ai OR artificial AND intelligence OR robot
+the Jobin paper provides an excellent framework to identify                 OR robots OR robotic)”. This query retrieved 269 results.
+and map ethical principles within a literature analysis, it                 The screening step involved analysis of the titles, abstracts,
+                                                                            and scanning the texts for relevance for the focus of our
+                                                                            research. However, out of this list of 269 articles, 261 arti-
+3                                                                           cles were excluded because they met the exclusion criteria
+  While we are aware that some of the topics outlined by Jobin,
+Ienca, and Vayena 2019, and which will be used in this paper, could         that was created for the purpose of this research. The types
+be argued as not being explicitly social or ethical topics, we believe      of research that were excluded were:
+that this is one of the best breakdowns of themes being discussed in
+relation to social and ethical impacts of AI. In any such comprising        • Research that does not give specific attention to ethical
+of lists, one may be overly critical, but we are aware that there will
+always be an element of arbitrariness and tendentiousness with such a           impacts of AI
+compiling or classification (Sparrow and Howard, 2020).                     • Research that only focuses on non-AI robotic technology
+
+
+13
+AI & SOCIETY
+
+• Research that only focuses on ethical aspects of AI, but         the field and the importance of this research to classify and
+  not related to agriculture                                       map the social and ethical impacts of agricultural AI.
+• Research that only focuses on non-AI agricultural tech-             The 21 articles were analysed using a thematic analysis
+  nology                                                           methodology (Aronson 1995; Braun and Clarke 2006). The
+• Research that only focuses on technical challenges related       contents of the articles were classified and analysed by the
+  to agricultural AI                                               most significant ethical themes, principles, and values, dis-
+                                                                   cussed within AI ethics guidelines (Jobin et al. 2019; Ryan
+   For example, articles, such as (Vik et al. 2019) and            and Stahl 2020). The Jobin et al. (2019) article provided a
+(Driessen and Heutinck 2015), focused on impacts of using          rigorous examination of 84 AI ethics guidelines and found
+non-AI milking robots, which would deem it unsuitable for          overlapping themes within theme, which consisted of 11
+the purpose of this paper. While articles such as (Bronson         overarching principles, and 61 constituent topics which fall
+2019) do not specifically focus on AI, but more broadly the        under the rubric of the principles (see Table 1 earlier).
+impacts of digitalisation in farming and does not give spe-           The ethical principles found within the 21 articles were
+cific reference to AI. Many of the articles that were screened     categorised using the free trial version of MAXQDA 2020
+out were in disciplines far removed from the agricultural          data analytics software to provide an initial quantitative
+sector, such as nursing, mathematics, and psychology. These        overview of the principles within the 21 papers. This was
+were removed during the title and abstract screening, rather       done by both lexical searches for the phrases within the 11
+than conducted separately, because of their clear lack of rel-     categories and 61 constituent topics, and contextual analysis
+evance for the literature analysis.                                of the texts to identify if these issues were implicitly dis-
+   To supplement these articles, a Google Scholar search was       cussed. The same 11 overarching principles and subsequent
+conducted, with the same search criteria outlined earlier, but     61 ethical themes (outlined in Jobin et al. 2019) were used
+using Google Scholar’s search system, to find additional arti-     for the lexical search queries and coding (Table 3).
+cles that were not uncovered in the Scopus search. Another
+13 articles were discovered using this process, bringing the
+overall number to 21 articles. The ROSES protocol was used         4 Results
+to conduct this literature search review (see Fig. 1).
+   Not all of the articles had an even spread of social and        The classification outlined by Jobin et al. (2019) was used to
+ethical topics covered within them. Some of the papers had         code our research because it is the most comprehensive map-
+far more references to social and ethical themes than others.      ping of social and ethical themes within the AI ethics debate.
+This is because of the diversity of articles and the range of      The aim of this paper is to begin by mapping the most dis-
+disciplines analysed. For example, some of the papers were         cussed principles in the agricultural literature, and second,
+in social science journals, but there were also some in engi-      the content of these papers in relation to these respective
+neering and computer science journals (Aggarwal and Singh          thematic areas. While Jobin et al. (2019) is the most com-
+2021; Albiero 2019; Krishnan and Swarna 2020; Marinoudi            prehensive outline of ethical and social issues within the AI
+et al. 2019; Shamshiri et al. 2018). Not surprisingly, the arti-   debate, it is also important to identify if the current ethics
+cles by social scientists and ethicists had the greatest empha-    guidelines have a corresponding importance for the agri-
+sis on social and ethical themes, which can be illustrated in      cultural sector or if there are different requirements within
+Table 2 (Gardezi and Stock 2021; Rose et al. 2021; Ryan            this sector.
+2020, 2019; Sparrow and Howard 2020; Stock and Gardezi                This is important because it helps us to identify if the val-
+2021). This is understandable as much of the focus of these        ues that are discussed in AI ethics guidelines are representa-
+papers is directed towards ethical and social issues, while        tive of what the agricultural AI literature finds important.
+the papers found in the engineering and computer science           This paper also aims to illustrate gaps that are not being
+journals were more directed towards technical challenges,          discussed in the agricultural AI debate, but are elsewhere
+with ethical issues often having importance, but to a lesser       (namely, the 84 AI ethics guidelines analysed by Jobin et al.
+degree. This difference can be seen in Table 2.                    2019). This comparison can be seen in Fig. 2 below, with
+   Table 2 also represents how many times the 11 ethical           the number of times the 11 ethical principles appeared in
+principles (as outlined by Jobin et al. 2019) were found or        the 21 articles (centre column), compared to the Jobin et al.
+discussed within each of these papers. Another striking            (2019) paper, which lists the number of times those ethical
+insight from Fig. 1 is the newness of the field. Out of the 21     principles emerge within the 84 AI ethics guidelines that
+articles analysed, one was from 2018, six from 2019, six from      they evaluated (right column).
+2020, and eight from 2021. This emphasises the novelty of             An interesting insight is that both the literature review
+                                                                   and the AI ethics guidelines place less emphasis on prin-
+                                                                   ciples, such as dignity and solidarity. This may be because
+
+
+                                                                                                                        13
+                                                                                                                        AI & SOCIETY
+
+
+
+
+Fig. 1  ROSES Flow Diagram for Systematic Reviews (Haddaway NR, Macura B, Whaley P, and Pullin AS. 2017. ROSES flow diagram for sys-
+tematic reviews. Version 1.0. https://​doi.​org/​10.​6084/​m9.​figsh​are.​58973​89)
+
+
+
+
+13
+AI & SOCIETY
+
+they are not so relevant for all applications and uses of AI                    What is perhaps more interesting is the striking differ-
+(such as agriculture), so receive less attention as other prin-              ences at both extremes of the two Figures. Sustainability is
+ciples, such as beneficence and non-maleficence, which                       the most discussed principle within agricultural AI, but is
+receive a similar amount of attention in both the agricultural               one of the least significant principles found within the AI
+AI literature and the AI ethics guidelines. There are many                   ethics guidelines. This is very significant and may suggest
+other principles that are fairly congruent between the two,                  a need to give a greater emphasis on sustainability within
+such as privacy and responsibility.                                          AI debates. In addition, trust has been well-documented as
+                                                                             being an important principle within the agricultural sec-
+                                                                             tor, specifically, in relation to data-sharing and deploying
+Table 2  Articles (listed by author, title, date) with the number of         emerging technologies on the farm (Carolan 2006; Gardezi
+times the list of principles outlined in Jobin et al. 2019 appear in the     and Stock 2021; Jayashankar et al. 2018; van der Burg et al.
+text                                                                         2020; Wiseman and Sanderson 2018). The value of trust
+Article reference                                  Times the 11              is very important, and the adoption of AI within the sec-
+                                                   principles were           tor brings further meaning of how trust will be created and
+                                                   referenced                reinforced. Whereas, it received less importance within AI
+(Aggarwal and Singh 2021)                          12                        ethics guidelines (Jobin et al. 2019). However, this is chang-
+(Albiero 2019)                                     2                         ing since the 2019 High-level Expert Groups’ ‘Ethics Guide-
+(Bogomolov et al. 2021)                            59                        lines for Trustworthy Artificial Intelligence’ (HLEG 2019).
+(Camaréna 2020)                                    137                       Since then, there have been numerous articles and reports
+(Carolan 2020)                                     20                        emphasising the importance of trust within AI (AI HLEG
+(Gardezi and Stock 2021)                           219                       2020; Floridi 2019; Lewis and Moorkens 2020; Malta Digi-
+(Klerkx et al. 2019)                               93                        tal Innovation Authority 2019; Zicari 2021).
+(Krishnan and Swarna 2020)                         26                           One glaring omission from the agricultural AI literature is
+(Marinoudi et al. 2019)                            19                        the importance of transparency. While it is barely mentioned
+(Pylianidis et al. 2021)                           92                        in the agricultural AI documents, it is seen as the most sig-
+(Rodzalan et al. 2020)                             48                        nificant principle within AI ethics guidelines. There are no
+(Rose and Chilvers 2018)                           43                        self-evident reasons for the lack of analysis of transparency
+(Rose et al. 2021)                                 46                        of AI in agriculture, so this appears to be a significant gap,
+(R Shamshiri et al. 2018)                          37                        rather than an omission because of its lack of importance.
+(Ruiz-Real et al. 2020)                            21                        This points to the need for more research to be conducted on
+(Ryan 2020)                                        58                        transparency during the development, deployment, and use
+(Ryan 2019)                                        122                       of AI, in the agricultural sector.
+(Sparrow and Howard 2020)                          88                           The following subsections will outline the specific con-
+(Stock and Gardezi 2021)                           77                        tent found within the 21 papers analysed, using the thematic
+(Vasconez et al. 2019)                             83                        division of the 11 overarching principles discussed earlier. It
+(Wang et al. 2021)                                 108                       will be shown that there is a strong degree of overlap within
+                                                                             the literature on certain issues and themes, but they varied
+                                                                             in how they were discussed (e.g., some were descriptive of
+Table 3  The 11 overarching           Ethical Principles               No. of times found in the 21     No. of times found in the 84 AI ethics
+principles identified in our                                           papers analysed for this paper   guidelines analysed by Jobin et al.
+research (left) beside the                                                                              2019
+number of times those searches
+appeared in the 84 AI ethics          Sustainability                   595                              14
+guidelines that Jobin et al. 2019
+                                      Non-maleficence                  228                              60
+analysed (right)
+                                      Trust                            209                              28
+                                      Beneficence                      122                              41
+                                      Freedom and Autonomy             68                               34
+                                      Privacy                          66                               47
+                                      Justice and Fairness             53                               68
+                                      Responsibility                   47                               60
+                                      Transparency                     19                               73
+                                      Solidarity                       2                                6
+                                      Dignity                          1                                13
+
+
+
+                                                                                                                                   13
+                                                                                                                       AI & SOCIETY
+
+issues, while others were more orientated towards recom-           namely that it will lead to less accidents and safer farms
+mendations). The following 11 subsections (based on Jobin          (Ryan 2019).
+et al. 2019) will highlight the social and ethical content            The risk of using AI within the agricultural sector is
+being discussed in the agricultural AI literature.                 sometimes quite high as it is dealing with livestock, wild
+                                                                   animals, and living ecosystems (Pylianidis et al. 2021).
+4.1 Sustainability                                                Ensuring that no harm is done during the deployment of AI
+                                                                   is a significant challenge that must be addressed within the
+One of the themes that kept arising within the literature          field. Some farmers have reported that they believe the use
+was sustainability (Albiero 2019; Bogomolov et al. 2021;           of AI robots and drones may lead to more harmful and risk-
+Krishnan and Swarna 2020; Ruiz-Real et al. 2020; Vasconez          ier farming, particularly towards the natural world, because
+et al. 2019). Sustainability is a very important concern for       there is less fear of harms towards humans (Gardezi and
+farmers and the agricultural sector, and deploying AI must         Stock 2021). An additional safety concern that was high-
+be able to not only meet current sustainability achievements,      lighted by Carolan (2020) is farms that ‘are highly reliant on
+but surpass them (Ryan 2019). Robots, sensors, and drones,         automation and robotics will become correspondingly more
+hold the potential to leak fluid, toxic chemicals, and emit        vulnerable to hacking, sabotage, and corporate espionage’
+fumes, on the farm, as well as the highly burdensome eco-          (Carolan 2020, p. 826).
+logical impact required to produce these machines in the
+first place (Ryan 2019). For example, AI may cause ‘surface        4.3 Trust
+water run-off, encroachment on habitats, or general pollution
+to the surrounding area’ (Ryan 2019, p.12).                        Data derived from AI may improve transparency and pro-
+    There is a concern that the increased technologization         mote trust, but it is also difficult for humans to trust AI
+of agriculture will lead to plants, crops, and livestock being     because it lacks emotive states (Rose et al. 2021). However,
+modified to better accommodate these technologies (instead         building trust within the agricultural sector is quite challeng-
+of the other way around). Because of the nature of AI robots       ing (Pylianidis et al. 2021). Trust is difficult to ensure when
+(they often find it difficult to reach certain plants and crops,   autonomous machines are deployed on the farm, collecting
+or damage them when using their robotic arms to retrieve           data that is sent back to the agribusiness, which is largely
+them), there have been discussions that plants should be           unknown to the farmer (Stock and Gardezi 2021). Despite
+genetically modified to better accommodate the robot (Spar-        the low level of references to trust among this particular
+row and Howard 2020). In addition to this, the use of AI           collection of papers, trust is a widely discussed topic within
+may also lead to less sustainable practices and outcomes           digital agriculture, more generally (Brewer et al. 2021; Jakku
+as a whole: ‘It is, for instance, possible that application of     et al. 2019; Jayashankar et al. 2018; van der Burg et al. 2020;
+pesticides might actually increase as the costs of applying        Wiseman and Sanderson 2018). This indicates that trust is
+them are lowered or that more powerful—and perhaps dan-            probably an important issue for agricultural AI, as well, but
+gerous—pesticides might be used once human beings were             just not enough research has been done on the topic yet.
+no longer involved in their application. If human workers
+are replaced by heavier robots this might compound exist-          4.4 Beneficence
+ing problems arising from soil compaction due to the use of
+heavy machinery in farming’ (Carolan 2020, p. 821).                Some papers criticised ‘Big Tech’ (Camaréna 2020) or the
+                                                                   power of agribusinesses (Ryan 2020), stating that farmers
+4.2 Non‑maleficence                                               should be given greater inclusion within the decision-mak-
+                                                                   ing process. Essentially, ‘the co-designed scenarios of the
+Health and safety of those on the farm should be ensured           future need to be reclaimed by the commons and informed
+when deploying and using agricultural AI (Vasconez et al.          by expertise in the different fields, including the engineering
+2019). Some cite that the use of AI may help reduce expo-          and AI experts who can jointly define the goals for the use
+sure to toxic chemicals and pesticides, protecting protect         of AI in such a vital field (food systems). As we have seen,
+farmers from harmful health effects on the farm (Rodza-            critical to future sustainable food systems is the need for
+lan et al. 2020). In addition, AI may reduce accidents and         co-creating solutions, including stakeholders across all the
+physical harms to the farmer. As most accidents during             disciplines as well as government and communities’ (Cama-
+human–machine interaction are caused by human error                réna 2020, p. 12).
+(Vasconez et al. 2019), a greater level of machine automa-            There is a pressure on farmers to integrate AI for the com-
+tion may reduce this. This is a point that has been expressed      mon good. Farmers who adopt innovative technologies are
+as an advantage of using more autonomous machinery                 viewed as having foresight, doing their part for society, and
+                                                                   acting in a morally praiseworthy manner (Gardezi and Stock
+
+
+13
+AI & SOCIETY
+
+2021). Those who do not are viewed as acting carelessly,         in STEM and farming, the increased integration of tech-
+selfishly, and defined as ‘laggards’. Farmers are boxed into     nologizing the farm, may further exacerbate the number
+certain groups, those who are forward-looking and progres-       of women in agriculture. The challenge is to ensure that
+sive, or those who want to remain in the past. Farmers are       everyone will benefit from AI in a fair and inclusive way
+put in a difficult position, as they must modernise or be left   (Aggarwal and Singh 2021).
+behind—both socially and economically.                              Another concern is that AI will bring economic benefits
+                                                                 to agribusinesses and tech companies, but not the farmer
+4.5 Freedom and autonomy                                        themselves (Ryan 2020). In addition to this, there is a
+                                                                 worry that economic benefits of AI would permit social,
+Because of the legalistic and technical jargon used by agri-     ethical, and environmental harms. Thus, farmers, advi-
+businesses and tech providers, farmers may not understand        sors, and society, ‘should be able to question and contest
+the legal agreements that they are entering into when using      whether benefits to productivity should supersede social,
+AI (Ryan 2019). This has led to a number of issues in recent     ethical, or environmental concerns, and be able to convince
+years, with some large agribusinesses gaining greater control    innovators and policy-makers to change the directions of
+over farms. Some companies prohibit farmers from repairing       innovations for sustainable agriculture’ (Rose and Chilvers
+or ‘tampering’ the AI hardware, which they purchase and          2018, p. 5).
+use on their farm, stripping farmers of the freedom to inter-
+act with their own tractors, tools, and hardware (Ryan 2019).    4.8 Responsibility
+This has a very restrictive effect on the farmer, making them
+feel like a worker (for the agribusiness) on their own farm.     Agribusinesses may use AI unscrupulously on farms, with
+   In addition, farmers have internalised the algorithmic        little repercussions (Ryan 2020). They may use the data
+authority of AI decision-making (Gardezi and Stock 2021).        retrieved from agricultural AI to upsell products to the
+Their control and freedoms over their farms are given over       farmer, tie their use of AI to their seed and machinery sup-
+to the AI system, which tells them the ‘correct’ or ‘best’       plies, or use these data to buy up their land for very low
+way to farm, because data-driven recommendations appear          prices (Ryan 2020). Ryan (2020) gives the example of how
+to come from a scientifically proven source. This may be in      Pioneer and Monsanto require their AI customers to be prior
+opposition to their own views of how to run their farm. They     customers of their seeds. Carolan (2020) discusses how John
+feel pressured into accepting these decisions, as a result of    Deere makes farmers sign a licensing agreement that they
+investing so much money into these technologies or from the      will not sue the company if there is damage to their crops,
+agribusinesses who supply them (Ryan 2020).                      land, profit, machines, or business (Carolan 2020). If one is
+                                                                 dependent on these companies’ seeds or tractors, and their
+4.6 Privacy                                                     agreements become entangled with AI use, then it becomes
+                                                                 much more difficult to severe ties with these organisations
+There is a concern about what types of data are retrieved by     if one no longer wants their AI (Ryan 2020).
+AI and how these data will be disseminated and used (Ryan            Furthermore, the onus of responsibility often shifts onto
+2019). The data retrieved, generated, and stored, from agri-     the farmer to provide the adequate environment and circum-
+cultural AI, raise concerns around data ownership and pri-       stances for the AI to work. There is pressure that the AI will
+vacy (Wang et al. 2021). Often, farmers must trade-off their     fulfil its function if they are given an appropriate working
+privacy for the benefits and promises of AI on their farm;       environment and are implemented correctly (Stock and Gar-
+with 78% of farmers agreeing that they are concerned about       dezi 2021). The onus of responsibility is on the farmer to
+their data being shared and sold on by corporations (Stock       ensure that the AI/robot can work freely and that all obsta-
+and Gardezi 2021). The concern of privacy infringements,         cles (informational and physical) are removed from its path
+from AI, is a significant concern within the sector.             (Stock and Gardezi 2021).
+
+4.7 Justice and fairness                                        4.9 Transparency
+
+There is a possibility that AI will create digital divides       There is a concern about the interpretability and under-
+between farms, countries, and the industry as a whole (Ryan      standability of the data being retrieved from AI systems
+2020, 2019). If AI is only deployed on rich, large, monocul-     and if these recommendations are accurate (Ryan 2019).
+tural farms, this seriously limits the uptake of AI by smaller   The consequences of inaccurate recommendations may
+farms, poorer farmers, and the Global South. Carolan (2020)      lead to harms to the farmer, livestock ill-health, unsustain-
+noted that because of the historically low numbers of women      able practices, and welfare harms on the farm (Ryan 2019).
+
+
+
+                                                                                                                    13
+                                                                                                                              AI & SOCIETY
+
+Thus, there needs to be a greater level of education, training,         identified not only hold potential for providing additional
+and understandability of AI, within the agricultural sector             insights into the social and ethical dimensions of agricultural
+to understand how these technologies work and what their                AI, but also provide insights and gaps within these guide-
+limitations are (Pylianidis et al. 2021).                               lines. For example, there is a striking divergence between the
+                                                                        two on the impact of AI on other species and sustainability,
+4.10 Solidarity                                                        themes which have only recently started to receive more
+                                                                        attention in the academic literature on AI ethics (Donhauser
+Solidarity was only mentioned twice in the documents.4 The              et al. 2020; van Wynsberghe 2021; van Wynsberghe and
+lack of solidarity references in the literature is because AI in        Donhauser 2018).
+agriculture is relatively new and the topic of solidarity is not            Specifically, a very important topic that arose within this
+a theme widely discussed in AI ethics literature. For exam-             research, which was not really covered within the 84 AI eth-
+ple, with the 84 AI ethics guidelines evaluated by Jobin et al.         ics guidelines, was the topic of animal welfare (Ryan 2019).
+2019, only six referenced solidarity. This is not to propose            The anthropocentric positioning of the AI ethics guidelines
+that it is not a potentially significant area of research, simply       is not very surprising, but perhaps, this is an area where
+that it did not arise within the articles reviewed.                     further reflection can ensure a more ecologically sustainable
+                                                                        approach is adopted. The agricultural AI literature discussed
+4.11 Dignity                                                           how AI robots may disturb, stress, and even harm, both farm
+                                                                        animals and wildlife in the surrounding areas, and should
+Dignity was only mentioned once in an indirect and pass-                be a factor to consider when developing these technolo-
+ing way.5 Similarly, to solidarity, dignity is often not widely         gies (Ryan 2019). If this is not acknowledged, there is the
+discussed in the AI ethics literature, but more so in spe-              potential that AI may be used as just another tool to further
+cific applications and domains of AI use, such as healthcare            exacerbate human domination over nature (Carolan 2020).
+(Beyan et al. 2015; Milton 2021; Zardiashvili and Fosch-                    The 11 AI ethics guidelines’ principles, outlined by
+Villaronga 2020). In the context of agriculture, it was not             Jobin et al. (2019), do not contain any specific reference to
+surprising that dignity was not widely discussed. The types             employment, which seems like a strange omission, espe-
+of AI being used in the agricultural sector do not have the             cially because one of the ethics guidelines analysed even had
+same kind of dignity-infringing potential as healthcare, as             it in their title Work in the Age of Artificial Intelligence: Four
+they are not dealing with vulnerable patients and life-threat-          Perspectives on the Economy, Employment, Skills and Eth-
+ening diseases. The contexts are different and the harms to             ics (Ministry of Economic Affairs and Employment, 2018).
+dignity are thus divergent. However, this is not to say that            Despite this, employment and the future of work is a very
+dignity is not an important topic for the agricultural sector,          important topic that is regularly discussed within AI eth-
+but it is more important in the context of labour and the               ics debate (Anderson et al. 2018; Bekken 2019; Belk 2020;
+meaning of work on the farm, which will be discussed in                 Bossman 2016; CNIL 2017; Frey and Osborne 2017).
+the next section.                                                           Employment came up numerous times in relation to agri-
+                                                                        cultural AI, with some articles having that as their main
+                                                                        theme (see ‘Robotics and labour in agriculture. A con-
+5 Discussion                                                           text consideration’, Marinoudi et al. 2019). In this article,
+                                                                        Marinoudi et al. (2019) propose that the economic benefit
+While the 11 principles outlined by Jobin et al. (2019)                 of AI on the farm is the main driving force for implementing
+provide a helpful template to frame the social and ethical              it. In Ryan (2019), interviewees from a large multinational
+challenges within agricultural AI, it became apparent that              agribusiness said that AI technology will not replace human
+they could not cover everything discussed within the lit-               agronomists any time soon (Ryan 2019). They reported that
+erature. Jobin et al. (2019) based these 11 principles on the           their AI is meant to be complementary to the agronomist and
+84 AI ethics guidelines they analysed, so the gaps that we              that many farmers want to stick to human contact for their
+                                                                        recommendations (Ryan 2019).
+                                                                            Additionally, the high labour costs, the aging demo-
+4
+  One reference was in the reference section of Klerkx et al. 2019,     graphic of farmers, and future labour shortages, were all
+and the second was a reference to Bourdieu in the Carolan 2020 arti-    incentives for farmers to make the switch to using AI and
+cle, which was somewhat irrelevant for this paper (see Carolan 2020,    automation on the farm (Carolan 2020; Klerkx et al. 2019;
+p. 188).                                                                Rodzalan et al. 2020; Rose et al. 2021; Stock and Gardezi
+5
+  ‘While power is required for democratic systems to function, it can   2021). For many farmers, AI brings the opportunity for
+also be abused, leading to curtailments and infringements upon indi-
+viduals’ liberties, autonomy, dignity, and fundamental human rights’    increasing welfare as they remove many of the dirty, dan-
+(Ryan 2020, p. 56).                                                     gerous, and dull jobs on the farm; they free up individuals’
+
+
+13
+AI & SOCIETY
+
+time to concentrate on other pursuits or allow individuals to        of this paper were to first identify what were the most, and
+take up alternative employment to further support the house-         least, discussed ethical principles and values within the
+hold’s income (Carolan 2020; Klerkx et al. 2019; Rodzalan            debate around AI use in agriculture; second, to evaluate the
+et al. 2020; Rose et al. 2021; Stock and Gardezi 2021).              content of the literature, through the 11 principles; and third,
+   Some interviewees in Carolan (2020) believed that the AI          to contrast the principles found in the literature not in the AI
+industry may try to encourage border controls, reduce immi-          ethics guidelines (Jobin et al. 2019).
+gration, and increase the difficulty to obtain workers’ visas,           Not surprisingly, sustainability was the most discussed
+because of the economic advantage that this would entail—            topic in the agricultural debate around AI, with non-malef-
+namely, being able to sell more AI to farmers; replacing             icence, trust, and beneficence, all taking a very important
+the human migrant labourer (Carolan 2020). Overall, this             emphasis within the debate, as these are often discussed in
+may result in ‘[h]igher levels of unemployment in rural areas        agricultural literature. Sustainability is such a significant
+generated by robots, a decline in the level expertise or expe-       theme in the agricultural sector, and debates around the use
+rience required to perform the jobs that do remain, and any          of AI are no exception. Perhaps, the AI ethics field as a
+increase in workplace surveillance will mean a correspond-           whole can learn from this, as it was shown that there is a
+ing increase in the power of employers to dictate the wages          much lower level of discussion on topics of the environment,
+and conditions of those who are able to find work in the             sustainability, and the natural world, within the AI ethics
+agricultural sector’ (Carolan 2020, p. 824).                         guidelines observed.
+   This future may also result in fewer opportunities for                The least discussed principles within the agricultural AI
+farmers. The skillset required to use these robots may also          literature were transparency, dignity, and solidarity. It was
+be limited to educated and skilled individuals, and if farms         noted that solidarity and dignity were also not often dis-
+can be controlled remotely or even run autonomously, then            cussed within AI ethics guidelines, as they are not always
+it may impact the profession of farming altogether (Carolan          fundamentally significant for all applications and domains
+2020). However, there is also a strong degree of compatibil-         of AI, thus, received less attention as say privacy or jus-
+ity and complementarity with the introduction of AI in the           tice. This is not to say that they are not important areas
+agricultural sector; particularly, with non-routine cognitive        that require further evaluation and study, but perhaps, they
+tasks, such as disease detection (Marinoudi et al. 2019). Har-       may be a little less relevant for the agricultural sector as the
+vesting fruit and vegetables is also another example where           health sector, for example.
+collaboration has been shown, with humans harvesting what                What was concerning was the very low level of analysis
+is missed by the AI robot (Shamshiri et al. 2018).                   of transparency within the agricultural AI literature, as this
+   A concern within the literature, which was not really cov-        is seen as the most often principle discussed within the AI
+ered under the 11 sections, was around control and ownership         ethics guidelines. Transparency is a fundamental principle
+of the data retrieved, stored, and used, by the AI system. One       for the use and integration of AI, and often goes hand in
+of the issues centred around a concern about data ownership          hand with building trustworthy relationships. Thus, it was
+and who has access and use of the data retrieved about the           surprising to see such a minimal treatment of the topic
+farmer by the AI (Ryan 2019). The concern is that farmers will       within the agricultural AI field, particularly because trust
+no longer have control over their farms and that the agribusi-       is seen as such a significant principle to uphold. Further
+nesses would use the data about the farmer to sell products          research should be conducted to map, analyse, and discuss
+back to them, will benefit from their data while the farmer does     how transparency can, and should, develop within agricul-
+not, and even the possibility that these data will be used against   tural AI research and development.
+them by regulators and their competition (Ryan 2020, 2019).              In addition, there were a number of topics discussed
+                                                                     within the agricultural AI literature that was not explicitly
+                                                                     covered within the 11 overarching ethical principles, for
+6 Conclusion                                                        example, employment, the impact of AI on the non-human
+                                                                     world, and data ownership/control. While the latter is not
+This paper examined 21 published research articles that              unique to AI, it is a growing concern in relation to any digi-
+focused on the societal and ethical impacts of using AI in the       tal technology that retrieves, stores, and uses, data. Farmers
+agricultural sector, using a thematic analysis of the literature.    are concerned about who has access to their data, who owns
+The thematic analysis was derived from the work done by              it, portability, and control over how it is used. There is cer-
+Jobin et al. (2019), whereby, they classified 11 overarching         tainly great room for the agricultural AI literature to benefit
+ethical principles that they established were the main areas         from the growing body of work underway on agricultural
+of focus within the 84 AI ethics guidelines. The objectives          data-sharing (Bronson and Knezevic 2016; Carolan 2017;
+
+
+
+
+                                                                                                                          13
+                                                                                                                                               AI & SOCIETY
+
+ECPA 2018; Farm Data Code of Practice Authority 2014;                        Albiero D (2019) Agricultural robotics: a promising challenge. Curr
+Fleming et al. 2018; Sonka 2016; Sonka and Cheng 2015;                           Agric Res J 7:1
+                                                                             Anderson, J., Rainie, L., Luchsinger, A., 2018. Artificial Intelligence
+van der Burg et al. 2020; Wiseman et al. 2019).                                  and the Future of Humans. Pew Res. Cent. Dec.
+   Issues around employment and AI are important, and                        Aronson J (1995) A pragmatic view of thematic analysis. Qual Rep
+there is the concern that AI may make many people’s pro-                         2:1–3
+fessions redundant in the future. In agriculture, this is very               Bekken G (2019) The algorithmic governance of data driven-process-
+                                                                                 ing employment: evidence-based management practices, artificial
+concerning for many. However, the importance of employ-                          intelligence recruiting software, and automated hiring decisions
+ment was not fully captured within the AI ethics guidelines,                     Psychosociological Issues. Hum Resour Manag 7:25–30. https://​
+as there was no explicit reference to it within the overarching                  doi.​org/​10.​22381/​pihrm​72201​94
+principles or the subsequent coding. This may be more to                     Belk R (2020) Ethical issues in service robotics and artificial intel-
+                                                                                 ligence. Serv Ind J 2:1–17
+do with the fact that issues of unemployment and job loss                    Beyan T, Felzmann H, Ryan MJ, Lang N, Beyan O (2015) D1.2 ethics
+are not explicitly ethical or social issues, but are a myriad of                 framework: managing active and healthy aging with use of caring
+economic, legal, and societal issues, as well. However, the                      service robots
+impact of AI on employment certainly raises explicit social                  Birhane A, van Dijk J (2020) Robot rights? Let’s talk about human
+                                                                                 welfare instead. In: Proceedings of the AAAI/ACM Conference
+and ethical issues around justice, fairness, power, and equal-                   on AI, Ethics, and Society. pp. 207–213.
+ity, and should be given adequate treatment in agricultural                  Bogomolov A, Nevezhin V, Larionova M, Piskun E, (2021) Review
+AI and AI ethics.                                                                of digital technologies in agriculture as a factor that removes the
+   Overall, this paper identified the newness and innovative-                    growth limits to human civilization. In: E3S Web of Conferences.
+                                                                                 EDP Sciences, p. 01074
+ness of research being conducted on the social and ethical                   Bossman J (2016) Top 9 ethical issues in artificial intelligence [WWW
+impacts of AI use in the agricultural sector (all of the arti-                   Document]. World Econ. Forum. URL https://​www.​wefor​um.​org/​
+cles were published within the past three years). This paper                     agenda/​2016/​10/​top-​10-​ethic​al-​issues-​in-​artif​i cial-​intel​ligen​ce/
+mapped what this selection of papers focused on, areas that                      (accessed 5.10.19).
+                                                                             Braun V, Clarke V (2006) Using thematic analysis in psychology. Qual
+have received more or less attention than others, and gaps                       Res Psychol 3:77–101
+where further research should be conducted. The aim of this                  Brewer S, Pearson S, Maull R, Godsiff P, Frey JG, Zisman A, Parr
+paper is to provide a roadmap of how agricultural AI litera-                     G, McMillan A, Cameron S, Blackmore H, Manning L, Bidaut
+ture has developed, contrasting it with the scope of AI ethics                   L (2021) A trust framework for digital food systems. Nat Food
+                                                                                 2:543–545. https://​doi.​org/​10.​1038/​s43016-​021-​00346-1
+guidelines, and areas worthy of future research.                             Bronson K (2019) Looking through a responsible innovation lens at
+                                                                                 uneven engagements with digital farming. NJAS-Wagening J Life
+                                                                                 Sci 90:100294
+Funding This research received funding from the Wageningen Eco-              Bronson K, Knezevic I (2016) Big data in food and agriculture. Big
+nomic Research Management Team.                                                  Data Soc 3:2053951716648174
+                                                                             Camaréna S (2020) Artificial intelligence in the design of transition to
+                                                                                 sustainable food systems. J Clean Prod 2:122574
+Declarations                                                                 Carolan MS (2006) Social change and the adoption and adaptation of
+                                                                                 knowledge claims: Whose truth do you trust in regard to sustain-
+Conflict of interest The authors declare that they have no conflicting           able agriculture? Agric Hum Values 23:325–339
+interests.                                                                   Carolan M (2017) Publicising food: big data, precision agriculture, and
+                                                                                 co-experimental techniques of addition. Sociol Rural 57:135–154
+Open Access This article is licensed under a Creative Commons Attri-         Carolan M (2020) Automated agrifood futures: robotics, labor and
+bution 4.0 International License, which permits use, sharing, adapta-            the distributive politics of digital agriculture. J Peasant Stud
+tion, distribution and reproduction in any medium or format, as long             47:184–207
+as you give appropriate credit to the original author(s) and the source,     CNIL (2017) How can humans keep the upper hand? Report on the eth-
+provide a link to the Creative Commons licence, and indicate if changes          ical matters raised by algorithms and artificial intelligence [WWW
+were made. The images or other third party material in this article are          Document]. URL https://​www.​cnil.​fr/​en/​how-​can-​humans-​keep-​
+included in the article’s Creative Commons licence, unless indicated             upper-​hand-​report-​ethic​al-​matte​rs-​raised-​algor ​ithms-​and-​artif​
+otherwise in a credit line to the material. If material is not included in       icial-​intel​ligen​ce (accessed 5.14.19).
+the article’s Creative Commons licence and your intended use is not          Donhauser J, van Wynsberghe A, Bearden A (2020) Steps toward an
+permitted by statutory regulation or exceeds the permitted use, you will         ethics of environmental robotics. Philos Technol 2:1–18
+need to obtain permission directly from the copyright holder. To view a      Driessen C, Heutinck LF (2015) Cows desiring to be milked? Milking
+copy of this licence, visit http://creativecommons.org/licenses/by/4.0/.         robots and the co-evolution of ethics and technology on Dutch
+                                                                                 dairy farms. Agric Hum Values 32:3–20
+                                                                             ECPA (2018) Code of Conduct on agricultural data sharing signing
+                                                                                 [WWW Document]. ECPA. URL https://​www.​ecpa.​eu/​media/​
+References                                                                       news/​code-​condu​ct-​agric​ultur​al-​data-​shari​ng-​signi​ng (accessed
+                                                                                 8.28.20).
+Aggarwal N, Singh D (2021) Technology assisted farming: implica-             European Commission (2018) Artificial Intelligence for Europe (Com-
+    tions of IoT and AI. In: IOP conference series: materials science            munication No. COM(2018) 237 final). European Commission,
+    and engineering. IOP Publishing, p 012080.                                   Brussels.
+
+
+
+13
+AI & SOCIETY
+
+Farm Data Code of Practice Authority (2014) New Zealand Farm Data                Ryan M (2019) Ethics of using AI and big data in agriculture: the case
+     Code of Practice.                                                                of a large agriculture multinational. ORBIT J 2:2
+Fleming A, Jakku E, Lim-Camacho L, Taylor B, Thorburn P (2018)                   Ryan M (2020) Agricultural big data analytics and the ethics of power.
+     Is big data for big farming or for everyone? Perceptions in the                  J Agric Environ Ethics 33:49–69
+     Australian grains industry. Agron Sustain Dev 38:24                         Ryan M, Stahl BC (2020) Artificial intelligence ethics guidelines for
+Floridi L (2019) Establishing the rules for building trustworthy AI. Nat              developers and users: clarifying their content and normative
+     Mach Intell. https://​doi.​org/​10.​1038/​s42256-​019-​0055-y                    implications. J Inf Commun Ethics Soc 2:2
+Frey CB, Osborne MA (2017) The future of employment: how suscep-                 Ryan M, van der Burg S, Bogaardt M-J (2021) Identifying key ethical
+     tible are jobs to computerisation? Technol Forecast Soc Change                   debates for autonomous robots in agri-food: a research agenda. AI
+     114:254–280. https://​doi.​org/​10.​1016/j.​techf​ore.​2016.​08.​019             Ethics. https://​doi.​org/​10.​1007/​s43681-​021-​00104-w
+Gardezi M, Stock R (2021) Growing algorithmic governmentality:                   Shamshiri R, Weltzien C, Hameed IA, Yule I, Grift T, Balasundram
+     interrogating the social construction of trust in precision agri-                SK, Pitonakova L, Ahmad D, Chowdhary G (2018) Research
+     culture. J Rural Stud 84:1–11. https://​doi.​org/​10.​1016/j.​jrurs​tud.​        and development in agricultural robotics: a perspective of digital
+     2021.​03.​004                                                                    farming.
+Hleg AI (2020) Assessment list for trustworthy AI (ALTAI). European              Sonka S (2016) Big data: fueling the next evolution of agricultural
+     Commission, Brussels                                                             innovation. J Innov Manag 4:114–136
+Hleg A (2019) Ethics guidelines for trustworthy AI. Retrieved from               Sonka S, Cheng Y-T (2015) Big Data in Farming: Why Matters! Farm-
+     High-Level Expert Group on Artificial Intelligence (AI HLEG ….                   doc Dly. 5:2
+Jakku E, Taylor B, Fleming A, Mason C, Fielke S, Sounness C, Thor-               Sparrow R, Howard M (2020) Robots in agriculture: prospects,
+     burn P (2019) “If they don’t tell us what they do with it, why                   impacts, ethics, and policy. Precis Agric 3:1–16
+     would we trust them?” Trust, transparency and benefit-sharing in            Stock R, Gardezi M (2021) Make bloom and let wither: Biopolitics
+     Smart Farming. NJAS-Wagening. J. Life Sci. 90:100285                             of precision agriculture at the dawn of surveillance capitalism.
+Jayashankar P, Nilakanta S, Johnston WJ, Gill P, Burres R (2018) IoT                  Geoforum 122:193–203
+     adoption in agriculture: the role of trust, perceived value and risk.       van der Burg S, Wiseman L, Krkeljas J (2020) Trust in farm data shar-
+     J Bus Ind Mark 2:2                                                               ing: reflections on the EU code of conduct for agricultural data
+Jobin A, Ienca M, Vayena E (2019) The global landscape of AI ethics                   sharing. Ethics Inf Technol 2:1–14
+     guidelines. Nat Mach Intell 1:389–399. https://​doi.​org/​10.​1038/​        van Wynsberghe A (2021) Sustainable AI: AI for sustainability and the
+     s42256-​019-​0088-2                                                              sustainability of AI. AI Ethics 2:1–6
+Klerkx L, Jakku E, Labarthe P (2019) A review of social science on               van Wynsberghe A, Donhauser J (2018) The dawning of the ethics of
+     digital agriculture, smart farming and agriculture 4.0: New con-                 environmental robots. Sci Eng Ethics 24:1777–1800
+     tributions and a future research agenda NJAS-Wagening. J Life               Vasconez JP, Kantor GA, Auat Cheein FA (2019) Human–robot inter-
+     Sci 90:100315                                                                    action in agriculture: a survey and current challenges. Biosyst Eng
+Krishnan A, Swarna S (2020) Robotics, IoT, and AI in the automa-                      179:35–48. https://​doi.​org/​10.​1016/j.​biosy​stems​eng.​2018.​12.​005
+     tion of agricultural industry: a review. in: 2020 IEEE Bangalore            Vik J, Stræte EP, Hansen BG, Nærland T (2019) The political robot–
+     Humanitarian Technology Conference (B-HTC). IEEE, pp. 1–6                        The structural consequences of automated milking systems (AMS)
+Lewis D, Moorkens J (2020) A rights-based approach to trustworthy AI                  in Norway. NJAS-Wagening. J Life Sci 90:100305
+     in social media. Soc MEDIA Soc. https://​doi.​org/​10.​1177/​20563​         Vincent J (2019) Forty percent of “AI startups” in Europe don’t actu-
+     05120​954672                                                                     ally use AI, claims report [WWW Document]. The Verge. URL
+Malta Digital Innovation Authority (2019) Malta: Towards Trustworthy                  https://​www.​theve​rge.​com/​2019/3/​5/​18251​326/​ai-​start​ups-​europe-​
+     AI - Malta’s Ethical AI Framework. Malta.                                        fake-​40-​perce​nt-​mmc-​report (accessed 7.14.21).
+Marinoudi V, Sørensen CG, Pearson S, Bochtis D (2019) Robotics                   Wang T, Xu X, Wang C, Li Z, Li D (2021) From smart farming towards
+     and labour in agriculture. A context consideration. Biosyst Eng                  unmanned farms: a new mode of agricultural production. Agri-
+     184:111–121. https://​doi.​org/​10.​1016/j.​biosy​stems​eng.​2019.​06.​          culture 11:145
+     013                                                                         Wiseman L, Sanderson J (2018) Legal and trust issues in Australian
+Milton CL (2021) Risking human dignity with innovations: artificial                   agriculture. Presented at the 40th Annual conference australian
+     intelligence and the future of the discipline of nursing. Nurs Sci               society of sugar cane technologists. ASSCT 2018:1–9
+     Q 34:244–246                                                                Wiseman L, Sanderson J, Zhang A, Jakku E (2019) Farmers and their
+Pylianidis C, Osinga S, Athanasiadis IN (2021) Introducing digital                    data: an examination of farmers’ reluctance to share their data
+     twins to agriculture. Comput Electron Agric 184:105942                           through the lens of the laws impacting smart farming NJAS-
+Rodzalan SA, Yin OG, Noor NNM (2020) A foresight study of artifi-                     Wagening. J Life Sci. https://​doi.​org/​10.​1016/j.​njas.​2019.​04.​007
+     cial intelligence in the agriculture sector in Malaysia. J Crit Rev         Ministry of Economic Affairs and Employment (2018) Work in the age
+     7:1339–1346                                                                      of artificial intelligence.
+Rose DC, Chilvers J (2018) Agriculture 4.0: Broadening responsible               Zardiashvili L, Fosch-Villaronga E (2020) “Oh, dignity too?” said the
+     innovation in an era of smart farming. Front. Sustain. Food Syst.                robot: human dignity as the basis for the governance of robotics.
+     2:87                                                                             Minds Mach 2:1–23
+Rose DC, Lyon J, de Boon A, Hanheide M, Pearson S (2021) Responsi-               Zicari RV (2021) Z-inspection a process to assess trustworthy AI.
+     ble development of autonomous robotics in agriculture. Nat Food                  https://​doi.​org/​10.​1109/​TTS.​2021.​30662​09
+     2:306–309
+Ruiz-Real JL, Uribe-Toril J, Torres Arriaza JA, de Pablo Valenciano              Publisher's Note Springer Nature remains neutral with regard to
+     J (2020) A look at the past, present and future research trends of          jurisdictional claims in published maps and institutional affiliations.
+     artificial intelligence in agriculture. Agronomy 10:1839
+Russell S (2021) Human-Compatible Artificial Intelligence. Human-
+     Like Machine Intelligence. Oxford University Press, Oxford, pp
+     3–23. https://​doi.​org/​10.​1093/​oso/​97801​98862​536.​003.​0001
+
+
+
+
+                                                                                                                                                   13
+
